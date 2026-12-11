@@ -1,0 +1,2925 @@
+{
+  "generatedAt": "2026-12-11T19:16:40.873Z",
+  "dataFetchedAt": "2026-12-11T19:16:40.642Z",
+  "method": "monte-carlo",
+  "outcomesConsidered": 50000,
+  "gamesRemaining": 47,
+  "gamesFinal": 0,
+  "settings": {
+    "playoffPicks": "bracket",
+    "pointsPerGame": 10
+  },
+  "warnings": [],
+  "tiebreak": {
+    "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
+    "mean": 50.775,
+    "actual": null
+  },
+  "teams": {
+    "2": {
+      "abbrev": "AUB",
+      "name": "Auburn",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+      "color": "#002b5c",
+      "record": "8-4"
+    },
+    "9": {
+      "abbrev": "ASU",
+      "name": "Arizona State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+      "color": "#ffc627",
+      "record": "6-6"
+    },
+    "12": {
+      "abbrev": "ARIZ",
+      "name": "Arizona",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+      "color": "#cc0033",
+      "record": "9-3"
+    },
+    "21": {
+      "abbrev": "SDSU",
+      "name": "San Diego State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "color": "#a6192e",
+      "record": "6-7"
+    },
+    "24": {
+      "abbrev": "STAN",
+      "name": "Stanford",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+      "color": "#8c1515",
+      "record": "7-5"
+    },
+    "26": {
+      "abbrev": "UCLA",
+      "name": "UCLA",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+      "color": "#2774ae",
+      "record": "10-3"
+    },
+    "30": {
+      "abbrev": "USC",
+      "name": "USC",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+      "color": "#9d2235",
+      "record": "9-3"
+    },
+    "41": {
+      "abbrev": "CONN",
+      "name": "UConn",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+      "color": "#0c2340",
+      "record": "7-5"
+    },
+    "48": {
+      "abbrev": "DEL",
+      "name": "Delaware",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+      "color": "#00539f",
+      "record": "6-6"
+    },
+    "55": {
+      "abbrev": "JXST",
+      "name": "Jacksonville State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+      "color": "#cc0000",
+      "record": "10-3"
+    },
+    "57": {
+      "abbrev": "FLA",
+      "name": "Florida",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+      "color": "#0021a5",
+      "record": "8-4"
+    },
+    "61": {
+      "abbrev": "UGA",
+      "name": "Georgia",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+      "color": "#ba0c2f",
+      "record": "12-1"
+    },
+    "66": {
+      "abbrev": "ISU",
+      "name": "Iowa State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+      "color": "#ae192d",
+      "record": "6-6"
+    },
+    "68": {
+      "abbrev": "BOIS",
+      "name": "Boise State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+      "color": "#0033a0",
+      "record": "11-2"
+    },
+    "77": {
+      "abbrev": "NU",
+      "name": "Northwestern",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+      "color": "#492f92",
+      "record": "7-5"
+    },
+    "84": {
+      "abbrev": "IU",
+      "name": "Indiana",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "color": "#970310",
+      "record": "11-2"
+    },
+    "87": {
+      "abbrev": "ND",
+      "name": "Notre Dame",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+      "color": "#062340",
+      "record": "11-1"
+    },
+    "96": {
+      "abbrev": "UK",
+      "name": "Kentucky",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+      "color": "#0033a0",
+      "record": "8-4"
+    },
+    "97": {
+      "abbrev": "LOU",
+      "name": "Louisville",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+      "color": "#c9001f",
+      "record": "8-4"
+    },
+    "99": {
+      "abbrev": "LSU",
+      "name": "LSU",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+      "color": "#461d76",
+      "record": "7-5"
+    },
+    "135": {
+      "abbrev": "MINN",
+      "name": "Minnesota",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+      "color": "#5e0a2f",
+      "record": "6-6"
+    },
+    "142": {
+      "abbrev": "MIZ",
+      "name": "Missouri",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+      "color": "#f1b82d",
+      "record": "7-5"
+    },
+    "145": {
+      "abbrev": "MISS",
+      "name": "Ole Miss",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+      "color": "#13294b",
+      "record": "8-4"
+    },
+    "150": {
+      "abbrev": "DUKE",
+      "name": "Duke",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+      "color": "#00539b",
+      "record": "7-5"
+    },
+    "151": {
+      "abbrev": "ECU",
+      "name": "East Carolina",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+      "color": "#582c83",
+      "record": "7-5"
+    },
+    "153": {
+      "abbrev": "UNC",
+      "name": "North Carolina",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+      "color": "#7bafd4",
+      "record": "6-6"
+    },
+    "154": {
+      "abbrev": "WAKE",
+      "name": "Wake Forest",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+      "color": "#2c2a29",
+      "record": "12-1"
+    },
+    "158": {
+      "abbrev": "NEB",
+      "name": "Nebraska",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+      "color": "#e31937",
+      "record": "7-5"
+    },
+    "167": {
+      "abbrev": "UNM",
+      "name": "New Mexico",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+      "color": "#ba0c2f",
+      "record": "11-2"
+    },
+    "193": {
+      "abbrev": "M-OH",
+      "name": "Miami (OH)",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+      "color": "#c41230",
+      "record": "8-4"
+    },
+    "195": {
+      "abbrev": "OHIO",
+      "name": "Ohio",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+      "color": "#154734",
+      "record": "8-4"
+    },
+    "197": {
+      "abbrev": "OKST",
+      "name": "Oklahoma State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+      "color": "#fe5c00",
+      "record": "8-4"
+    },
+    "201": {
+      "abbrev": "OU",
+      "name": "Oklahoma",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+      "color": "#990000",
+      "record": "8-4"
+    },
+    "202": {
+      "abbrev": "TLSA",
+      "name": "Tulsa",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+      "color": "#003595",
+      "record": "7-5"
+    },
+    "204": {
+      "abbrev": "ORST",
+      "name": "Oregon State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "color": "#dc4405",
+      "record": "7-5"
+    },
+    "213": {
+      "abbrev": "PSU",
+      "name": "Penn State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+      "color": "#061440",
+      "record": "7-5"
+    },
+    "221": {
+      "abbrev": "PITT",
+      "name": "Pittsburgh",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+      "color": "#003594",
+      "record": "6-6"
+    },
+    "228": {
+      "abbrev": "CLEM",
+      "name": "Clemson",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+      "color": "#f56600",
+      "record": "8-4"
+    },
+    "235": {
+      "abbrev": "MEM",
+      "name": "Memphis",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+      "color": "#004991",
+      "record": "8-4"
+    },
+    "239": {
+      "abbrev": "BAY",
+      "name": "Baylor",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+      "color": "#154734",
+      "record": "6-6"
+    },
+    "248": {
+      "abbrev": "HOU",
+      "name": "Houston",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+      "color": "#c8102e",
+      "record": "9-3"
+    },
+    "249": {
+      "abbrev": "UNT",
+      "name": "North Texas",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+      "color": "#068f33",
+      "record": "8-5"
+    },
+    "251": {
+      "abbrev": "TEX",
+      "name": "Texas",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+      "color": "#af5c37",
+      "record": "10-3"
+    },
+    "252": {
+      "abbrev": "BYU",
+      "name": "BYU",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+      "color": "#0047ba",
+      "record": "10-2"
+    },
+    "254": {
+      "abbrev": "UTAH",
+      "name": "Utah",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+      "color": "#be0000",
+      "record": "13-0"
+    },
+    "256": {
+      "abbrev": "JMU",
+      "name": "James Madison",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "color": "#450084",
+      "record": "9-3"
+    },
+    "258": {
+      "abbrev": "UVA",
+      "name": "Virginia",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+      "color": "#232d4b",
+      "record": "7-5"
+    },
+    "259": {
+      "abbrev": "VT",
+      "name": "Virginia Tech",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+      "color": "#6a2c3e",
+      "record": "6-6"
+    },
+    "264": {
+      "abbrev": "WASH",
+      "name": "Washington",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+      "color": "#33006f",
+      "record": "8-4"
+    },
+    "275": {
+      "abbrev": "WIS",
+      "name": "Wisconsin",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+      "color": "#a00000",
+      "record": "8-4"
+    },
+    "276": {
+      "abbrev": "MRSH",
+      "name": "Marshall",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+      "color": "#00b140",
+      "record": "7-5"
+    },
+    "290": {
+      "abbrev": "GASO",
+      "name": "Georgia Southern",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+      "color": "#041e42",
+      "record": "9-4"
+    },
+    "309": {
+      "abbrev": "UL",
+      "name": "Louisiana",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+      "color": "#ce181e",
+      "record": "9-3"
+    },
+    "326": {
+      "abbrev": "TXST",
+      "name": "Texas State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+      "color": "#501214",
+      "record": "7-5"
+    },
+    "333": {
+      "abbrev": "ALA",
+      "name": "Alabama",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+      "color": "#9e1b32",
+      "record": "9-3"
+    },
+    "338": {
+      "abbrev": "KENN",
+      "name": "Kennesaw State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+      "color": "#fdbb30",
+      "record": "6-6"
+    },
+    "349": {
+      "abbrev": "ARMY",
+      "name": "Army",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+      "color": "#000000",
+      "record": "6-5"
+    },
+    "356": {
+      "abbrev": "ILL",
+      "name": "Illinois",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+      "color": "#ff5f05",
+      "record": "6-6"
+    },
+    "2005": {
+      "abbrev": "AFA",
+      "name": "Air Force",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+      "color": "#003594",
+      "record": "9-3"
+    },
+    "2026": {
+      "abbrev": "APP",
+      "name": "App State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+      "color": "#000000",
+      "record": "7-5"
+    },
+    "2084": {
+      "abbrev": "BUFF",
+      "name": "Buffalo",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+      "color": "#005bbb",
+      "record": "9-4"
+    },
+    "2116": {
+      "abbrev": "UCF",
+      "name": "UCF",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+      "color": "#000000",
+      "record": "6-6"
+    },
+    "2117": {
+      "abbrev": "CMU",
+      "name": "Central Michigan",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+      "color": "#4c0027",
+      "record": "6-6"
+    },
+    "2132": {
+      "abbrev": "CIN",
+      "name": "Cincinnati",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+      "color": "#000000",
+      "record": "6-6"
+    },
+    "2226": {
+      "abbrev": "FAU",
+      "name": "Florida Atlantic",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+      "color": "#003366",
+      "record": "8-4"
+    },
+    "2294": {
+      "abbrev": "IOWA",
+      "name": "Iowa",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+      "color": "#231f20",
+      "record": "10-2"
+    },
+    "2335": {
+      "abbrev": "LIB",
+      "name": "Liberty",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+      "color": "#0a254e",
+      "record": "11-2"
+    },
+    "2348": {
+      "abbrev": "LT",
+      "name": "Louisiana Tech",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+      "color": "#003087",
+      "record": "9-4"
+    },
+    "2390": {
+      "abbrev": "MIA",
+      "name": "Miami",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+      "color": "#f47423",
+      "record": "11-2"
+    },
+    "2393": {
+      "abbrev": "MTSU",
+      "name": "Middle Tennessee",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+      "color": "#036eb7",
+      "record": "7-5"
+    },
+    "2439": {
+      "abbrev": "UNLV",
+      "name": "UNLV",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+      "color": "#cf0a2c",
+      "record": "8-4"
+    },
+    "2449": {
+      "abbrev": "NDSU",
+      "name": "North Dakota State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+      "color": "#01402A",
+      "record": "10-3"
+    },
+    "2483": {
+      "abbrev": "ORE",
+      "name": "Oregon",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+      "color": "#00934b",
+      "record": "8-4"
+    },
+    "2504": {
+      "abbrev": "PV",
+      "name": "Prairie View A&M",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+      "color": "#582c83",
+      "record": "8-5"
+    },
+    "2567": {
+      "abbrev": "SMU",
+      "name": "SMU",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+      "color": "#a80000",
+      "record": "7-5"
+    },
+    "2569": {
+      "abbrev": "SCST",
+      "name": "South Carolina State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+      "color": "#7d1315",
+      "record": "10-2"
+    },
+    "2579": {
+      "abbrev": "SC",
+      "name": "South Carolina",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+      "color": "#73000a",
+      "record": "6-6"
+    },
+    "2633": {
+      "abbrev": "TENN",
+      "name": "Tennessee",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+      "color": "#ff8200",
+      "record": "10-2"
+    },
+    "2636": {
+      "abbrev": "UTSA",
+      "name": "UTSA",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+      "color": "#0c2340",
+      "record": "11-2"
+    },
+    "2641": {
+      "abbrev": "TTU",
+      "name": "Texas Tech",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+      "color": "#da291c",
+      "record": "11-2"
+    },
+    "2649": {
+      "abbrev": "TOL",
+      "name": "Toledo",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+      "color": "#0b2240",
+      "record": "11-2"
+    },
+    "2655": {
+      "abbrev": "TULN",
+      "name": "Tulane",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+      "color": "#006747",
+      "record": "6-6"
+    },
+    "2711": {
+      "abbrev": "WMU",
+      "name": "Western Michigan",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+      "color": "#532e1f",
+      "record": "8-4"
+    },
+    "2751": {
+      "abbrev": "WYO",
+      "name": "Wyoming",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+      "color": "#492f24",
+      "record": "7-5"
+    },
+    "b2b2cd30-f1d0-11f1-b291-cf9a77883fca:0": {
+      "abbrev": "TTU/MIA",
+      "name": "TTU/MIA",
+      "placeholder": true
+    },
+    "35116f70-f1d1-11f1-afa2-c76bb6e63850:0": {
+      "abbrev": "IOWA/TEN",
+      "name": "IOWA/TEN",
+      "placeholder": true
+    },
+    "89c194a0-f1d1-11f1-b291-cf9a77883fca:0": {
+      "abbrev": "IND/BYU",
+      "name": "IND/BYU",
+      "placeholder": true
+    },
+    "ce032ed0-f1d1-11f1-912a-fb16f022341b:0": {
+      "abbrev": "BOIS/TEX",
+      "name": "BOIS/TEX",
+      "placeholder": true
+    },
+    "993e33a0-f1d3-11f1-b291-cf9a77883fca:0": {
+      "abbrev": "Rose Bowl Winner",
+      "name": "Rose Bowl Winner",
+      "placeholder": true
+    },
+    "993e33a0-f1d3-11f1-b291-cf9a77883fca:1": {
+      "abbrev": "Peach Bowl Winner",
+      "name": "Peach Bowl Winner",
+      "placeholder": true
+    },
+    "dd74f860-f1d3-11f1-a618-ab362c108947:0": {
+      "abbrev": "Cotton Bowl Classic Winner",
+      "name": "Cotton Bowl Classic Winner",
+      "placeholder": true
+    },
+    "dd74f860-f1d3-11f1-a618-ab362c108947:1": {
+      "abbrev": "Fiesta Bowl Winner",
+      "name": "Fiesta Bowl Winner",
+      "placeholder": true
+    },
+    "277202a0-f1d4-11f1-a618-ab362c108947:0": {
+      "abbrev": "Sugar Bowl Winner",
+      "name": "Sugar Bowl Winner",
+      "placeholder": true
+    },
+    "277202a0-f1d4-11f1-a618-ab362c108947:1": {
+      "abbrev": "Orange Bowl Winner",
+      "name": "Orange Bowl Winner",
+      "placeholder": true
+    }
+  },
+  "games": [
+    {
+      "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+      "bowl": "Cricket Celebration Bowl",
+      "shortName": "PV @ SCST",
+      "date": "2026-12-12T17:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/12 - 12:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2504",
+          "label": "PV",
+          "score": 0,
+          "winProb": 0.29,
+          "lineProb": 0.29
+        },
+        {
+          "key": "2569",
+          "label": "SCST",
+          "score": 0,
+          "winProb": 0.71,
+          "lineProb": 0.71
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+      "bowl": "IS4S Salute to Veterans Bowl",
+      "shortName": "KENN @ TLSA",
+      "date": "2026-12-15T22:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/15 - 5:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "338",
+          "label": "KENN",
+          "score": 0,
+          "winProb": 0.286,
+          "lineProb": 0.286
+        },
+        {
+          "key": "202",
+          "label": "TLSA",
+          "score": 0,
+          "winProb": 0.714,
+          "lineProb": 0.714
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+      "bowl": "Frisco Football Classic",
+      "shortName": "BUFF @ UNT",
+      "date": "2026-12-16T02:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/15 - 9:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2084",
+          "label": "BUFF",
+          "score": 0,
+          "winProb": 0.218,
+          "lineProb": 0.218
+        },
+        {
+          "key": "249",
+          "label": "UNT",
+          "score": 0,
+          "winProb": 0.782,
+          "lineProb": 0.782
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+      "bowl": "CURE Auto Insurance Boca Raton Bowl",
+      "shortName": "CONN @ FAU",
+      "date": "2026-12-18T16:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/18 - 11:00 AM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "41",
+          "label": "CONN",
+          "score": 0,
+          "winProb": 0.583,
+          "lineProb": 0.583
+        },
+        {
+          "key": "2226",
+          "label": "FAU",
+          "score": 0,
+          "winProb": 0.417,
+          "lineProb": 0.417
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+      "bowl": "Union Home Mortgage Gasparilla Bowl",
+      "shortName": "CIN @ ALA",
+      "date": "2026-12-18T19:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/18 - 2:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2132",
+          "label": "CIN",
+          "score": 0,
+          "winProb": 0.196,
+          "lineProb": 0.196
+        },
+        {
+          "key": "333",
+          "label": "ALA",
+          "score": 0,
+          "winProb": 0.804,
+          "lineProb": 0.804
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+      "bowl": "CFP First Round Game",
+      "shortName": "IU @ BYU",
+      "date": "2026-12-19T01:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/18 - 8:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "84",
+          "label": "IU",
+          "score": 0,
+          "winProb": 0.468,
+          "lineProb": 0.468
+        },
+        {
+          "key": "252",
+          "label": "BYU",
+          "score": 0,
+          "winProb": 0.532,
+          "lineProb": 0.532
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "918a84c0-f1cd-11f1-a618-ab362c108947",
+      "bowl": "CFP First Round Game",
+      "shortName": "IOWA @ TENN",
+      "date": "2026-12-19T17:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/19 - 12:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2294",
+          "label": "IOWA",
+          "score": 0,
+          "winProb": 0.363,
+          "lineProb": 0.363
+        },
+        {
+          "key": "2633",
+          "label": "TENN",
+          "score": 0,
+          "winProb": 0.637,
+          "lineProb": 0.637
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+      "bowl": "CFP First Round Game",
+      "shortName": "BOIS @ TEX",
+      "date": "2026-12-19T20:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/19 - 3:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "68",
+          "label": "BOIS",
+          "score": 0,
+          "winProb": 0.101,
+          "lineProb": 0.101
+        },
+        {
+          "key": "251",
+          "label": "TEX",
+          "score": 0,
+          "winProb": 0.899,
+          "lineProb": 0.899
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+      "bowl": "CFP First Round Game",
+      "shortName": "TTU @ MIA",
+      "date": "2026-12-20T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/19 - 7:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2641",
+          "label": "TTU",
+          "score": 0,
+          "winProb": 0.304,
+          "lineProb": 0.304
+        },
+        {
+          "key": "2390",
+          "label": "MIA",
+          "score": 0,
+          "winProb": 0.696,
+          "lineProb": 0.696
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+      "bowl": "Myrtle Beach Bowl",
+      "shortName": "APP @ MTSU",
+      "date": "2026-12-21T16:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/21 - 11:00 AM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2026",
+          "label": "APP",
+          "score": 0,
+          "winProb": 0.609,
+          "lineProb": 0.609
+        },
+        {
+          "key": "2393",
+          "label": "MTSU",
+          "score": 0,
+          "winProb": 0.391,
+          "lineProb": 0.391
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+      "bowl": "Famous Idaho Potato Bowl",
+      "shortName": "WMU @ TXST",
+      "date": "2026-12-21T19:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/21 - 2:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2711",
+          "label": "WMU",
+          "score": 0,
+          "winProb": 0.223,
+          "lineProb": 0.223
+        },
+        {
+          "key": "326",
+          "label": "TXST",
+          "score": 0,
+          "winProb": 0.777,
+          "lineProb": 0.777
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+      "bowl": "Sanders Grossman Law Puerto Rico Bowl",
+      "shortName": "DEL @ M-OH",
+      "date": "2026-12-22T18:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/22 - 1:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "48",
+          "label": "DEL",
+          "score": 0,
+          "winProb": 0.563,
+          "lineProb": 0.563
+        },
+        {
+          "key": "193",
+          "label": "M-OH",
+          "score": 0,
+          "winProb": 0.437,
+          "lineProb": 0.437
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "StaffDNA Cure Bowl",
+      "shortName": "TOL @ GASO",
+      "date": "2026-12-22T22:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/22 - 5:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2649",
+          "label": "TOL",
+          "score": 0,
+          "winProb": 0.282,
+          "lineProb": 0.282
+        },
+        {
+          "key": "290",
+          "label": "GASO",
+          "score": 0,
+          "winProb": 0.718,
+          "lineProb": 0.718
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "Radiance Technologies Independence Bowl",
+      "shortName": "ASU @ WASH",
+      "date": "2026-12-23T01:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/22 - 8:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "9",
+          "label": "ASU",
+          "score": 0,
+          "winProb": 0.343,
+          "lineProb": 0.343
+        },
+        {
+          "key": "264",
+          "label": "WASH",
+          "score": 0,
+          "winProb": 0.657,
+          "lineProb": 0.657
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "AWM New Orleans Bowl",
+      "shortName": "UL @ JXST",
+      "date": "2026-12-23T19:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/23 - 2:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "309",
+          "label": "UL",
+          "score": 0,
+          "winProb": 0.551,
+          "lineProb": 0.551
+        },
+        {
+          "key": "55",
+          "label": "JXST",
+          "score": 0,
+          "winProb": 0.449,
+          "lineProb": 0.449
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "Lockheed Martin Armed Forces Bowl",
+      "shortName": "UTSA @ AFA",
+      "date": "2026-12-23T22:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/23 - 5:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2636",
+          "label": "UTSA",
+          "score": 0,
+          "winProb": 0.278,
+          "lineProb": 0.278
+        },
+        {
+          "key": "2005",
+          "label": "AFA",
+          "score": 0,
+          "winProb": 0.722,
+          "lineProb": 0.722
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "San Diego County Credit Union Poinsettia Bowl",
+      "shortName": "STAN @ ORST",
+      "date": "2026-12-24T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/23 - 7:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "24",
+          "label": "STAN",
+          "score": 0,
+          "winProb": 0.457,
+          "lineProb": 0.457
+        },
+        {
+          "key": "204",
+          "label": "ORST",
+          "score": 0,
+          "winProb": 0.543,
+          "lineProb": 0.543
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "Frisco Bowl",
+      "shortName": "LIB @ UNM",
+      "date": "2026-12-24T02:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/23 - 9:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2335",
+          "label": "LIB",
+          "score": 0,
+          "winProb": 0.583,
+          "lineProb": 0.583
+        },
+        {
+          "key": "167",
+          "label": "UNM",
+          "score": 0,
+          "winProb": 0.417,
+          "lineProb": 0.417
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "Isleta New Mexico Bowl",
+      "shortName": "WYO @ TULN",
+      "date": "2026-12-24T19:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/24 - 2:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2751",
+          "label": "WYO",
+          "score": 0,
+          "winProb": 0.563,
+          "lineProb": 0.563
+        },
+        {
+          "key": "2655",
+          "label": "TULN",
+          "score": 0,
+          "winProb": 0.437,
+          "lineProb": 0.437
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+      "bowl": "Sheraton Hawaiʻi Bowl",
+      "shortName": "SDSU @ UNLV",
+      "date": "2026-12-25T00:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/24 - 7:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "21",
+          "label": "SDSU",
+          "score": 0,
+          "winProb": 0.449,
+          "lineProb": 0.449
+        },
+        {
+          "key": "2439",
+          "label": "UNLV",
+          "score": 0,
+          "winProb": 0.551,
+          "lineProb": 0.551
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+      "bowl": "Bad Boy Mowers Pinstripe Bowl",
+      "shortName": "UVA @ NU",
+      "date": "2026-12-26T17:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/26 - 12:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "258",
+          "label": "UVA",
+          "score": 0,
+          "winProb": 0.5,
+          "lineProb": 0.5
+        },
+        {
+          "key": "77",
+          "label": "NU",
+          "score": 0,
+          "winProb": 0.5,
+          "lineProb": 0.5
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+      "bowl": "Wasabi Fenway Bowl",
+      "shortName": "JMU @ PITT",
+      "date": "2026-12-26T19:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/26 - 2:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "256",
+          "label": "JMU",
+          "score": 0,
+          "winProb": 0.616,
+          "lineProb": 0.616
+        },
+        {
+          "key": "221",
+          "label": "PITT",
+          "score": 0,
+          "winProb": 0.384,
+          "lineProb": 0.384
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+      "bowl": "Duke's Mayo Bowl",
+      "shortName": "ILL @ UNC",
+      "date": "2026-12-26T20:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/26 - 3:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "356",
+          "label": "ILL",
+          "score": 0,
+          "winProb": 0.325,
+          "lineProb": 0.325
+        },
+        {
+          "key": "153",
+          "label": "UNC",
+          "score": 0,
+          "winProb": 0.675,
+          "lineProb": 0.675
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+      "bowl": "68 Ventures Bowl",
+      "shortName": "MRSH @ CMU",
+      "date": "2026-12-26T22:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/26 - 5:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "276",
+          "label": "MRSH",
+          "score": 0,
+          "winProb": 0.543,
+          "lineProb": 0.543
+        },
+        {
+          "key": "2117",
+          "label": "CMU",
+          "score": 0,
+          "winProb": 0.457,
+          "lineProb": 0.457
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "45228310-f1cf-11f1-a618-ab362c108947",
+      "bowl": "Cactus Bowl",
+      "shortName": "MINN @ UCF",
+      "date": "2026-12-27T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/26 - 7:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "135",
+          "label": "MINN",
+          "score": 0,
+          "winProb": 0.396,
+          "lineProb": 0.396
+        },
+        {
+          "key": "2116",
+          "label": "UCF",
+          "score": 0,
+          "winProb": 0.604,
+          "lineProb": 0.604
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+      "bowl": "Freedom Mortgage Military Bowl",
+      "shortName": "ARMY @ VT",
+      "date": "2026-12-28T19:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/28 - 2:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "349",
+          "label": "ARMY",
+          "score": 0,
+          "winProb": 0.417,
+          "lineProb": 0.417
+        },
+        {
+          "key": "259",
+          "label": "VT",
+          "score": 0,
+          "winProb": 0.583,
+          "lineProb": 0.583
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+      "bowl": "Holiday Bowl",
+      "shortName": "DUKE @ ARIZ",
+      "date": "2026-12-28T22:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/28 - 5:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "150",
+          "label": "DUKE",
+          "score": 0,
+          "winProb": 0.355,
+          "lineProb": 0.355
+        },
+        {
+          "key": "12",
+          "label": "ARIZ",
+          "score": 0,
+          "winProb": 0.645,
+          "lineProb": 0.645
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "761332d0-f1cf-11f1-a618-ab362c108947",
+      "bowl": "JLab Birmingham Bowl",
+      "shortName": "ECU @ SC",
+      "date": "2026-12-29T19:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/29 - 2:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "151",
+          "label": "ECU",
+          "score": 0,
+          "winProb": 0.188,
+          "lineProb": 0.188
+        },
+        {
+          "key": "2579",
+          "label": "SC",
+          "score": 0,
+          "winProb": 0.812,
+          "lineProb": 0.812
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+      "bowl": "Pop-Tarts Bowl",
+      "shortName": "OKST @ CLEM",
+      "date": "2026-12-29T22:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/29 - 5:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "197",
+          "label": "OKST",
+          "score": 0,
+          "winProb": 0.504,
+          "lineProb": 0.504
+        },
+        {
+          "key": "228",
+          "label": "CLEM",
+          "score": 0,
+          "winProb": 0.496,
+          "lineProb": 0.496
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+      "bowl": "Valero Alamo Bowl",
+      "shortName": "HOU @ ORE",
+      "date": "2026-12-30T02:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/29 - 9:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "248",
+          "label": "HOU",
+          "score": 0,
+          "winProb": 0.369,
+          "lineProb": 0.369
+        },
+        {
+          "key": "2483",
+          "label": "ORE",
+          "score": 0,
+          "winProb": 0.631,
+          "lineProb": 0.631
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+      "bowl": "TaxSlayer Gator Bowl",
+      "shortName": "LOU @ AUB",
+      "date": "2026-12-30T16:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/30 - 11:30 AM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "97",
+          "label": "LOU",
+          "score": 0,
+          "winProb": 0.3,
+          "lineProb": 0.3
+        },
+        {
+          "key": "2",
+          "label": "AUB",
+          "score": 0,
+          "winProb": 0.7,
+          "lineProb": 0.7
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+      "bowl": "Liberty Mutual Music City Bowl",
+      "shortName": "PSU @ UK",
+      "date": "2026-12-30T20:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/30 - 3:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "213",
+          "label": "PSU",
+          "score": 0,
+          "winProb": 0.417,
+          "lineProb": 0.417
+        },
+        {
+          "key": "96",
+          "label": "UK",
+          "score": 0,
+          "winProb": 0.583,
+          "lineProb": 0.583
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+      "bowl": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+      "shortName": "TBD @ UTAH",
+      "date": "2026-12-31T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/30 - 7:30 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "TTU/MIA",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": "254",
+          "label": "UTAH",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+      "bowl": "ReliaQuest Bowl",
+      "shortName": "FLA @ NEB",
+      "date": "2026-12-31T17:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/31 - 12:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "57",
+          "label": "FLA",
+          "score": 0,
+          "winProb": 0.572,
+          "lineProb": 0.572
+        },
+        {
+          "key": "158",
+          "label": "NEB",
+          "score": 0,
+          "winProb": 0.428,
+          "lineProb": 0.428
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+      "bowl": "Tony the Tiger Sun Bowl",
+      "shortName": "SMU @ UCLA",
+      "date": "2026-12-31T19:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/31 - 2:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "2567",
+          "label": "SMU",
+          "score": 0,
+          "winProb": 0.343,
+          "lineProb": 0.343
+        },
+        {
+          "key": "26",
+          "label": "UCLA",
+          "score": 0,
+          "winProb": 0.657,
+          "lineProb": 0.657
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+      "bowl": "Las Vegas Bowl",
+      "shortName": "USC @ MISS",
+      "date": "2026-12-31T20:45:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/31 - 3:45 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "30",
+          "label": "USC",
+          "score": 0,
+          "winProb": 0.496,
+          "lineProb": 0.496
+        },
+        {
+          "key": "145",
+          "label": "MISS",
+          "score": 0,
+          "winProb": 0.504,
+          "lineProb": 0.504
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+      "bowl": "Kinder's Texas Bowl",
+      "shortName": "BAY @ MIZ",
+      "date": "2027-01-01T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "12/31 - 7:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "239",
+          "label": "BAY",
+          "score": 0,
+          "winProb": 0.407,
+          "lineProb": 0.407
+        },
+        {
+          "key": "142",
+          "label": "MIZ",
+          "score": 0,
+          "winProb": 0.593,
+          "lineProb": 0.593
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+      "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "shortName": "TBD @ ND",
+      "date": "2027-01-01T17:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/1 - 12:00 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "IOWA/TEN",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": "87",
+          "label": "ND",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+      "bowl": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+      "shortName": "TBD @ UGA",
+      "date": "2027-01-01T21:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/1 - 4:00 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "IND/BYU",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": "61",
+          "label": "UGA",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+      "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+      "shortName": "TBD @ WAKE",
+      "date": "2027-01-02T01:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/1 - 8:00 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "BOIS/TEX",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": "154",
+          "label": "WAKE",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+      "bowl": "Ethos Citrus Bowl",
+      "shortName": "OU @ WIS",
+      "date": "2027-01-02T17:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/2 - 12:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "201",
+          "label": "OU",
+          "score": 0,
+          "winProb": 0.637,
+          "lineProb": 0.637
+        },
+        {
+          "key": "275",
+          "label": "WIS",
+          "score": 0,
+          "winProb": 0.363,
+          "lineProb": 0.363
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+      "bowl": "SERVPRO First Responder Bowl",
+      "shortName": "MEM @ LT",
+      "date": "2027-01-02T20:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/2 - 3:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "235",
+          "label": "MEM",
+          "score": 0,
+          "winProb": 0.583,
+          "lineProb": 0.583
+        },
+        {
+          "key": "2348",
+          "label": "LT",
+          "score": 0,
+          "winProb": 0.417,
+          "lineProb": 0.417
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+      "bowl": "Snoop Dogg Arizona Bowl",
+      "shortName": "OHIO @ NDSU",
+      "date": "2027-01-02T21:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/2 - 4:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "195",
+          "label": "OHIO",
+          "score": 0,
+          "winProb": 0.218,
+          "lineProb": 0.218
+        },
+        {
+          "key": "2449",
+          "label": "NDSU",
+          "score": 0,
+          "winProb": 0.782,
+          "lineProb": 0.782
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+      "bowl": "AutoZone Liberty Bowl",
+      "shortName": "ISU @ LSU",
+      "date": "2027-01-03T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/2 - 7:30 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "66",
+          "label": "ISU",
+          "score": 0,
+          "winProb": 0.309,
+          "lineProb": 0.309
+        },
+        {
+          "key": "99",
+          "label": "LSU",
+          "score": 0,
+          "winProb": 0.691,
+          "lineProb": 0.691
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+      "bowl": "College Football Playoff Semifinal at the Capital One Orange Bowl",
+      "shortName": "TBD @ TBD",
+      "date": "2027-01-15T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/14 - 7:30 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "Rose Bowl Winner",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": null,
+          "label": "Peach Bowl Winner",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "dd74f860-f1d3-11f1-a618-ab362c108947",
+      "bowl": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+      "shortName": "TBD @ TBD",
+      "date": "2027-01-16T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/15 - 7:30 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "Cotton Bowl Classic Winner",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": null,
+          "label": "Fiesta Bowl Winner",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    },
+    {
+      "id": "277202a0-f1d4-11f1-a618-ab362c108947",
+      "bowl": "College Football Playoff National Championship Presented by AT&T",
+      "shortName": "TBD @ TBD",
+      "date": "2027-01-26T00:30:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/25 - 7:30 PM EST",
+      "probSource": "none",
+      "winner": null,
+      "teams": [
+        {
+          "key": null,
+          "label": "Sugar Bowl Winner",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        },
+        {
+          "key": null,
+          "label": "Orange Bowl Winner",
+          "score": 0,
+          "winProb": null,
+          "lineProb": null
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "375808f0-f593-11f1-b280-c394694a987c",
+      "name": "Daniel's 1st Entry",
+      "displayName": "Daniel",
+      "member": "danwoodworth.dw",
+      "points": 0,
+      "correct": 0,
+      "wrong": 0,
+      "pending": 47,
+      "rank": 1,
+      "behind": 0,
+      "maxPoints": 0,
+      "tiebreakGuess": null,
+      "winProb": 0.3333,
+      "tieProb": 1,
+      "status": "tiebreak",
+      "expectedPoints": 0,
+      "expectedRank": 1,
+      "mostLikelyFinish": 1,
+      "rankDist": [
+        1,
+        0,
+        0
+      ],
+      "keyGames": [],
+      "paths": null,
+      "picks": [
+        {
+          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "dd74f860-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        }
+      ]
+    },
+    {
+      "id": "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa",
+      "name": "Grandpa Steve",
+      "displayName": "Grandpa Steve",
+      "member": "Grandpa Steve - GBR",
+      "points": 0,
+      "correct": 0,
+      "wrong": 0,
+      "pending": 47,
+      "rank": 1,
+      "behind": 0,
+      "maxPoints": 0,
+      "tiebreakGuess": null,
+      "winProb": 0.3333,
+      "tieProb": 1,
+      "status": "tiebreak",
+      "expectedPoints": 0,
+      "expectedRank": 1,
+      "mostLikelyFinish": 1,
+      "rankDist": [
+        1,
+        0,
+        0
+      ],
+      "keyGames": [],
+      "paths": null,
+      "picks": [
+        {
+          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "dd74f860-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        }
+      ]
+    },
+    {
+      "id": "c670c990-f3fa-11f1-b096-e922e1ddc817",
+      "name": "Todd's 1st Entry",
+      "displayName": "Todd",
+      "member": "Todderz",
+      "points": 0,
+      "correct": 0,
+      "wrong": 0,
+      "pending": 47,
+      "rank": 1,
+      "behind": 0,
+      "maxPoints": 0,
+      "tiebreakGuess": null,
+      "winProb": 0.3333,
+      "tieProb": 1,
+      "status": "tiebreak",
+      "expectedPoints": 0,
+      "expectedRank": 1,
+      "mostLikelyFinish": 1,
+      "rankDist": [
+        1,
+        0,
+        0
+      ],
+      "keyGames": [],
+      "paths": null,
+      "picks": [
+        {
+          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "dd74f860-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        }
+      ]
+    }
+  ],
+  "picksVisible": false,
+  "lockDate": "2026-12-12T17:00:00.000Z",
+  "group": {
+    "id": "9532dab8-7c78-4308-8acc-5543f41fb4c9",
+    "name": "Run the Ball & Rhule the Bowl! (2026)",
+    "size": 3
+  },
+  "season": 2026,
+  "awards": {
+    "hallOfShame": [],
+    "braggingRights": [],
+    "stats": {}
+  },
+  "history": []
+}

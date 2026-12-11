@@ -1,0 +1,2851 @@
+{
+  "fetchedAt": "2026-12-11T19:21:49.464Z",
+  "season": 2026,
+  "challengeKey": "college-football-bowl-mania-2026",
+  "lockDate": "2026-12-12T17:00:00.000Z",
+  "picksVisible": false,
+  "scoringFormat": "standard",
+  "group": {
+    "id": "9532dab8-7c78-4308-8acc-5543f41fb4c9",
+    "name": "Run the Ball & Rhule the Bowl! (2026)",
+    "size": 3
+  },
+  "games": [
+    {
+      "id": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+      "eventId": "401874421",
+      "bowl": "Cricket Celebration Bowl",
+      "shortName": "PV @ SCST",
+      "date": "2026-12-12T17:00:00.000Z",
+      "displayOrder": 0,
+      "status": "scheduled",
+      "statusDetail": "12/12 - 12:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "SCST -7",
+        "overUnder": 56.5
+      },
+      "teams": [
+        {
+          "outcomeId": "b5a26fe1-f1cc-11f1-a618-ab362c108947",
+          "teamId": "2504",
+          "abbrev": "PV",
+          "name": "Prairie View A&M Panthers",
+          "shortName": "Prairie View A&M",
+          "record": "8-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+          "color": "#582c83",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 227,
+          "spread": 7,
+          "pickPct": {
+            "standard": 0.044,
+            "spread": 0.1334,
+            "confidence": 0.0482
+          }
+        },
+        {
+          "outcomeId": "b5a26fe2-f1cc-11f1-a618-ab362c108947",
+          "teamId": "2569",
+          "abbrev": "SCST",
+          "name": "South Carolina State Bulldogs",
+          "shortName": "South Carolina State",
+          "record": "10-2",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+          "color": "#7d1315",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -296,
+          "spread": -7,
+          "pickPct": {
+            "standard": 0.956,
+            "spread": 0.8666,
+            "confidence": 0.9518
+          }
+        }
+      ]
+    },
+    {
+      "id": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+      "eventId": "401874403",
+      "bowl": "IS4S Salute to Veterans Bowl",
+      "shortName": "KENN @ TLSA",
+      "date": "2026-12-15T22:30:00.000Z",
+      "displayOrder": 1,
+      "status": "scheduled",
+      "statusDetail": "12/15 - 5:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "TLSA -7",
+        "overUnder": 53.5
+      },
+      "teams": [
+        {
+          "outcomeId": "d4d9ec31-f1cc-11f1-afa2-c76bb6e63850",
+          "teamId": "338",
+          "abbrev": "KENN",
+          "name": "Kennesaw State Owls",
+          "shortName": "Kennesaw State",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+          "color": "#fdbb30",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 235,
+          "spread": 7,
+          "pickPct": {
+            "spread": 0.3329,
+            "standard": 0.0917,
+            "confidence": 0.0698
+          }
+        },
+        {
+          "outcomeId": "d4d9ec32-f1cc-11f1-afa2-c76bb6e63850",
+          "teamId": "202",
+          "abbrev": "TLSA",
+          "name": "Tulsa Golden Hurricane",
+          "shortName": "Tulsa",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+          "color": "#003595",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -290,
+          "spread": -7,
+          "pickPct": {
+            "confidence": 0.9302,
+            "standard": 0.9083,
+            "spread": 0.6671
+          }
+        }
+      ]
+    },
+    {
+      "id": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+      "eventId": "401874404",
+      "bowl": "Frisco Football Classic",
+      "shortName": "BUFF @ UNT",
+      "date": "2026-12-16T02:00:00.000Z",
+      "displayOrder": 2,
+      "status": "scheduled",
+      "statusDetail": "12/15 - 9:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UNT -11.5",
+        "overUnder": 57.5
+      },
+      "teams": [
+        {
+          "outcomeId": "0523fbb2-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "2084",
+          "abbrev": "BUFF",
+          "name": "Buffalo Bulls",
+          "shortName": "Buffalo",
+          "record": "9-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+          "color": "#005bbb",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 340,
+          "spread": 11.5,
+          "pickPct": {
+            "spread": 0.3324,
+            "confidence": 0.1677,
+            "standard": 0.2446
+          }
+        },
+        {
+          "outcomeId": "0523fbb1-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "249",
+          "abbrev": "UNT",
+          "name": "North Texas Mean Green",
+          "shortName": "North Texas",
+          "record": "8-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+          "color": "#068f33",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -440,
+          "spread": -11.5,
+          "pickPct": {
+            "confidence": 0.8323,
+            "standard": 0.7554,
+            "spread": 0.6676
+          }
+        }
+      ]
+    },
+    {
+      "id": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+      "eventId": "401874405",
+      "bowl": "CURE Auto Insurance Boca Raton Bowl",
+      "shortName": "CONN @ FAU",
+      "date": "2026-12-18T16:00:00.000Z",
+      "displayOrder": 4,
+      "status": "scheduled",
+      "statusDetail": "12/18 - 11:00 AM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "CONN -3",
+        "overUnder": 65.5
+      },
+      "teams": [
+        {
+          "outcomeId": "347c3121-f1cd-11f1-afa2-c76bb6e63850",
+          "teamId": "41",
+          "abbrev": "CONN",
+          "name": "UConn Huskies",
+          "shortName": "UConn",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+          "color": "#0c2340",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -155,
+          "spread": -3,
+          "pickPct": {
+            "spread": 0.2802,
+            "standard": 0.278,
+            "confidence": 0.3379
+          }
+        },
+        {
+          "outcomeId": "347c3122-f1cd-11f1-afa2-c76bb6e63850",
+          "teamId": "2226",
+          "abbrev": "FAU",
+          "name": "Florida Atlantic Owls",
+          "shortName": "Florida Atlantic",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+          "color": "#003366",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 130,
+          "spread": 3,
+          "pickPct": {
+            "standard": 0.722,
+            "confidence": 0.6621,
+            "spread": 0.7198
+          }
+        }
+      ]
+    },
+    {
+      "id": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+      "eventId": "401874406",
+      "bowl": "Union Home Mortgage Gasparilla Bowl",
+      "shortName": "CIN @ ALA",
+      "date": "2026-12-18T19:30:00.000Z",
+      "displayOrder": 5,
+      "status": "scheduled",
+      "statusDetail": "12/18 - 2:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "ALA -13.5",
+        "overUnder": 54.5
+      },
+      "teams": [
+        {
+          "outcomeId": "4b3db141-f1cd-11f1-afa2-c76bb6e63850",
+          "teamId": "2132",
+          "abbrev": "CIN",
+          "name": "Cincinnati Bearcats",
+          "shortName": "Cincinnati",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+          "color": "#000000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 390,
+          "spread": 13.5,
+          "pickPct": {
+            "standard": 0.0365,
+            "confidence": 0.0334,
+            "spread": 0.3111
+          }
+        },
+        {
+          "outcomeId": "4b3db142-f1cd-11f1-afa2-c76bb6e63850",
+          "teamId": "333",
+          "abbrev": "ALA",
+          "name": "Alabama Crimson Tide",
+          "shortName": "Alabama",
+          "record": "9-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+          "color": "#9e1b32",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -520,
+          "spread": -13.5,
+          "pickPct": {
+            "standard": 0.9635,
+            "confidence": 0.9666,
+            "spread": 0.6889
+          }
+        }
+      ]
+    },
+    {
+      "id": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+      "eventId": "401874295",
+      "bowl": "CFP First Round Game",
+      "shortName": "IU @ BYU",
+      "date": "2026-12-19T01:00:00.000Z",
+      "displayOrder": 6,
+      "status": "scheduled",
+      "statusDetail": "12/18 - 8:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "BYU -1.5",
+        "overUnder": 43.5
+      },
+      "teams": [
+        {
+          "outcomeId": "677b9ca0-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "84",
+          "abbrev": "IU",
+          "name": "Indiana Hoosiers",
+          "shortName": "Indiana",
+          "record": "11-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+          "color": "#970310",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 105,
+          "spread": 1.5,
+          "pickPct": {
+            "confidence": 0.6367,
+            "spread": 0.6437,
+            "standard": 0.6708
+          }
+        },
+        {
+          "outcomeId": "677b9ca1-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "252",
+          "abbrev": "BYU",
+          "name": "BYU Cougars",
+          "shortName": "BYU",
+          "record": "10-2",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+          "color": "#0047ba",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -125,
+          "spread": -1.5,
+          "pickPct": {
+            "spread": 0.3563,
+            "confidence": 0.3633,
+            "standard": 0.3292
+          }
+        }
+      ]
+    },
+    {
+      "id": "918a84c0-f1cd-11f1-a618-ab362c108947",
+      "eventId": "401874296",
+      "bowl": "CFP First Round Game",
+      "shortName": "IOWA @ TENN",
+      "date": "2026-12-19T17:00:00.000Z",
+      "displayOrder": 7,
+      "status": "scheduled",
+      "statusDetail": "12/19 - 12:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "TENN -4",
+        "overUnder": 36.5
+      },
+      "teams": [
+        {
+          "outcomeId": "918a84c1-f1cd-11f1-a618-ab362c108947",
+          "teamId": "2294",
+          "abbrev": "IOWA",
+          "name": "Iowa Hawkeyes",
+          "shortName": "Iowa",
+          "record": "10-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+          "color": "#231f20",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 164,
+          "spread": 4,
+          "pickPct": {
+            "confidence": 0.2454,
+            "standard": 0.2664,
+            "spread": 0.5133
+          }
+        },
+        {
+          "outcomeId": "918a84c2-f1cd-11f1-a618-ab362c108947",
+          "teamId": "2633",
+          "abbrev": "TENN",
+          "name": "Tennessee Volunteers",
+          "shortName": "Tennessee",
+          "record": "10-2",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+          "color": "#ff8200",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -198,
+          "spread": -4,
+          "pickPct": {
+            "standard": 0.7336,
+            "spread": 0.4867,
+            "confidence": 0.7546
+          }
+        }
+      ]
+    },
+    {
+      "id": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+      "eventId": "401874297",
+      "bowl": "CFP First Round Game",
+      "shortName": "BOIS @ TEX",
+      "date": "2026-12-19T20:30:00.000Z",
+      "displayOrder": 8,
+      "status": "scheduled",
+      "statusDetail": "12/19 - 3:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "TEX -20.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "a5ec42f1-f1cd-11f1-afa2-c76bb6e63850",
+          "teamId": "68",
+          "abbrev": "BOIS",
+          "name": "Boise State Broncos",
+          "shortName": "Boise State",
+          "record": "11-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+          "color": "#0033a0",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 850,
+          "spread": 20.5,
+          "pickPct": {
+            "standard": 0.0889,
+            "confidence": 0.0734,
+            "spread": 0.6827
+          }
+        },
+        {
+          "outcomeId": "a5ec42f2-f1cd-11f1-afa2-c76bb6e63850",
+          "teamId": "251",
+          "abbrev": "TEX",
+          "name": "Texas Longhorns",
+          "shortName": "Texas",
+          "record": "10-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+          "color": "#af5c37",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -1450,
+          "spread": -20.5,
+          "pickPct": {
+            "standard": 0.9111,
+            "confidence": 0.9266,
+            "spread": 0.3173
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+      "eventId": "401874298",
+      "bowl": "CFP First Round Game",
+      "shortName": "TTU @ MIA",
+      "date": "2026-12-20T00:30:00.000Z",
+      "displayOrder": 9,
+      "status": "scheduled",
+      "statusDetail": "12/19 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "MIA -7",
+        "overUnder": 64.5
+      },
+      "teams": [
+        {
+          "outcomeId": "c5be9fb1-f1cd-11f1-a618-ab362c108947",
+          "teamId": "2641",
+          "abbrev": "TTU",
+          "name": "Texas Tech Red Raiders",
+          "shortName": "Texas Tech",
+          "record": "11-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+          "color": "#da291c",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 215,
+          "spread": 7,
+          "pickPct": {
+            "standard": 0.2811,
+            "spread": 0.5474,
+            "confidence": 0.2345
+          }
+        },
+        {
+          "outcomeId": "c5be9fb2-f1cd-11f1-a618-ab362c108947",
+          "teamId": "2390",
+          "abbrev": "MIA",
+          "name": "Miami Hurricanes",
+          "shortName": "Miami",
+          "record": "11-2",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+          "color": "#f47423",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -265,
+          "spread": -7,
+          "pickPct": {
+            "spread": 0.4526,
+            "confidence": 0.7655,
+            "standard": 0.7189
+          }
+        }
+      ]
+    },
+    {
+      "id": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+      "eventId": "401874407",
+      "bowl": "Myrtle Beach Bowl",
+      "shortName": "APP @ MTSU",
+      "date": "2026-12-21T16:00:00.000Z",
+      "displayOrder": 10,
+      "status": "scheduled",
+      "statusDetail": "12/21 - 11:00 AM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "APP -3.5",
+        "overUnder": 52.5
+      },
+      "teams": [
+        {
+          "outcomeId": "e1730fc1-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "2026",
+          "abbrev": "APP",
+          "name": "App State Mountaineers",
+          "shortName": "App State",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+          "color": "#000000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -175,
+          "spread": -3.5,
+          "pickPct": {
+            "standard": 0.8385,
+            "spread": 0.7272,
+            "confidence": 0.8505
+          }
+        },
+        {
+          "outcomeId": "e1730fc2-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "2393",
+          "abbrev": "MTSU",
+          "name": "Middle Tennessee Blue Raiders",
+          "shortName": "Middle Tennessee",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+          "color": "#036eb7",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 145,
+          "spread": 3.5,
+          "pickPct": {
+            "spread": 0.2728,
+            "confidence": 0.1495,
+            "standard": 0.1615
+          }
+        }
+      ]
+    },
+    {
+      "id": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+      "eventId": "401874408",
+      "bowl": "Famous Idaho Potato Bowl",
+      "shortName": "WMU @ TXST",
+      "date": "2026-12-21T19:30:00.000Z",
+      "displayOrder": 11,
+      "status": "scheduled",
+      "statusDetail": "12/21 - 2:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "TXST -12.5",
+        "overUnder": 56.5
+      },
+      "teams": [
+        {
+          "outcomeId": "f6942651-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "2711",
+          "abbrev": "WMU",
+          "name": "Western Michigan Broncos",
+          "shortName": "Western Michigan",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+          "color": "#532e1f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 330,
+          "spread": 12.5,
+          "pickPct": {
+            "standard": 0.7076,
+            "confidence": 0.5062,
+            "spread": 0.6757
+          }
+        },
+        {
+          "outcomeId": "f6942652-f1cd-11f1-b291-cf9a77883fca",
+          "teamId": "326",
+          "abbrev": "TXST",
+          "name": "Texas State Bobcats",
+          "shortName": "Texas State",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+          "color": "#501214",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -425,
+          "spread": -12.5,
+          "pickPct": {
+            "confidence": 0.4938,
+            "spread": 0.3243,
+            "standard": 0.2924
+          }
+        }
+      ]
+    },
+    {
+      "id": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+      "eventId": "401874409",
+      "bowl": "Sanders Grossman Law Puerto Rico Bowl",
+      "shortName": "DEL @ M-OH",
+      "date": "2026-12-22T18:30:00.000Z",
+      "displayOrder": 12,
+      "status": "scheduled",
+      "statusDetail": "12/22 - 1:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "DEL -3",
+        "overUnder": 55.5
+      },
+      "teams": [
+        {
+          "outcomeId": "1061fc11-f1ce-11f1-afa2-c76bb6e63850",
+          "teamId": "48",
+          "abbrev": "DEL",
+          "name": "Delaware Blue Hens",
+          "shortName": "Delaware",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+          "color": "#00539f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -142,
+          "spread": -3,
+          "pickPct": {
+            "spread": 0.1542,
+            "standard": 0.0857,
+            "confidence": 0.1555
+          }
+        },
+        {
+          "outcomeId": "1061fc12-f1ce-11f1-afa2-c76bb6e63850",
+          "teamId": "193",
+          "abbrev": "M-OH",
+          "name": "Miami (OH) RedHawks",
+          "shortName": "Miami (OH)",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+          "color": "#c41230",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 120,
+          "spread": 3,
+          "pickPct": {
+            "spread": 0.8458,
+            "confidence": 0.8445,
+            "standard": 0.9143
+          }
+        }
+      ]
+    },
+    {
+      "id": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874410",
+      "bowl": "StaffDNA Cure Bowl",
+      "shortName": "TOL @ GASO",
+      "date": "2026-12-22T22:00:00.000Z",
+      "displayOrder": 13,
+      "status": "scheduled",
+      "statusDetail": "12/22 - 5:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "GASO -7.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "23633fe1-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2649",
+          "abbrev": "TOL",
+          "name": "Toledo Rockets",
+          "shortName": "Toledo",
+          "record": "11-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+          "color": "#0b2240",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 240,
+          "spread": 7.5,
+          "pickPct": {
+            "standard": 0.7526,
+            "spread": 0.7333,
+            "confidence": 0.5928
+          }
+        },
+        {
+          "outcomeId": "23633fe2-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "290",
+          "abbrev": "GASO",
+          "name": "Georgia Southern Eagles",
+          "shortName": "Georgia Southern",
+          "record": "9-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+          "color": "#041e42",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -298,
+          "spread": -7.5,
+          "pickPct": {
+            "spread": 0.2667,
+            "standard": 0.2474,
+            "confidence": 0.4072
+          }
+        }
+      ]
+    },
+    {
+      "id": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874411",
+      "bowl": "Radiance Technologies Independence Bowl",
+      "shortName": "ASU @ WASH",
+      "date": "2026-12-23T01:30:00.000Z",
+      "displayOrder": 14,
+      "status": "scheduled",
+      "statusDetail": "12/22 - 8:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "WASH -5.5",
+        "overUnder": 49.5
+      },
+      "teams": [
+        {
+          "outcomeId": "3c156c71-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "9",
+          "abbrev": "ASU",
+          "name": "Arizona State Sun Devils",
+          "shortName": "Arizona State",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+          "color": "#ffc627",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 180,
+          "spread": 5.5,
+          "pickPct": {
+            "spread": 0.1306,
+            "confidence": 0.0508,
+            "standard": 0.0526
+          }
+        },
+        {
+          "outcomeId": "3c156c72-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "264",
+          "abbrev": "WASH",
+          "name": "Washington Huskies",
+          "shortName": "Washington",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+          "color": "#33006f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -218,
+          "spread": -5.5,
+          "pickPct": {
+            "standard": 0.9474,
+            "confidence": 0.9492,
+            "spread": 0.8694
+          }
+        }
+      ]
+    },
+    {
+      "id": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874412",
+      "bowl": "AWM New Orleans Bowl",
+      "shortName": "UL @ JXST",
+      "date": "2026-12-23T19:00:00.000Z",
+      "displayOrder": 15,
+      "status": "scheduled",
+      "statusDetail": "12/23 - 2:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UL -2.5",
+        "overUnder": 50.5
+      },
+      "teams": [
+        {
+          "outcomeId": "5de98ca1-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "309",
+          "abbrev": "UL",
+          "name": "Louisiana Ragin' Cajuns",
+          "shortName": "Louisiana",
+          "record": "9-3",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+          "color": "#ce181e",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -135,
+          "spread": -2.5,
+          "pickPct": {
+            "spread": 0.3679,
+            "confidence": 0.2729,
+            "standard": 0.2748
+          }
+        },
+        {
+          "outcomeId": "5de98ca2-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "55",
+          "abbrev": "JXST",
+          "name": "Jacksonville State Gamecocks",
+          "shortName": "Jacksonville State",
+          "record": "10-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+          "color": "#cc0000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 114,
+          "spread": 2.5,
+          "pickPct": {
+            "spread": 0.6321,
+            "standard": 0.7252,
+            "confidence": 0.7271
+          }
+        }
+      ]
+    },
+    {
+      "id": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874413",
+      "bowl": "Lockheed Martin Armed Forces Bowl",
+      "shortName": "UTSA @ AFA",
+      "date": "2026-12-23T22:30:00.000Z",
+      "displayOrder": 16,
+      "status": "scheduled",
+      "statusDetail": "12/23 - 5:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "AF -7.5",
+        "overUnder": 53.5
+      },
+      "teams": [
+        {
+          "outcomeId": "711562e1-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2636",
+          "abbrev": "UTSA",
+          "name": "UTSA Roadrunners",
+          "shortName": "UTSA",
+          "record": "11-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+          "color": "#0c2340",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 245,
+          "spread": 7.5,
+          "pickPct": {
+            "confidence": 0.6394,
+            "spread": 0.7481,
+            "standard": 0.7663
+          }
+        },
+        {
+          "outcomeId": "711562e2-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2005",
+          "abbrev": "AFA",
+          "name": "Air Force Falcons",
+          "shortName": "Air Force",
+          "record": "9-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+          "color": "#003594",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -305,
+          "spread": -7.5,
+          "pickPct": {
+            "spread": 0.2519,
+            "standard": 0.2337,
+            "confidence": 0.3606
+          }
+        }
+      ]
+    },
+    {
+      "id": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401915245",
+      "bowl": "San Diego County Credit Union Poinsettia Bowl",
+      "shortName": "STAN @ ORST",
+      "date": "2026-12-24T00:30:00.000Z",
+      "displayOrder": 17,
+      "status": "scheduled",
+      "statusDetail": "12/23 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "ORST -2.5",
+        "overUnder": 65.5
+      },
+      "teams": [
+        {
+          "outcomeId": "8c2862d1-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "24",
+          "abbrev": "STAN",
+          "name": "Stanford Cardinal",
+          "shortName": "Stanford",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+          "color": "#8c1515",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 110,
+          "spread": 2.5,
+          "pickPct": {
+            "spread": 0.2499,
+            "confidence": 0.1711,
+            "standard": 0.1837
+          }
+        },
+        {
+          "outcomeId": "8c2862d2-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "204",
+          "abbrev": "ORST",
+          "name": "Oregon State Beavers",
+          "shortName": "Oregon State",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+          "color": "#dc4405",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -130,
+          "spread": -2.5,
+          "pickPct": {
+            "confidence": 0.8289,
+            "standard": 0.8163,
+            "spread": 0.7501
+          }
+        }
+      ]
+    },
+    {
+      "id": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874414",
+      "bowl": "Frisco Bowl",
+      "shortName": "LIB @ UNM",
+      "date": "2026-12-24T02:00:00.000Z",
+      "displayOrder": 18,
+      "status": "scheduled",
+      "statusDetail": "12/23 - 9:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "LIB -3",
+        "overUnder": 42.5
+      },
+      "teams": [
+        {
+          "outcomeId": "a7deceb1-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2335",
+          "abbrev": "LIB",
+          "name": "Liberty Flames",
+          "shortName": "Liberty",
+          "record": "11-2",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+          "color": "#0a254e",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -155,
+          "spread": -3,
+          "pickPct": {
+            "standard": 0.2522,
+            "confidence": 0.3063,
+            "spread": 0.2668
+          }
+        },
+        {
+          "outcomeId": "a7deceb2-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "167",
+          "abbrev": "UNM",
+          "name": "New Mexico Lobos",
+          "shortName": "New Mexico",
+          "record": "11-2",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+          "color": "#ba0c2f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 130,
+          "spread": 3,
+          "pickPct": {
+            "standard": 0.7478,
+            "confidence": 0.6937,
+            "spread": 0.7332
+          }
+        }
+      ]
+    },
+    {
+      "id": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874415",
+      "bowl": "Isleta New Mexico Bowl",
+      "shortName": "WYO @ TULN",
+      "date": "2026-12-24T19:30:00.000Z",
+      "displayOrder": 19,
+      "status": "scheduled",
+      "statusDetail": "12/24 - 2:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "WYO -2.5",
+        "overUnder": 45.5
+      },
+      "teams": [
+        {
+          "outcomeId": "bd948421-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2751",
+          "abbrev": "WYO",
+          "name": "Wyoming Cowboys",
+          "shortName": "Wyoming",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+          "color": "#492f24",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -142,
+          "spread": -2.5,
+          "pickPct": {
+            "confidence": 0.7724,
+            "spread": 0.5688,
+            "standard": 0.6943
+          }
+        },
+        {
+          "outcomeId": "bd948422-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2655",
+          "abbrev": "TULN",
+          "name": "Tulane Green Wave",
+          "shortName": "Tulane",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+          "color": "#006747",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 120,
+          "spread": 2.5,
+          "pickPct": {
+            "standard": 0.3057,
+            "confidence": 0.2276,
+            "spread": 0.4312
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+      "eventId": "401874416",
+      "bowl": "Sheraton Hawaiʻi Bowl",
+      "shortName": "SDSU @ UNLV",
+      "date": "2026-12-25T00:00:00.000Z",
+      "displayOrder": 20,
+      "status": "scheduled",
+      "statusDetail": "12/24 - 7:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UNLV -1.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "ce964e71-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "21",
+          "abbrev": "SDSU",
+          "name": "San Diego State Aztecs",
+          "shortName": "San Diego State",
+          "record": "6-7",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+          "color": "#a6192e",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 114,
+          "spread": 1.5,
+          "pickPct": {
+            "standard": 0.0929,
+            "spread": 0.1877,
+            "confidence": 0.0966
+          }
+        },
+        {
+          "outcomeId": "ce964e72-f1ce-11f1-b291-cf9a77883fca",
+          "teamId": "2439",
+          "abbrev": "UNLV",
+          "name": "UNLV Rebels",
+          "shortName": "UNLV",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+          "color": "#cf0a2c",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -135,
+          "spread": -1.5,
+          "pickPct": {
+            "spread": 0.8123,
+            "confidence": 0.9034,
+            "standard": 0.9071
+          }
+        }
+      ]
+    },
+    {
+      "id": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+      "eventId": "401874417",
+      "bowl": "Bad Boy Mowers Pinstripe Bowl",
+      "shortName": "UVA @ NU",
+      "date": "2026-12-26T17:00:00.000Z",
+      "displayOrder": 21,
+      "status": "scheduled",
+      "statusDetail": "12/26 - 12:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "NU -1.5",
+        "overUnder": 42.5
+      },
+      "teams": [
+        {
+          "outcomeId": "e15ad761-f1ce-11f1-afa2-c76bb6e63850",
+          "teamId": "258",
+          "abbrev": "UVA",
+          "name": "Virginia Cavaliers",
+          "shortName": "Virginia",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+          "color": "#232d4b",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -110,
+          "spread": 1.5,
+          "pickPct": {
+            "spread": 0.2843,
+            "standard": 0.2409,
+            "confidence": 0.2672
+          }
+        },
+        {
+          "outcomeId": "e15ad762-f1ce-11f1-afa2-c76bb6e63850",
+          "teamId": "77",
+          "abbrev": "NU",
+          "name": "Northwestern Wildcats",
+          "shortName": "Northwestern",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+          "color": "#492f92",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -110,
+          "spread": -1.5,
+          "pickPct": {
+            "spread": 0.7157,
+            "standard": 0.7591,
+            "confidence": 0.7328
+          }
+        }
+      ]
+    },
+    {
+      "id": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+      "eventId": "401874418",
+      "bowl": "Wasabi Fenway Bowl",
+      "shortName": "JMU @ PITT",
+      "date": "2026-12-26T19:00:00.000Z",
+      "displayOrder": 22,
+      "status": "scheduled",
+      "statusDetail": "12/26 - 2:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "JMU -3.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "0901e741-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "256",
+          "abbrev": "JMU",
+          "name": "James Madison Dukes",
+          "shortName": "James Madison",
+          "record": "9-3",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+          "color": "#450084",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -180,
+          "spread": -3.5,
+          "pickPct": {
+            "confidence": 0.7988,
+            "standard": 0.7568,
+            "spread": 0.6142
+          }
+        },
+        {
+          "outcomeId": "0901e742-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "221",
+          "abbrev": "PITT",
+          "name": "Pittsburgh Panthers",
+          "shortName": "Pittsburgh",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+          "color": "#003594",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 150,
+          "spread": 3.5,
+          "pickPct": {
+            "spread": 0.3858,
+            "confidence": 0.2012,
+            "standard": 0.2432
+          }
+        }
+      ]
+    },
+    {
+      "id": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+      "eventId": "401874419",
+      "bowl": "Duke's Mayo Bowl",
+      "shortName": "ILL @ UNC",
+      "date": "2026-12-26T20:30:00.000Z",
+      "displayOrder": 23,
+      "status": "scheduled",
+      "statusDetail": "12/26 - 3:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UNC -6",
+        "overUnder": 48.5
+      },
+      "teams": [
+        {
+          "outcomeId": "1b059131-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "356",
+          "abbrev": "ILL",
+          "name": "Illinois Fighting Illini",
+          "shortName": "Illinois",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+          "color": "#ff5f05",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 195,
+          "spread": 6,
+          "pickPct": {
+            "spread": 0.3647,
+            "confidence": 0.2984,
+            "standard": 0.3107
+          }
+        },
+        {
+          "outcomeId": "1b059132-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "153",
+          "abbrev": "UNC",
+          "name": "North Carolina Tar Heels",
+          "shortName": "North Carolina",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+          "color": "#7bafd4",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -238,
+          "spread": -6,
+          "pickPct": {
+            "standard": 0.6893,
+            "confidence": 0.7016,
+            "spread": 0.6353
+          }
+        }
+      ]
+    },
+    {
+      "id": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+      "eventId": "401874420",
+      "bowl": "68 Ventures Bowl",
+      "shortName": "MRSH @ CMU",
+      "date": "2026-12-26T22:30:00.000Z",
+      "displayOrder": 24,
+      "status": "scheduled",
+      "statusDetail": "12/26 - 5:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "MRSH -2.5",
+        "overUnder": 48.5
+      },
+      "teams": [
+        {
+          "outcomeId": "2fac95c1-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "276",
+          "abbrev": "MRSH",
+          "name": "Marshall Thundering Herd",
+          "shortName": "Marshall",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+          "color": "#00b140",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -130,
+          "spread": -2.5,
+          "pickPct": {
+            "spread": 0.7346,
+            "confidence": 0.6824,
+            "standard": 0.8585
+          }
+        },
+        {
+          "outcomeId": "2fac95c2-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "2117",
+          "abbrev": "CMU",
+          "name": "Central Michigan Chippewas",
+          "shortName": "Central Michigan",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+          "color": "#4c0027",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 110,
+          "spread": 2.5,
+          "pickPct": {
+            "spread": 0.2654,
+            "confidence": 0.3176,
+            "standard": 0.1415
+          }
+        }
+      ]
+    },
+    {
+      "id": "45228310-f1cf-11f1-a618-ab362c108947",
+      "eventId": "401874422",
+      "bowl": "Cactus Bowl",
+      "shortName": "MINN @ UCF",
+      "date": "2026-12-27T00:30:00.000Z",
+      "displayOrder": 25,
+      "status": "scheduled",
+      "statusDetail": "12/26 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UCF -3.5",
+        "overUnder": 41.5
+      },
+      "teams": [
+        {
+          "outcomeId": "45228311-f1cf-11f1-a618-ab362c108947",
+          "teamId": "135",
+          "abbrev": "MINN",
+          "name": "Minnesota Golden Gophers",
+          "shortName": "Minnesota",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+          "color": "#5e0a2f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 142,
+          "spread": 3.5,
+          "pickPct": {
+            "confidence": 0.61,
+            "spread": 0.5884,
+            "standard": 0.5771
+          }
+        },
+        {
+          "outcomeId": "45228312-f1cf-11f1-a618-ab362c108947",
+          "teamId": "2116",
+          "abbrev": "UCF",
+          "name": "UCF Knights",
+          "shortName": "UCF",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+          "color": "#000000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -170,
+          "spread": -3.5,
+          "pickPct": {
+            "standard": 0.4229,
+            "confidence": 0.39,
+            "spread": 0.4116
+          }
+        }
+      ]
+    },
+    {
+      "id": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+      "eventId": "401874423",
+      "bowl": "Freedom Mortgage Military Bowl",
+      "shortName": "ARMY @ VT",
+      "date": "2026-12-28T19:00:00.000Z",
+      "displayOrder": 26,
+      "status": "scheduled",
+      "statusDetail": "12/28 - 2:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "VT -3.5",
+        "overUnder": 50.5
+      },
+      "teams": [
+        {
+          "outcomeId": "54ccfac1-f1cf-11f1-b291-cf9a77883fca",
+          "teamId": "349",
+          "abbrev": "ARMY",
+          "name": "Army Black Knights",
+          "shortName": "Army",
+          "record": "6-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+          "color": "#000000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 130,
+          "spread": 3.5,
+          "pickPct": {
+            "standard": 0.1605,
+            "confidence": 0.1664,
+            "spread": 0.2422
+          }
+        },
+        {
+          "outcomeId": "54ccfac2-f1cf-11f1-b291-cf9a77883fca",
+          "teamId": "259",
+          "abbrev": "VT",
+          "name": "Virginia Tech Hokies",
+          "shortName": "Virginia Tech",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+          "color": "#6a2c3e",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -155,
+          "spread": -3.5,
+          "pickPct": {
+            "standard": 0.8395,
+            "confidence": 0.8336,
+            "spread": 0.7578
+          }
+        }
+      ]
+    },
+    {
+      "id": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+      "eventId": "401915453",
+      "bowl": "Holiday Bowl",
+      "shortName": "DUKE @ ARIZ",
+      "date": "2026-12-28T22:00:00.000Z",
+      "displayOrder": 27,
+      "status": "scheduled",
+      "statusDetail": "12/28 - 5:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "ARIZ -4.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "63f98fe1-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "150",
+          "abbrev": "DUKE",
+          "name": "Duke Blue Devils",
+          "shortName": "Duke",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+          "color": "#00539b",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 170,
+          "spread": 4.5,
+          "pickPct": {
+            "spread": 0.2216,
+            "confidence": 0.0587,
+            "standard": 0.0661
+          }
+        },
+        {
+          "outcomeId": "63f98fe2-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "12",
+          "abbrev": "ARIZ",
+          "name": "Arizona Wildcats",
+          "shortName": "Arizona",
+          "record": "9-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+          "color": "#cc0033",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -205,
+          "spread": -4.5,
+          "pickPct": {
+            "standard": 0.9339,
+            "confidence": 0.9413,
+            "spread": 0.7784
+          }
+        }
+      ]
+    },
+    {
+      "id": "761332d0-f1cf-11f1-a618-ab362c108947",
+      "eventId": "401874424",
+      "bowl": "JLab Birmingham Bowl",
+      "shortName": "ECU @ SC",
+      "date": "2026-12-29T19:00:00.000Z",
+      "displayOrder": 28,
+      "status": "scheduled",
+      "statusDetail": "12/29 - 2:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "SC -11.5",
+        "overUnder": 45.5
+      },
+      "teams": [
+        {
+          "outcomeId": "761332d1-f1cf-11f1-a618-ab362c108947",
+          "teamId": "151",
+          "abbrev": "ECU",
+          "name": "East Carolina Pirates",
+          "shortName": "East Carolina",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+          "color": "#582c83",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 410,
+          "spread": 11.5,
+          "pickPct": {
+            "spread": 0.293,
+            "standard": 0.0853,
+            "confidence": 0.0659
+          }
+        },
+        {
+          "outcomeId": "761332d2-f1cf-11f1-a618-ab362c108947",
+          "teamId": "2579",
+          "abbrev": "SC",
+          "name": "South Carolina Gamecocks",
+          "shortName": "South Carolina",
+          "record": "6-6",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+          "color": "#73000a",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -550,
+          "spread": -11.5,
+          "pickPct": {
+            "spread": 0.707,
+            "standard": 0.9147,
+            "confidence": 0.9341
+          }
+        }
+      ]
+    },
+    {
+      "id": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+      "eventId": "401874425",
+      "bowl": "Pop-Tarts Bowl",
+      "shortName": "OKST @ CLEM",
+      "date": "2026-12-29T22:30:00.000Z",
+      "displayOrder": 29,
+      "status": "scheduled",
+      "statusDetail": "12/29 - 5:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "CLEM -1.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "88dcebe1-f1cf-11f1-a618-ab362c108947",
+          "teamId": "197",
+          "abbrev": "OKST",
+          "name": "Oklahoma State Cowboys",
+          "shortName": "Oklahoma State",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+          "color": "#fe5c00",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -112,
+          "spread": 1.5,
+          "pickPct": {
+            "confidence": 0.7106,
+            "standard": 0.6708,
+            "spread": 0.6341
+          }
+        },
+        {
+          "outcomeId": "88dcebe2-f1cf-11f1-a618-ab362c108947",
+          "teamId": "228",
+          "abbrev": "CLEM",
+          "name": "Clemson Tigers",
+          "shortName": "Clemson",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+          "color": "#f56600",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -108,
+          "spread": -1.5,
+          "pickPct": {
+            "standard": 0.3292,
+            "confidence": 0.2894,
+            "spread": 0.3659
+          }
+        }
+      ]
+    },
+    {
+      "id": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+      "eventId": "401874426",
+      "bowl": "Valero Alamo Bowl",
+      "shortName": "HOU @ ORE",
+      "date": "2026-12-30T02:00:00.000Z",
+      "displayOrder": 30,
+      "status": "scheduled",
+      "statusDetail": "12/29 - 9:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "ORE -4",
+        "overUnder": 55.5
+      },
+      "teams": [
+        {
+          "outcomeId": "9d7c9d71-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "248",
+          "abbrev": "HOU",
+          "name": "Houston Cougars",
+          "shortName": "Houston",
+          "record": "9-3",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+          "color": "#c8102e",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 160,
+          "spread": 4,
+          "pickPct": {
+            "spread": 0.3234,
+            "standard": 0.277,
+            "confidence": 0.2318
+          }
+        },
+        {
+          "outcomeId": "9d7c9d72-f1cf-11f1-afa2-c76bb6e63850",
+          "teamId": "2483",
+          "abbrev": "ORE",
+          "name": "Oregon Ducks",
+          "shortName": "Oregon",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+          "color": "#00934b",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -192,
+          "spread": -4,
+          "pickPct": {
+            "standard": 0.723,
+            "confidence": 0.7682,
+            "spread": 0.6766
+          }
+        }
+      ]
+    },
+    {
+      "id": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+      "eventId": "401874427",
+      "bowl": "TaxSlayer Gator Bowl",
+      "shortName": "LOU @ AUB",
+      "date": "2026-12-30T16:30:00.000Z",
+      "displayOrder": 31,
+      "status": "scheduled",
+      "statusDetail": "12/30 - 11:30 AM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "AUB -7.5",
+        "overUnder": 49.5
+      },
+      "teams": [
+        {
+          "outcomeId": "b3dff801-f1cf-11f1-b291-cf9a77883fca",
+          "teamId": "97",
+          "abbrev": "LOU",
+          "name": "Louisville Cardinals",
+          "shortName": "Louisville",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+          "color": "#c9001f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 220,
+          "spread": 7.5,
+          "pickPct": {
+            "standard": 0.1404,
+            "confidence": 0.1288,
+            "spread": 0.1954
+          }
+        },
+        {
+          "outcomeId": "b3dff802-f1cf-11f1-b291-cf9a77883fca",
+          "teamId": "2",
+          "abbrev": "AUB",
+          "name": "Auburn Tigers",
+          "shortName": "Auburn",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+          "color": "#002b5c",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -270,
+          "spread": -7.5,
+          "pickPct": {
+            "confidence": 0.8712,
+            "spread": 0.8046,
+            "standard": 0.8596
+          }
+        }
+      ]
+    },
+    {
+      "id": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+      "eventId": "401874428",
+      "bowl": "Liberty Mutual Music City Bowl",
+      "shortName": "PSU @ UK",
+      "date": "2026-12-30T20:00:00.000Z",
+      "displayOrder": 32,
+      "status": "scheduled",
+      "statusDetail": "12/30 - 3:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UK -3",
+        "overUnder": 46.5
+      },
+      "teams": [
+        {
+          "outcomeId": "c67a3ca1-f1cf-11f1-b291-cf9a77883fca",
+          "teamId": "213",
+          "abbrev": "PSU",
+          "name": "Penn State Nittany Lions",
+          "shortName": "Penn State",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+          "color": "#061440",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 130,
+          "spread": 3,
+          "pickPct": {
+            "standard": 0.1275,
+            "spread": 0.2083,
+            "confidence": 0.1181
+          }
+        },
+        {
+          "outcomeId": "c67a3ca2-f1cf-11f1-b291-cf9a77883fca",
+          "teamId": "96",
+          "abbrev": "UK",
+          "name": "Kentucky Wildcats",
+          "shortName": "Kentucky",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+          "color": "#0033a0",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -155,
+          "spread": -3,
+          "pickPct": {
+            "standard": 0.8725,
+            "confidence": 0.8819,
+            "spread": 0.7917
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+      "eventId": "401874299",
+      "bowl": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+      "shortName": "TBD @ UTAH",
+      "date": "2026-12-31T00:30:00.000Z",
+      "displayOrder": 33,
+      "status": "scheduled",
+      "statusDetail": "12/30 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "b2b2cd31-f1d0-11f1-b291-cf9a77883fca",
+          "teamId": null,
+          "abbrev": "TTU/MIA",
+          "name": "TTU/MIA",
+          "shortName": "TTU/MIA",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "standard": 0.2182,
+            "confidence": 0.2455,
+            "spread": 0.2793
+          }
+        },
+        {
+          "outcomeId": "b2b2cd32-f1d0-11f1-b291-cf9a77883fca",
+          "teamId": "254",
+          "abbrev": "UTAH",
+          "name": "Utah Utes",
+          "shortName": "Utah",
+          "record": "13-0",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+          "color": "#be0000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.7545,
+            "standard": 0.7818,
+            "spread": 0.7207
+          }
+        }
+      ]
+    },
+    {
+      "id": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+      "eventId": "401874429",
+      "bowl": "ReliaQuest Bowl",
+      "shortName": "FLA @ NEB",
+      "date": "2026-12-31T17:00:00.000Z",
+      "displayOrder": 34,
+      "status": "scheduled",
+      "statusDetail": "12/31 - 12:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "FLA -3",
+        "overUnder": 47.5
+      },
+      "teams": [
+        {
+          "outcomeId": "c641ab01-f1d0-11f1-b291-cf9a77883fca",
+          "teamId": "57",
+          "abbrev": "FLA",
+          "name": "Florida Gators",
+          "shortName": "Florida",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "color": "#0021a5",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -148,
+          "spread": -3,
+          "pickPct": {
+            "confidence": 0.8185,
+            "spread": 0.7495,
+            "standard": 0.8283
+          }
+        },
+        {
+          "outcomeId": "c641ab02-f1d0-11f1-b291-cf9a77883fca",
+          "teamId": "158",
+          "abbrev": "NEB",
+          "name": "Nebraska Cornhuskers",
+          "shortName": "Nebraska",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+          "color": "#e31937",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 124,
+          "spread": 3,
+          "pickPct": {
+            "standard": 0.1717,
+            "confidence": 0.1815,
+            "spread": 0.2505
+          }
+        }
+      ]
+    },
+    {
+      "id": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+      "eventId": "401874396",
+      "bowl": "Tony the Tiger Sun Bowl",
+      "shortName": "SMU @ UCLA",
+      "date": "2026-12-31T19:00:00.000Z",
+      "displayOrder": 35,
+      "status": "scheduled",
+      "statusDetail": "12/31 - 2:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "UCLA -4.5",
+        "overUnder": 48.5
+      },
+      "teams": [
+        {
+          "outcomeId": "d83ec541-f1d0-11f1-b291-cf9a77883fca",
+          "teamId": "2567",
+          "abbrev": "SMU",
+          "name": "SMU Mustangs",
+          "shortName": "SMU",
+          "record": "7-5",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+          "color": "#a80000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 180,
+          "spread": 4.5,
+          "pickPct": {
+            "spread": 0.2416,
+            "confidence": 0.1209,
+            "standard": 0.1204
+          }
+        },
+        {
+          "outcomeId": "d83ec542-f1d0-11f1-b291-cf9a77883fca",
+          "teamId": "26",
+          "abbrev": "UCLA",
+          "name": "UCLA Bruins",
+          "shortName": "UCLA",
+          "record": "10-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+          "color": "#2774ae",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -218,
+          "spread": -4.5,
+          "pickPct": {
+            "spread": 0.7584,
+            "standard": 0.8796,
+            "confidence": 0.8791
+          }
+        }
+      ]
+    },
+    {
+      "id": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+      "eventId": "401874430",
+      "bowl": "Las Vegas Bowl",
+      "shortName": "USC @ MISS",
+      "date": "2026-12-31T20:45:00.000Z",
+      "displayOrder": 36,
+      "status": "scheduled",
+      "statusDetail": "12/31 - 3:45 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "MISS -1.5",
+        "overUnder": 60.5
+      },
+      "teams": [
+        {
+          "outcomeId": "ec512af1-f1d0-11f1-afa2-c76bb6e63850",
+          "teamId": "30",
+          "abbrev": "USC",
+          "name": "USC Trojans",
+          "shortName": "USC",
+          "record": "9-3",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+          "color": "#9d2235",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -108,
+          "spread": 1.5,
+          "pickPct": {
+            "spread": 0.625,
+            "standard": 0.6359,
+            "confidence": 0.6459
+          }
+        },
+        {
+          "outcomeId": "ec512af2-f1d0-11f1-afa2-c76bb6e63850",
+          "teamId": "145",
+          "abbrev": "MISS",
+          "name": "Ole Miss Rebels",
+          "shortName": "Ole Miss",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+          "color": "#13294b",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -112,
+          "spread": -1.5,
+          "pickPct": {
+            "spread": 0.375,
+            "standard": 0.3641,
+            "confidence": 0.3541
+          }
+        }
+      ]
+    },
+    {
+      "id": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+      "eventId": "401874431",
+      "bowl": "Kinder's Texas Bowl",
+      "shortName": "BAY @ MIZ",
+      "date": "2027-01-01T00:30:00.000Z",
+      "displayOrder": 37,
+      "status": "scheduled",
+      "statusDetail": "12/31 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "MIZ -3.5",
+        "overUnder": 41.5
+      },
+      "teams": [
+        {
+          "outcomeId": "fcef5171-f1d0-11f1-afa2-c76bb6e63850",
+          "teamId": "239",
+          "abbrev": "BAY",
+          "name": "Baylor Bears",
+          "shortName": "Baylor",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+          "color": "#154734",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 136,
+          "spread": 3.5,
+          "pickPct": {
+            "confidence": 0.0889,
+            "spread": 0.3113,
+            "standard": 0.0894
+          }
+        },
+        {
+          "outcomeId": "fcef5172-f1d0-11f1-afa2-c76bb6e63850",
+          "teamId": "142",
+          "abbrev": "MIZ",
+          "name": "Missouri Tigers",
+          "shortName": "Missouri",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+          "color": "#f1b82d",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -162,
+          "spread": -3.5,
+          "pickPct": {
+            "standard": 0.9106,
+            "confidence": 0.9111,
+            "spread": 0.6887
+          }
+        }
+      ]
+    },
+    {
+      "id": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+      "eventId": "401874320",
+      "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "shortName": "TBD @ ND",
+      "date": "2027-01-01T17:00:00.000Z",
+      "displayOrder": 38,
+      "status": "scheduled",
+      "statusDetail": "1/1 - 12:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "35116f71-f1d1-11f1-afa2-c76bb6e63850",
+          "teamId": null,
+          "abbrev": "IOWA/TEN",
+          "name": "IOWA/TEN",
+          "shortName": "IOWA/TEN",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.164,
+            "spread": 0.1789,
+            "standard": 0.1707
+          }
+        },
+        {
+          "outcomeId": "35116f72-f1d1-11f1-afa2-c76bb6e63850",
+          "teamId": "87",
+          "abbrev": "ND",
+          "name": "Notre Dame Fighting Irish",
+          "shortName": "Notre Dame",
+          "record": "11-1",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+          "color": "#062340",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.836,
+            "spread": 0.8211,
+            "standard": 0.8293
+          }
+        }
+      ]
+    },
+    {
+      "id": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+      "eventId": "401874342",
+      "bowl": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+      "shortName": "TBD @ UGA",
+      "date": "2027-01-01T21:00:00.000Z",
+      "displayOrder": 39,
+      "status": "scheduled",
+      "statusDetail": "1/1 - 4:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "89c194a1-f1d1-11f1-b291-cf9a77883fca",
+          "teamId": null,
+          "abbrev": "IND/BYU",
+          "name": "IND/BYU",
+          "shortName": "IND/BYU",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "spread": 0.057,
+            "confidence": 0.0527,
+            "standard": 0.05
+          }
+        },
+        {
+          "outcomeId": "89c194a2-f1d1-11f1-b291-cf9a77883fca",
+          "teamId": "61",
+          "abbrev": "UGA",
+          "name": "Georgia Bulldogs",
+          "shortName": "Georgia",
+          "record": "12-1",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+          "color": "#ba0c2f",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "standard": 0.95,
+            "confidence": 0.9473,
+            "spread": 0.943
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+      "eventId": "401874321",
+      "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+      "shortName": "TBD @ WAKE",
+      "date": "2027-01-02T01:00:00.000Z",
+      "displayOrder": 40,
+      "status": "scheduled",
+      "statusDetail": "1/1 - 8:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "ce032ed1-f1d1-11f1-912a-fb16f022341b",
+          "teamId": null,
+          "abbrev": "BOIS/TEX",
+          "name": "BOIS/TEX",
+          "shortName": "BOIS/TEX",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.3872,
+            "spread": 0.3704,
+            "standard": 0.3658
+          }
+        },
+        {
+          "outcomeId": "ce032ed2-f1d1-11f1-912a-fb16f022341b",
+          "teamId": "154",
+          "abbrev": "WAKE",
+          "name": "Wake Forest Demon Deacons",
+          "shortName": "Wake Forest",
+          "record": "12-1",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+          "color": "#2c2a29",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.6128,
+            "spread": 0.6296,
+            "standard": 0.6342
+          }
+        }
+      ]
+    },
+    {
+      "id": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+      "eventId": "401874432",
+      "bowl": "Ethos Citrus Bowl",
+      "shortName": "OU @ WIS",
+      "date": "2027-01-02T17:00:00.000Z",
+      "displayOrder": 41,
+      "status": "scheduled",
+      "statusDetail": "1/2 - 12:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "OU -4",
+        "overUnder": 37.5
+      },
+      "teams": [
+        {
+          "outcomeId": "f06edea1-f1d2-11f1-b291-cf9a77883fca",
+          "teamId": "201",
+          "abbrev": "OU",
+          "name": "Oklahoma Sooners",
+          "shortName": "Oklahoma",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+          "color": "#990000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -198,
+          "spread": -4,
+          "pickPct": {
+            "confidence": 0.8453,
+            "spread": 0.7113,
+            "standard": 0.8311
+          }
+        },
+        {
+          "outcomeId": "f06edea2-f1d2-11f1-b291-cf9a77883fca",
+          "teamId": "275",
+          "abbrev": "WIS",
+          "name": "Wisconsin Badgers",
+          "shortName": "Wisconsin",
+          "record": "8-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+          "color": "#a00000",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 164,
+          "spread": 4,
+          "pickPct": {
+            "spread": 0.2887,
+            "confidence": 0.1547,
+            "standard": 0.1689
+          }
+        }
+      ]
+    },
+    {
+      "id": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+      "eventId": "401874433",
+      "bowl": "SERVPRO First Responder Bowl",
+      "shortName": "MEM @ LT",
+      "date": "2027-01-02T20:30:00.000Z",
+      "displayOrder": 42,
+      "status": "scheduled",
+      "statusDetail": "1/2 - 3:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "MEM -3",
+        "overUnder": 58.5
+      },
+      "teams": [
+        {
+          "outcomeId": "fda4faf1-f1d2-11f1-a618-ab362c108947",
+          "teamId": "235",
+          "abbrev": "MEM",
+          "name": "Memphis Tigers",
+          "shortName": "Memphis",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+          "color": "#004991",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -155,
+          "spread": -3,
+          "pickPct": {
+            "spread": 0.5654,
+            "confidence": 0.301,
+            "standard": 0.342
+          }
+        },
+        {
+          "outcomeId": "fda4faf2-f1d2-11f1-a618-ab362c108947",
+          "teamId": "2348",
+          "abbrev": "LT",
+          "name": "Louisiana Tech Bulldogs",
+          "shortName": "Louisiana Tech",
+          "record": "9-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+          "color": "#003087",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 130,
+          "spread": 3,
+          "pickPct": {
+            "confidence": 0.699,
+            "spread": 0.4346,
+            "standard": 0.658
+          }
+        }
+      ]
+    },
+    {
+      "id": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+      "eventId": "401923399",
+      "bowl": "Snoop Dogg Arizona Bowl",
+      "shortName": "OHIO @ NDSU",
+      "date": "2027-01-02T21:30:00.000Z",
+      "displayOrder": 43,
+      "status": "scheduled",
+      "statusDetail": "1/2 - 4:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "NDSU -10.5",
+        "overUnder": 44.5
+      },
+      "teams": [
+        {
+          "outcomeId": "0e3788b1-f1d3-11f1-a618-ab362c108947",
+          "teamId": "195",
+          "abbrev": "OHIO",
+          "name": "Ohio Bobcats",
+          "shortName": "Ohio",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+          "color": "#154734",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 340,
+          "spread": 10.5,
+          "pickPct": {
+            "standard": 0.0581,
+            "confidence": 0.0548,
+            "spread": 0.3148
+          }
+        },
+        {
+          "outcomeId": "0e3788b2-f1d3-11f1-a618-ab362c108947",
+          "teamId": "2449",
+          "abbrev": "NDSU",
+          "name": "North Dakota State Bison",
+          "shortName": "North Dakota State",
+          "record": "10-3",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+          "color": "#01402A",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -440,
+          "spread": -10.5,
+          "pickPct": {
+            "confidence": 0.9452,
+            "spread": 0.6852,
+            "standard": 0.9419
+          }
+        }
+      ]
+    },
+    {
+      "id": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+      "eventId": "401874395",
+      "bowl": "AutoZone Liberty Bowl",
+      "shortName": "ISU @ LSU",
+      "date": "2027-01-03T00:30:00.000Z",
+      "displayOrder": 44,
+      "status": "scheduled",
+      "statusDetail": "1/2 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "DraftKings",
+        "details": "LSU -6.5",
+        "overUnder": 51.5
+      },
+      "teams": [
+        {
+          "outcomeId": "2390c641-f1d3-11f1-b291-cf9a77883fca",
+          "teamId": "66",
+          "abbrev": "ISU",
+          "name": "Iowa State Cyclones",
+          "shortName": "Iowa State",
+          "record": "6-6",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+          "color": "#ae192d",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 210,
+          "spread": 6.5,
+          "pickPct": {
+            "spread": 0.2234,
+            "confidence": 0.0964,
+            "standard": 0.1043
+          }
+        },
+        {
+          "outcomeId": "2390c642-f1d3-11f1-b291-cf9a77883fca",
+          "teamId": "99",
+          "abbrev": "LSU",
+          "name": "LSU Tigers",
+          "shortName": "LSU",
+          "record": "7-5",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+          "color": "#461d76",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -258,
+          "spread": -6.5,
+          "pickPct": {
+            "spread": 0.7766,
+            "confidence": 0.9036,
+            "standard": 0.8957
+          }
+        }
+      ]
+    },
+    {
+      "id": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+      "eventId": "401874300",
+      "bowl": "College Football Playoff Semifinal at the Capital One Orange Bowl",
+      "shortName": "TBD @ TBD",
+      "date": "2027-01-15T00:30:00.000Z",
+      "displayOrder": 45,
+      "status": "scheduled",
+      "statusDetail": "1/14 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "993e33a1-f1d3-11f1-b291-cf9a77883fca",
+          "teamId": null,
+          "abbrev": "Rose Bowl Winner",
+          "name": "Rose Bowl Winner",
+          "shortName": "Rose Bowl Winner",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.1331,
+            "spread": 0.1529,
+            "standard": 0.1179
+          }
+        },
+        {
+          "outcomeId": "993e33a2-f1d3-11f1-b291-cf9a77883fca",
+          "teamId": null,
+          "abbrev": "Peach Bowl Winner",
+          "name": "Peach Bowl Winner",
+          "shortName": "Peach Bowl Winner",
+          "record": null,
+          "homeAway": "home",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "spread": 0.8471,
+            "confidence": 0.8669,
+            "standard": 0.8821
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd74f860-f1d3-11f1-a618-ab362c108947",
+      "eventId": "401874301",
+      "bowl": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+      "shortName": "TBD @ TBD",
+      "date": "2027-01-16T00:30:00.000Z",
+      "displayOrder": 46,
+      "status": "scheduled",
+      "statusDetail": "1/15 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "dd74f861-f1d3-11f1-a618-ab362c108947",
+          "teamId": null,
+          "abbrev": "Cotton Bowl Classic Winner",
+          "name": "Cotton Bowl Classic Winner",
+          "shortName": "Cotton Bowl Classic Winner",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.2774,
+            "spread": 0.3738,
+            "standard": 0.2926
+          }
+        },
+        {
+          "outcomeId": "dd74f862-f1d3-11f1-a618-ab362c108947",
+          "teamId": null,
+          "abbrev": "Fiesta Bowl Winner",
+          "name": "Fiesta Bowl Winner",
+          "shortName": "Fiesta Bowl Winner",
+          "record": null,
+          "homeAway": "home",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.7226,
+            "spread": 0.6262,
+            "standard": 0.7074
+          }
+        }
+      ]
+    },
+    {
+      "id": "277202a0-f1d4-11f1-a618-ab362c108947",
+      "eventId": "401874322",
+      "bowl": "College Football Playoff National Championship Presented by AT&T",
+      "shortName": "TBD @ TBD",
+      "date": "2027-01-26T00:30:00.000Z",
+      "displayOrder": 47,
+      "status": "scheduled",
+      "statusDetail": "1/25 - 7:30 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": null,
+      "teams": [
+        {
+          "outcomeId": "277202a1-f1d4-11f1-a618-ab362c108947",
+          "teamId": null,
+          "abbrev": "Sugar Bowl Winner",
+          "name": "Sugar Bowl Winner",
+          "shortName": "Sugar Bowl Winner",
+          "record": null,
+          "homeAway": "away",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.1855,
+            "spread": 0.2472,
+            "standard": 0.6391
+          }
+        },
+        {
+          "outcomeId": "277202a2-f1d4-11f1-a618-ab362c108947",
+          "teamId": null,
+          "abbrev": "Orange Bowl Winner",
+          "name": "Orange Bowl Winner",
+          "shortName": "Orange Bowl Winner",
+          "record": null,
+          "homeAway": "home",
+          "logo": "https://chui-assets-cdn.espn.com/09e00ab6-6447-4850-a11e-40bce4b1e4c9.png",
+          "color": "#808080",
+          "isPlaceholder": true,
+          "score": 0,
+          "moneyline": null,
+          "spread": null,
+          "pickPct": {
+            "confidence": 0.8145,
+            "spread": 0.7528,
+            "standard": 0.3609
+          }
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "375808f0-f593-11f1-b280-c394694a987c",
+      "name": "Daniel's 1st Entry",
+      "member": "danwoodworth.dw",
+      "scoringFormat": "standard",
+      "points": 0,
+      "maxPoints": 470,
+      "rank": 0,
+      "wins": 0,
+      "losses": 0,
+      "eliminated": false,
+      "tiebreak": null,
+      "picks": []
+    },
+    {
+      "id": "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa",
+      "name": "Grandpa Steve",
+      "member": "Grandpa Steve - GBR",
+      "scoringFormat": "standard",
+      "points": 0,
+      "maxPoints": 470,
+      "rank": 0,
+      "wins": 0,
+      "losses": 0,
+      "eliminated": false,
+      "tiebreak": null,
+      "picks": []
+    },
+    {
+      "id": "c670c990-f3fa-11f1-b096-e922e1ddc817",
+      "name": "Todd's 1st Entry",
+      "member": "Todderz",
+      "scoringFormat": "standard",
+      "points": 0,
+      "maxPoints": 470,
+      "rank": 0,
+      "wins": 0,
+      "losses": 0,
+      "eliminated": false,
+      "tiebreak": [],
+      "picks": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "bowl-mania-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-data.js",
+    "analyze": "node scripts/analyze.js",
+    "update": "node scripts/fetch-data.js && node scripts/analyze.js",
+    "test-data": "node scripts/make-test-data.js",
+    "test": "node --test \"test/*.test.js\"",
+    "dev": "vite",
+    "dev:test": "DATA_DIR=data/test vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}

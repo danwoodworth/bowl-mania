@@ -1,0 +1,70 @@
+name: Update data and deploy
+
+on:
+  schedule:
+    # Every 15 minutes in December and January (UTC). GitHub can delay scheduled runs by a few minutes.
+    - cron: '*/15 * * 12,1 *'
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # commit updated data
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+      - name: Fetch from ESPN and analyze
+        run: npm run update
+
+      - name: Commit data if it changed
+        id: commit
+        run: |
+          git add data/bowlmania.json data/analysis.json data/history.json data/lines.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update Bowl Mania data"
+            git pull --rebase
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build site
+        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
+        with:
+          path: dist
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
