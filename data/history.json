@@ -1,0 +1,58 @@
+[
+  {
+    "at": "2026-12-13T02:11:31.232Z",
+    "gamesFinal": 1,
+    "entries": {
+      "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "358a0d30-f637-11f1-a17c-2bbbf58149aa": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "dd876d90-f676-11f1-8492-3d4f75a4a4fc": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "375808f0-f593-11f1-b280-c394694a987c": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "362b5370-f67d-11f1-88a2-cbc4561fead0": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "001f9ce0-f67e-11f1-88a2-cbc4561fead0": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      },
+      "c670c990-f3fa-11f1-b096-e922e1ddc817": {
+        "points": 0,
+        "winProb": 0.1,
+        "rank": 1
+      }
+    }
+  }
+]
