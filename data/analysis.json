@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T02:11:31.570Z",
-  "dataFetchedAt": "2026-12-13T02:11:31.232Z",
+  "generatedAt": "2026-12-13T16:00:46.177Z",
+  "dataFetchedAt": "2026-12-13T16:00:45.887Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 46,
@@ -16,7 +16,7 @@
     "Libby: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
     "Daniel's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
     "Alex's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
-    "linda's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
+    "Linda : we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
     "Josh's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
     "Grandpa Steve: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
     "Todd's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)"
@@ -424,7 +424,7 @@
       "name": "Army",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
       "color": "#000000",
-      "record": "6-5"
+      "record": "7-5"
     },
     "356": {
       "abbrev": "ILL",
@@ -795,15 +795,15 @@
           "key": "41",
           "label": "CONN",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "2226",
           "label": "FAU",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -947,15 +947,15 @@
           "key": "68",
           "label": "BOIS",
           "score": 0,
-          "winProb": 0.101,
-          "lineProb": 0.101
+          "winProb": 0.107,
+          "lineProb": 0.107
         },
         {
           "key": "251",
           "label": "TEX",
           "score": 0,
-          "winProb": 0.899,
-          "lineProb": 0.899
+          "winProb": 0.893,
+          "lineProb": 0.893
         }
       ],
       "picks": {
@@ -1365,15 +1365,15 @@
           "key": "2751",
           "label": "WYO",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.543,
+          "lineProb": 0.543
         },
         {
           "key": "2655",
           "label": "TULN",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.457,
+          "lineProb": 0.457
         }
       ],
       "picks": {
@@ -1631,15 +1631,15 @@
           "key": "349",
           "label": "ARMY",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.4,
+          "lineProb": 0.4
         },
         {
           "key": "259",
           "label": "VT",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.6,
+          "lineProb": 0.6
         }
       ],
       "picks": {
@@ -2315,15 +2315,15 @@
           "key": "66",
           "label": "ISU",
           "score": 0,
-          "winProb": 0.309,
-          "lineProb": 0.309
+          "winProb": 0.319,
+          "lineProb": 0.319
         },
         {
           "key": "99",
           "label": "LSU",
           "score": 0,
-          "winProb": 0.691,
-          "lineProb": 0.691
+          "winProb": 0.681,
+          "lineProb": 0.681
         }
       ],
       "picks": {
@@ -4083,8 +4083,8 @@
     },
     {
       "id": "362b5370-f67d-11f1-88a2-cbc4561fead0",
-      "name": "linda's 1st Entry",
-      "displayName": "linda",
+      "name": "Linda ",
+      "displayName": "Linda",
       "member": "linnieforfrost",
       "points": 0,
       "correct": 0,
@@ -5199,7 +5199,7 @@
           "Libby",
           "Daniel",
           "Alex",
-          "linda",
+          "Linda",
           "Josh",
           "Grandpa Steve",
           "Todd"
