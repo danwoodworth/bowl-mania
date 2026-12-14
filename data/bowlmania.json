@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T16:00:45.887Z",
+  "fetchedAt": "2026-12-14T06:27:03.383Z",
   "season": 2026,
   "challengeKey": "college-football-bowl-mania-2026",
   "lockDate": "2026-12-12T17:04:00.000Z",
@@ -80,8 +80,8 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
-        "details": "TLSA -6.5",
+        "provider": "DraftKings",
+        "details": "TLSA -6",
         "overUnder": 53.5
       },
       "teams": [
@@ -97,12 +97,12 @@
           "color": "#fdbb30",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 205,
-          "spread": 6.5,
+          "moneyline": 190,
+          "spread": 6,
           "pickPct": {
-            "spread": 0.3438,
-            "standard": 0.094,
-            "confidence": 0.0778
+            "spread": 0.3444,
+            "standard": 0.0943,
+            "confidence": 0.0784
           }
         },
         {
@@ -117,12 +117,12 @@
           "color": "#003595",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -250,
-          "spread": -6.5,
+          "moneyline": -230,
+          "spread": -6,
           "pickPct": {
-            "confidence": 0.9222,
-            "standard": 0.906,
-            "spread": 0.6562
+            "confidence": 0.9216,
+            "standard": 0.9057,
+            "spread": 0.6556
           }
         }
       ]
@@ -140,9 +140,9 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UNT -11.5",
-        "overUnder": 58.5
+        "overUnder": 57.5
       },
       "teams": [
         {
@@ -160,9 +160,9 @@
           "moneyline": 340,
           "spread": 11.5,
           "pickPct": {
-            "spread": 0.289,
-            "confidence": 0.1579,
-            "standard": 0.2434
+            "spread": 0.2863,
+            "confidence": 0.1573,
+            "standard": 0.2431
           }
         },
         {
@@ -180,9 +180,9 @@
           "moneyline": -440,
           "spread": -11.5,
           "pickPct": {
-            "confidence": 0.8421,
-            "standard": 0.7566,
-            "spread": 0.711
+            "confidence": 0.8427,
+            "standard": 0.7569,
+            "spread": 0.7137
           }
         }
       ]
@@ -200,8 +200,8 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
-        "details": "CONN -3",
+        "provider": "DraftKings",
+        "details": "CONN -2.5",
         "overUnder": 65.5
       },
       "teams": [
@@ -218,11 +218,11 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": -142,
-          "spread": -3,
+          "spread": -2.5,
           "pickPct": {
-            "spread": 0.2874,
-            "standard": 0.2922,
-            "confidence": 0.3679
+            "spread": 0.2877,
+            "standard": 0.2929,
+            "confidence": 0.3691
           }
         },
         {
@@ -238,11 +238,11 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": 120,
-          "spread": 3,
+          "spread": 2.5,
           "pickPct": {
-            "standard": 0.7078,
-            "confidence": 0.6321,
-            "spread": 0.7126
+            "standard": 0.7071,
+            "confidence": 0.6309,
+            "spread": 0.7123
           }
         }
       ]
@@ -260,7 +260,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ALA -14",
         "overUnder": 54.5
       },
@@ -280,9 +280,9 @@
           "moneyline": 410,
           "spread": 14,
           "pickPct": {
-            "standard": 0.0362,
-            "confidence": 0.035,
-            "spread": 0.3087
+            "standard": 0.0363,
+            "confidence": 0.0347,
+            "spread": 0.3082
           }
         },
         {
@@ -300,9 +300,9 @@
           "moneyline": -550,
           "spread": -14,
           "pickPct": {
-            "standard": 0.9638,
-            "confidence": 0.965,
-            "spread": 0.6913
+            "standard": 0.9637,
+            "confidence": 0.9653,
+            "spread": 0.6918
           }
         }
       ]
@@ -320,9 +320,9 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "BYU -1.5",
-        "overUnder": 43.5
+        "overUnder": 44.5
       },
       "teams": [
         {
@@ -340,9 +340,9 @@
           "moneyline": 105,
           "spread": 1.5,
           "pickPct": {
-            "confidence": 0.6198,
-            "spread": 0.6328,
-            "standard": 0.6615
+            "confidence": 0.619,
+            "spread": 0.6327,
+            "standard": 0.661
           }
         },
         {
@@ -360,9 +360,9 @@
           "moneyline": -125,
           "spread": -1.5,
           "pickPct": {
-            "spread": 0.3672,
-            "confidence": 0.3802,
-            "standard": 0.3385
+            "spread": 0.3673,
+            "confidence": 0.381,
+            "standard": 0.339
           }
         }
       ]
@@ -380,7 +380,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "TENN -4",
         "overUnder": 36.5
       },
@@ -400,9 +400,9 @@
           "moneyline": 164,
           "spread": 4,
           "pickPct": {
-            "confidence": 0.244,
-            "standard": 0.2694,
-            "spread": 0.5138
+            "confidence": 0.2437,
+            "standard": 0.2691,
+            "spread": 0.5128
           }
         },
         {
@@ -420,9 +420,9 @@
           "moneyline": -198,
           "spread": -4,
           "pickPct": {
-            "standard": 0.7306,
-            "spread": 0.4862,
-            "confidence": 0.756
+            "standard": 0.7309,
+            "spread": 0.4872,
+            "confidence": 0.7563
           }
         }
       ]
@@ -440,7 +440,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "TEX -18.5",
         "overUnder": 51.5
       },
@@ -457,12 +457,12 @@
           "color": "#0033a0",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 800,
+          "moneyline": 750,
           "spread": 18.5,
           "pickPct": {
             "standard": 0.0901,
-            "confidence": 0.0754,
-            "spread": 0.6765
+            "confidence": 0.0755,
+            "spread": 0.6759
           }
         },
         {
@@ -477,12 +477,12 @@
           "color": "#af5c37",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -1350,
+          "moneyline": -1200,
           "spread": -18.5,
           "pickPct": {
             "standard": 0.9099,
-            "confidence": 0.9246,
-            "spread": 0.3235
+            "confidence": 0.9245,
+            "spread": 0.3241
           }
         }
       ]
@@ -500,7 +500,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIA -7",
         "overUnder": 64.5
       },
@@ -520,9 +520,9 @@
           "moneyline": 215,
           "spread": 7,
           "pickPct": {
-            "standard": 0.2788,
-            "spread": 0.5371,
-            "confidence": 0.2306
+            "standard": 0.2786,
+            "spread": 0.5361,
+            "confidence": 0.2308
           }
         },
         {
@@ -540,9 +540,9 @@
           "moneyline": -265,
           "spread": -7,
           "pickPct": {
-            "spread": 0.4629,
-            "confidence": 0.7694,
-            "standard": 0.7212
+            "spread": 0.4639,
+            "confidence": 0.7692,
+            "standard": 0.7214
           }
         }
       ]
@@ -560,8 +560,8 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
-        "details": "APP -4",
+        "provider": "DraftKings",
+        "details": "APP -4.5",
         "overUnder": 52.5
       },
       "teams": [
@@ -578,11 +578,11 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": -192,
-          "spread": -4,
+          "spread": -4.5,
           "pickPct": {
-            "standard": 0.8369,
-            "spread": 0.7298,
-            "confidence": 0.8486
+            "standard": 0.8367,
+            "spread": 0.7302,
+            "confidence": 0.849
           }
         },
         {
@@ -598,11 +598,11 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": 160,
-          "spread": 4,
+          "spread": 4.5,
           "pickPct": {
-            "spread": 0.2702,
-            "confidence": 0.1514,
-            "standard": 0.1631
+            "spread": 0.2698,
+            "confidence": 0.151,
+            "standard": 0.1633
           }
         }
       ]
@@ -620,7 +620,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "TXST -12.5",
         "overUnder": 56.5
       },
@@ -640,9 +640,9 @@
           "moneyline": 330,
           "spread": 12.5,
           "pickPct": {
-            "standard": 0.6822,
-            "confidence": 0.4294,
-            "spread": 0.6618
+            "standard": 0.6806,
+            "confidence": 0.4261,
+            "spread": 0.6602
           }
         },
         {
@@ -660,9 +660,9 @@
           "moneyline": -425,
           "spread": -12.5,
           "pickPct": {
-            "confidence": 0.5706,
-            "spread": 0.3382,
-            "standard": 0.3178
+            "confidence": 0.5739,
+            "spread": 0.3398,
+            "standard": 0.3194
           }
         }
       ]
@@ -680,7 +680,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "DEL -3",
         "overUnder": 55.5
       },
@@ -700,9 +700,9 @@
           "moneyline": -142,
           "spread": -3,
           "pickPct": {
-            "spread": 0.1649,
-            "standard": 0.102,
-            "confidence": 0.1967
+            "spread": 0.166,
+            "standard": 0.1031,
+            "confidence": 0.1977
           }
         },
         {
@@ -720,9 +720,9 @@
           "moneyline": 120,
           "spread": 3,
           "pickPct": {
-            "spread": 0.8351,
-            "confidence": 0.8033,
-            "standard": 0.898
+            "spread": 0.834,
+            "confidence": 0.8023,
+            "standard": 0.8969
           }
         }
       ]
@@ -740,7 +740,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "GASO -7.5",
         "overUnder": 51.5
       },
@@ -757,12 +757,12 @@
           "color": "#0b2240",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 240,
+          "moneyline": 235,
           "spread": 7.5,
           "pickPct": {
-            "standard": 0.7371,
-            "spread": 0.7267,
-            "confidence": 0.5502
+            "standard": 0.7364,
+            "spread": 0.7264,
+            "confidence": 0.5488
           }
         },
         {
@@ -777,12 +777,12 @@
           "color": "#041e42",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -298,
+          "moneyline": -290,
           "spread": -7.5,
           "pickPct": {
-            "spread": 0.2733,
-            "standard": 0.2629,
-            "confidence": 0.4498
+            "spread": 0.2736,
+            "standard": 0.2636,
+            "confidence": 0.4512
           }
         }
       ]
@@ -800,8 +800,8 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
-        "details": "WASH -5.5",
+        "provider": "DraftKings",
+        "details": "WASH -6",
         "overUnder": 49.5
       },
       "teams": [
@@ -817,12 +817,12 @@
           "color": "#ffc627",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 180,
-          "spread": 5.5,
+          "moneyline": 190,
+          "spread": 6,
           "pickPct": {
-            "spread": 0.1337,
-            "confidence": 0.0553,
-            "standard": 0.0545
+            "spread": 0.1336,
+            "confidence": 0.0551,
+            "standard": 0.0548
           }
         },
         {
@@ -837,12 +837,12 @@
           "color": "#33006f",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -218,
-          "spread": -5.5,
+          "moneyline": -230,
+          "spread": -6,
           "pickPct": {
-            "standard": 0.9455,
-            "confidence": 0.9447,
-            "spread": 0.8663
+            "standard": 0.9452,
+            "confidence": 0.9449,
+            "spread": 0.8664
           }
         }
       ]
@@ -860,7 +860,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UL -2.5",
         "overUnder": 50.5
       },
@@ -880,9 +880,9 @@
           "moneyline": -135,
           "spread": -2.5,
           "pickPct": {
-            "spread": 0.385,
-            "confidence": 0.3309,
-            "standard": 0.3005
+            "spread": 0.386,
+            "confidence": 0.3335,
+            "standard": 0.302
           }
         },
         {
@@ -900,9 +900,9 @@
           "moneyline": 114,
           "spread": 2.5,
           "pickPct": {
-            "spread": 0.615,
-            "standard": 0.6995,
-            "confidence": 0.6691
+            "spread": 0.614,
+            "standard": 0.698,
+            "confidence": 0.6665
           }
         }
       ]
@@ -920,7 +920,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "AF -8.5",
         "overUnder": 53.5
       },
@@ -940,9 +940,9 @@
           "moneyline": 245,
           "spread": 8.5,
           "pickPct": {
-            "confidence": 0.5987,
-            "spread": 0.7332,
-            "standard": 0.7421
+            "confidence": 0.5968,
+            "spread": 0.7316,
+            "standard": 0.7406
           }
         },
         {
@@ -960,9 +960,9 @@
           "moneyline": -305,
           "spread": -8.5,
           "pickPct": {
-            "spread": 0.2668,
-            "standard": 0.2579,
-            "confidence": 0.4013
+            "spread": 0.2684,
+            "standard": 0.2594,
+            "confidence": 0.4032
           }
         }
       ]
@@ -980,7 +980,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ORST -2.5",
         "overUnder": 65.5
       },
@@ -1000,9 +1000,9 @@
           "moneyline": 110,
           "spread": 2.5,
           "pickPct": {
-            "spread": 0.2511,
-            "confidence": 0.1696,
-            "standard": 0.1841
+            "spread": 0.2507,
+            "confidence": 0.1692,
+            "standard": 0.1843
           }
         },
         {
@@ -1020,9 +1020,9 @@
           "moneyline": -130,
           "spread": -2.5,
           "pickPct": {
-            "confidence": 0.8304,
-            "standard": 0.8159,
-            "spread": 0.7489
+            "confidence": 0.8308,
+            "standard": 0.8157,
+            "spread": 0.7493
           }
         }
       ]
@@ -1040,7 +1040,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LIB -3",
         "overUnder": 41.5
       },
@@ -1060,9 +1060,9 @@
           "moneyline": -155,
           "spread": -3,
           "pickPct": {
-            "standard": 0.2692,
-            "confidence": 0.3445,
-            "spread": 0.2826
+            "standard": 0.2699,
+            "confidence": 0.3455,
+            "spread": 0.2837
           }
         },
         {
@@ -1080,9 +1080,9 @@
           "moneyline": 130,
           "spread": 3,
           "pickPct": {
-            "standard": 0.7308,
-            "confidence": 0.6555,
-            "spread": 0.7174
+            "standard": 0.7301,
+            "confidence": 0.6545,
+            "spread": 0.7163
           }
         }
       ]
@@ -1100,7 +1100,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "WYO -2.5",
         "overUnder": 45.5
       },
@@ -1120,9 +1120,9 @@
           "moneyline": -130,
           "spread": -2.5,
           "pickPct": {
-            "confidence": 0.7793,
-            "spread": 0.5674,
-            "standard": 0.704
+            "confidence": 0.7805,
+            "spread": 0.5677,
+            "standard": 0.7046
           }
         },
         {
@@ -1140,9 +1140,9 @@
           "moneyline": 110,
           "spread": 2.5,
           "pickPct": {
-            "standard": 0.296,
-            "confidence": 0.2207,
-            "spread": 0.4326
+            "standard": 0.2954,
+            "confidence": 0.2195,
+            "spread": 0.4323
           }
         }
       ]
@@ -1160,7 +1160,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UNLV -2.5",
         "overUnder": 51.5
       },
@@ -1180,8 +1180,8 @@
           "moneyline": 114,
           "spread": 2.5,
           "pickPct": {
-            "standard": 0.0938,
-            "spread": 0.1893,
+            "standard": 0.0942,
+            "spread": 0.1896,
             "confidence": 0.099
           }
         },
@@ -1200,9 +1200,9 @@
           "moneyline": -135,
           "spread": -2.5,
           "pickPct": {
-            "spread": 0.8107,
+            "spread": 0.8104,
             "confidence": 0.901,
-            "standard": 0.9062
+            "standard": 0.9058
           }
         }
       ]
@@ -1220,7 +1220,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "NU -1.5",
         "overUnder": 42.5
       },
@@ -1241,8 +1241,8 @@
           "spread": 1.5,
           "pickPct": {
             "spread": 0.2863,
-            "standard": 0.2394,
-            "confidence": 0.2453
+            "standard": 0.2396,
+            "confidence": 0.2447
           }
         },
         {
@@ -1261,8 +1261,8 @@
           "spread": -1.5,
           "pickPct": {
             "spread": 0.7137,
-            "standard": 0.7606,
-            "confidence": 0.7547
+            "standard": 0.7604,
+            "confidence": 0.7553
           }
         }
       ]
@@ -1280,7 +1280,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "JMU -3.5",
         "overUnder": 51.5
       },
@@ -1300,9 +1300,9 @@
           "moneyline": -180,
           "spread": -3.5,
           "pickPct": {
-            "confidence": 0.8087,
-            "standard": 0.7591,
-            "spread": 0.6163
+            "confidence": 0.8089,
+            "standard": 0.759,
+            "spread": 0.6164
           }
         },
         {
@@ -1320,9 +1320,9 @@
           "moneyline": 150,
           "spread": 3.5,
           "pickPct": {
-            "spread": 0.3837,
-            "confidence": 0.1913,
-            "standard": 0.2409
+            "spread": 0.3836,
+            "confidence": 0.1911,
+            "standard": 0.241
           }
         }
       ]
@@ -1340,7 +1340,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UNC -6.5",
         "overUnder": 47.5
       },
@@ -1360,8 +1360,8 @@
           "moneyline": 205,
           "spread": 6.5,
           "pickPct": {
-            "spread": 0.3618,
-            "confidence": 0.276,
+            "spread": 0.3616,
+            "confidence": 0.2754,
             "standard": 0.31
           }
         },
@@ -1381,8 +1381,8 @@
           "spread": -6.5,
           "pickPct": {
             "standard": 0.69,
-            "confidence": 0.724,
-            "spread": 0.6382
+            "confidence": 0.7246,
+            "spread": 0.6384
           }
         }
       ]
@@ -1400,7 +1400,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MRSH -3",
         "overUnder": 48.5
       },
@@ -1420,9 +1420,9 @@
           "moneyline": -155,
           "spread": -3,
           "pickPct": {
-            "spread": 0.7349,
-            "confidence": 0.7431,
-            "standard": 0.8552
+            "spread": 0.7351,
+            "confidence": 0.7466,
+            "standard": 0.855
           }
         },
         {
@@ -1440,9 +1440,9 @@
           "moneyline": 130,
           "spread": 3,
           "pickPct": {
-            "spread": 0.2651,
-            "confidence": 0.2569,
-            "standard": 0.1448
+            "spread": 0.2649,
+            "confidence": 0.2534,
+            "standard": 0.145
           }
         }
       ]
@@ -1460,7 +1460,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UCF -3.5",
         "overUnder": 41.5
       },
@@ -1477,12 +1477,12 @@
           "color": "#5e0a2f",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 142,
+          "moneyline": 136,
           "spread": 3.5,
           "pickPct": {
-            "confidence": 0.567,
-            "spread": 0.5794,
-            "standard": 0.5639
+            "confidence": 0.565,
+            "spread": 0.5791,
+            "standard": 0.5633
           }
         },
         {
@@ -1497,12 +1497,12 @@
           "color": "#000000",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -170,
+          "moneyline": -162,
           "spread": -3.5,
           "pickPct": {
-            "standard": 0.4361,
-            "confidence": 0.433,
-            "spread": 0.4206
+            "standard": 0.4367,
+            "confidence": 0.435,
+            "spread": 0.4209
           }
         }
       ]
@@ -1520,7 +1520,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "VT -3.5",
         "overUnder": 49.5
       },
@@ -1540,9 +1540,9 @@
           "moneyline": 140,
           "spread": 3.5,
           "pickPct": {
-            "standard": 0.1654,
-            "confidence": 0.1699,
-            "spread": 0.2459
+            "standard": 0.1685,
+            "confidence": 0.1721,
+            "spread": 0.2494
           }
         },
         {
@@ -1560,9 +1560,9 @@
           "moneyline": -166,
           "spread": -3.5,
           "pickPct": {
-            "standard": 0.8346,
-            "confidence": 0.8301,
-            "spread": 0.7541
+            "standard": 0.8315,
+            "confidence": 0.8279,
+            "spread": 0.7506
           }
         }
       ]
@@ -1580,7 +1580,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ARIZ -4.5",
         "overUnder": 51.5
       },
@@ -1600,9 +1600,9 @@
           "moneyline": 170,
           "spread": 4.5,
           "pickPct": {
-            "spread": 0.2246,
-            "confidence": 0.0636,
-            "standard": 0.0677
+            "spread": 0.2249,
+            "confidence": 0.0635,
+            "standard": 0.068
           }
         },
         {
@@ -1620,9 +1620,9 @@
           "moneyline": -205,
           "spread": -4.5,
           "pickPct": {
-            "standard": 0.9323,
-            "confidence": 0.9364,
-            "spread": 0.7754
+            "standard": 0.932,
+            "confidence": 0.9365,
+            "spread": 0.7751
           }
         }
       ]
@@ -1640,7 +1640,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "SC -12.5",
         "overUnder": 45.5
       },
@@ -1660,9 +1660,9 @@
           "moneyline": 370,
           "spread": 12.5,
           "pickPct": {
-            "spread": 0.2926,
-            "standard": 0.0867,
-            "confidence": 0.0698
+            "spread": 0.2924,
+            "standard": 0.087,
+            "confidence": 0.07
           }
         },
         {
@@ -1680,9 +1680,9 @@
           "moneyline": -485,
           "spread": -12.5,
           "pickPct": {
-            "spread": 0.7074,
-            "standard": 0.9133,
-            "confidence": 0.9302
+            "spread": 0.7076,
+            "standard": 0.913,
+            "confidence": 0.93
           }
         }
       ]
@@ -1700,7 +1700,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "CLEM -2.5",
         "overUnder": 51.5
       },
@@ -1720,9 +1720,9 @@
           "moneyline": 110,
           "spread": 2.5,
           "pickPct": {
-            "confidence": 0.6381,
-            "standard": 0.6422,
-            "spread": 0.6094
+            "confidence": 0.6343,
+            "standard": 0.6401,
+            "spread": 0.6068
           }
         },
         {
@@ -1740,9 +1740,9 @@
           "moneyline": -130,
           "spread": -2.5,
           "pickPct": {
-            "standard": 0.3578,
-            "confidence": 0.3619,
-            "spread": 0.3906
+            "standard": 0.3599,
+            "confidence": 0.3657,
+            "spread": 0.3932
           }
         }
       ]
@@ -1760,7 +1760,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "ORE -4",
         "overUnder": 55.5
       },
@@ -1780,9 +1780,9 @@
           "moneyline": 154,
           "spread": 4,
           "pickPct": {
-            "spread": 0.3225,
-            "standard": 0.2738,
-            "confidence": 0.2255
+            "spread": 0.3219,
+            "standard": 0.2737,
+            "confidence": 0.2258
           }
         },
         {
@@ -1800,9 +1800,9 @@
           "moneyline": -185,
           "spread": -4,
           "pickPct": {
-            "standard": 0.7262,
-            "confidence": 0.7745,
-            "spread": 0.6775
+            "standard": 0.7263,
+            "confidence": 0.7742,
+            "spread": 0.6781
           }
         }
       ]
@@ -1820,7 +1820,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "AUB -7.5",
         "overUnder": 49.5
       },
@@ -1841,8 +1841,8 @@
           "spread": 7.5,
           "pickPct": {
             "standard": 0.1395,
-            "confidence": 0.1261,
-            "spread": 0.1934
+            "confidence": 0.1259,
+            "spread": 0.1938
           }
         },
         {
@@ -1860,8 +1860,8 @@
           "moneyline": -270,
           "spread": -7.5,
           "pickPct": {
-            "confidence": 0.8739,
-            "spread": 0.8066,
+            "confidence": 0.8741,
+            "spread": 0.8062,
             "standard": 0.8605
           }
         }
@@ -1880,7 +1880,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UK -3",
         "overUnder": 46.5
       },
@@ -1900,9 +1900,9 @@
           "moneyline": 124,
           "spread": 3,
           "pickPct": {
-            "standard": 0.1295,
-            "spread": 0.2122,
-            "confidence": 0.1216
+            "standard": 0.1299,
+            "spread": 0.2125,
+            "confidence": 0.1218
           }
         },
         {
@@ -1920,9 +1920,9 @@
           "moneyline": -148,
           "spread": -3,
           "pickPct": {
-            "standard": 0.8705,
-            "confidence": 0.8784,
-            "spread": 0.7878
+            "standard": 0.8701,
+            "confidence": 0.8782,
+            "spread": 0.7875
           }
         }
       ]
@@ -1956,9 +1956,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "standard": 0.2156,
-            "confidence": 0.2491,
-            "spread": 0.2756
+            "standard": 0.2154,
+            "confidence": 0.2493,
+            "spread": 0.2753
           }
         },
         {
@@ -1976,9 +1976,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.7509,
-            "standard": 0.7844,
-            "spread": 0.7244
+            "confidence": 0.7507,
+            "standard": 0.7846,
+            "spread": 0.7247
           }
         }
       ]
@@ -1996,7 +1996,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "FLA -3",
         "overUnder": 47.5
       },
@@ -2016,9 +2016,9 @@
           "moneyline": -148,
           "spread": -3,
           "pickPct": {
-            "confidence": 0.8163,
-            "spread": 0.7494,
-            "standard": 0.8265
+            "confidence": 0.817,
+            "spread": 0.7498,
+            "standard": 0.8264
           }
         },
         {
@@ -2036,9 +2036,9 @@
           "moneyline": 124,
           "spread": 3,
           "pickPct": {
-            "standard": 0.1735,
-            "confidence": 0.1837,
-            "spread": 0.2506
+            "standard": 0.1736,
+            "confidence": 0.183,
+            "spread": 0.2502
           }
         }
       ]
@@ -2056,7 +2056,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "UCLA -4.5",
         "overUnder": 49.5
       },
@@ -2076,9 +2076,9 @@
           "moneyline": 170,
           "spread": 4.5,
           "pickPct": {
-            "spread": 0.2479,
-            "confidence": 0.1249,
-            "standard": 0.1244
+            "spread": 0.2484,
+            "confidence": 0.1245,
+            "standard": 0.1245
           }
         },
         {
@@ -2096,9 +2096,9 @@
           "moneyline": -205,
           "spread": -4.5,
           "pickPct": {
-            "spread": 0.7521,
-            "standard": 0.8756,
-            "confidence": 0.8751
+            "spread": 0.7516,
+            "standard": 0.8755,
+            "confidence": 0.8755
           }
         }
       ]
@@ -2116,7 +2116,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "USC -1.5",
         "overUnder": 60.5
       },
@@ -2136,9 +2136,9 @@
           "moneyline": -118,
           "spread": -1.5,
           "pickPct": {
-            "spread": 0.6196,
+            "spread": 0.6194,
             "standard": 0.6331,
-            "confidence": 0.6438
+            "confidence": 0.6445
           }
         },
         {
@@ -2156,9 +2156,9 @@
           "moneyline": -102,
           "spread": 1.5,
           "pickPct": {
-            "spread": 0.3804,
+            "spread": 0.3806,
             "standard": 0.3669,
-            "confidence": 0.3562
+            "confidence": 0.3555
           }
         }
       ]
@@ -2176,7 +2176,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MIZ -3",
         "overUnder": 41.5
       },
@@ -2196,9 +2196,9 @@
           "moneyline": 130,
           "spread": 3,
           "pickPct": {
-            "confidence": 0.0904,
-            "spread": 0.3115,
-            "standard": 0.0894
+            "confidence": 0.0906,
+            "spread": 0.311,
+            "standard": 0.0895
           }
         },
         {
@@ -2216,9 +2216,9 @@
           "moneyline": -155,
           "spread": -3,
           "pickPct": {
-            "standard": 0.9106,
-            "confidence": 0.9096,
-            "spread": 0.6885
+            "standard": 0.9105,
+            "confidence": 0.9094,
+            "spread": 0.689
           }
         }
       ]
@@ -2252,9 +2252,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.1668,
-            "spread": 0.1766,
-            "standard": 0.1703
+            "confidence": 0.1671,
+            "spread": 0.1763,
+            "standard": 0.1706
           }
         },
         {
@@ -2272,9 +2272,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.8332,
-            "spread": 0.8234,
-            "standard": 0.8297
+            "confidence": 0.8329,
+            "spread": 0.8237,
+            "standard": 0.8294
           }
         }
       ]
@@ -2308,9 +2308,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "spread": 0.0584,
-            "confidence": 0.061,
-            "standard": 0.0514
+            "spread": 0.0585,
+            "confidence": 0.0615,
+            "standard": 0.0516
           }
         },
         {
@@ -2328,9 +2328,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "standard": 0.9486,
-            "confidence": 0.939,
-            "spread": 0.9416
+            "standard": 0.9484,
+            "confidence": 0.9385,
+            "spread": 0.9415
           }
         }
       ]
@@ -2364,9 +2364,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.4557,
-            "spread": 0.422,
-            "standard": 0.413
+            "confidence": 0.4585,
+            "spread": 0.4238,
+            "standard": 0.4152
           }
         },
         {
@@ -2384,9 +2384,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.5443,
-            "spread": 0.578,
-            "standard": 0.587
+            "confidence": 0.5415,
+            "spread": 0.5762,
+            "standard": 0.5848
           }
         }
       ]
@@ -2404,7 +2404,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "OU -4",
         "overUnder": 37.5
       },
@@ -2424,9 +2424,9 @@
           "moneyline": -198,
           "spread": -4,
           "pickPct": {
-            "confidence": 0.8428,
-            "spread": 0.7113,
-            "standard": 0.8298
+            "confidence": 0.8437,
+            "spread": 0.7115,
+            "standard": 0.8297
           }
         },
         {
@@ -2444,9 +2444,9 @@
           "moneyline": 164,
           "spread": 4,
           "pickPct": {
-            "spread": 0.2887,
-            "confidence": 0.1572,
-            "standard": 0.1702
+            "spread": 0.2885,
+            "confidence": 0.1563,
+            "standard": 0.1703
           }
         }
       ]
@@ -2464,9 +2464,9 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "MEM -4",
-        "overUnder": 57.5
+        "overUnder": 56.5
       },
       "teams": [
         {
@@ -2481,12 +2481,12 @@
           "color": "#004991",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -166,
+          "moneyline": -175,
           "spread": -4,
           "pickPct": {
-            "spread": 0.5741,
-            "confidence": 0.3722,
-            "standard": 0.3667
+            "spread": 0.575,
+            "confidence": 0.3755,
+            "standard": 0.3681
           }
         },
         {
@@ -2501,12 +2501,12 @@
           "color": "#003087",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 140,
+          "moneyline": 145,
           "spread": 4,
           "pickPct": {
-            "confidence": 0.6278,
-            "spread": 0.4259,
-            "standard": 0.6333
+            "confidence": 0.6245,
+            "spread": 0.425,
+            "standard": 0.6319
           }
         }
       ]
@@ -2524,7 +2524,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "NDSU -10",
         "overUnder": 44.5
       },
@@ -2544,9 +2544,9 @@
           "moneyline": 310,
           "spread": 10,
           "pickPct": {
-            "standard": 0.0607,
-            "confidence": 0.0591,
-            "spread": 0.3128
+            "standard": 0.0611,
+            "confidence": 0.0596,
+            "spread": 0.313
           }
         },
         {
@@ -2564,9 +2564,9 @@
           "moneyline": -395,
           "spread": -10,
           "pickPct": {
-            "confidence": 0.9409,
-            "spread": 0.6872,
-            "standard": 0.9393
+            "confidence": 0.9404,
+            "spread": 0.687,
+            "standard": 0.9389
           }
         }
       ]
@@ -2584,7 +2584,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "details": "LSU -6.5",
         "overUnder": 51.5
       },
@@ -2604,9 +2604,9 @@
           "moneyline": 200,
           "spread": 6.5,
           "pickPct": {
-            "spread": 0.2295,
-            "confidence": 0.0993,
-            "standard": 0.1092
+            "spread": 0.2305,
+            "confidence": 0.0998,
+            "standard": 0.1097
           }
         },
         {
@@ -2624,9 +2624,9 @@
           "moneyline": -245,
           "spread": -6.5,
           "pickPct": {
-            "spread": 0.7705,
-            "confidence": 0.9007,
-            "standard": 0.8908
+            "spread": 0.7695,
+            "confidence": 0.9002,
+            "standard": 0.8903
           }
         }
       ]
@@ -2660,9 +2660,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.1465,
-            "spread": 0.1548,
-            "standard": 0.1195
+            "confidence": 0.1468,
+            "spread": 0.1551,
+            "standard": 0.12
           }
         },
         {
@@ -2680,9 +2680,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "spread": 0.8452,
-            "confidence": 0.8535,
-            "standard": 0.8805
+            "spread": 0.8449,
+            "confidence": 0.8532,
+            "standard": 0.88
           }
         }
       ]
@@ -2716,9 +2716,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.2885,
-            "spread": 0.3714,
-            "standard": 0.2945
+            "confidence": 0.2892,
+            "spread": 0.3711,
+            "standard": 0.2947
           }
         },
         {
@@ -2736,9 +2736,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.7115,
-            "spread": 0.6286,
-            "standard": 0.7055
+            "confidence": 0.7108,
+            "spread": 0.6289,
+            "standard": 0.7053
           }
         }
       ]
@@ -2772,9 +2772,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.1971,
-            "spread": 0.2473,
-            "standard": 0.64
+            "confidence": 0.1972,
+            "spread": 0.2467,
+            "standard": 0.6403
           }
         },
         {
@@ -2792,9 +2792,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.8029,
-            "spread": 0.7527,
-            "standard": 0.36
+            "confidence": 0.8028,
+            "spread": 0.7533,
+            "standard": 0.3597
           }
         }
       ]
