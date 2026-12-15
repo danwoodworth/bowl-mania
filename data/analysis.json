@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T02:30:29.411Z",
-  "dataFetchedAt": "2026-12-15T02:30:29.113Z",
+  "generatedAt": "2026-12-15T22:11:00.971Z",
+  "dataFetchedAt": "2026-12-15T22:11:00.639Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 46,
@@ -23,7 +23,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.55128205128205,
+    "mean": 50.62820512820513,
     "actual": null
   },
   "teams": {
@@ -719,15 +719,15 @@
           "key": "338",
           "label": "KENN",
           "score": 0,
-          "winProb": 0.363,
-          "lineProb": 0.363
+          "winProb": 0.369,
+          "lineProb": 0.369
         },
         {
           "key": "202",
           "label": "TLSA",
           "score": 0,
-          "winProb": 0.637,
-          "lineProb": 0.637
+          "winProb": 0.631,
+          "lineProb": 0.631
         }
       ],
       "picks": {
@@ -795,15 +795,15 @@
           "key": "41",
           "label": "CONN",
           "score": 0,
-          "winProb": 0.543,
-          "lineProb": 0.543
+          "winProb": 0.532,
+          "lineProb": 0.532
         },
         {
           "key": "2226",
           "label": "FAU",
           "score": 0,
-          "winProb": 0.457,
-          "lineProb": 0.457
+          "winProb": 0.468,
+          "lineProb": 0.468
         }
       ],
       "picks": {
@@ -859,7 +859,7 @@
     },
     {
       "id": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-      "bowl": "CFP First Round Game",
+      "bowl": "College Football Playoff First Round Game",
       "shortName": "IU @ BYU",
       "date": "2026-12-19T01:00:00.000Z",
       "status": "scheduled",
@@ -897,7 +897,7 @@
     },
     {
       "id": "918a84c0-f1cd-11f1-a618-ab362c108947",
-      "bowl": "CFP First Round Game",
+      "bowl": "College Football Playoff First Round Game",
       "shortName": "IOWA @ TENN",
       "date": "2026-12-19T17:00:00.000Z",
       "status": "scheduled",
@@ -909,15 +909,15 @@
           "key": "2294",
           "label": "IOWA",
           "score": 0,
-          "winProb": 0.343,
-          "lineProb": 0.343
+          "winProb": 0.336,
+          "lineProb": 0.336
         },
         {
           "key": "2633",
           "label": "TENN",
           "score": 0,
-          "winProb": 0.657,
-          "lineProb": 0.657
+          "winProb": 0.664,
+          "lineProb": 0.664
         }
       ],
       "picks": {
@@ -935,7 +935,7 @@
     },
     {
       "id": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-      "bowl": "CFP First Round Game",
+      "bowl": "College Football Playoff First Round Game",
       "shortName": "BOIS @ TEX",
       "date": "2026-12-19T20:30:00.000Z",
       "status": "scheduled",
@@ -973,7 +973,7 @@
     },
     {
       "id": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-      "bowl": "CFP First Round Game",
+      "bowl": "College Football Playoff First Round Game",
       "shortName": "TTU @ MIA",
       "date": "2026-12-20T00:30:00.000Z",
       "status": "scheduled",
@@ -985,15 +985,15 @@
           "key": "2641",
           "label": "TTU",
           "score": 0,
-          "winProb": 0.304,
-          "lineProb": 0.304
+          "winProb": 0.243,
+          "lineProb": 0.243
         },
         {
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.696,
-          "lineProb": 0.696
+          "winProb": 0.757,
+          "lineProb": 0.757
         }
       ],
       "picks": {
@@ -1403,15 +1403,15 @@
           "key": "21",
           "label": "SDSU",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.457,
+          "lineProb": 0.457
         },
         {
           "key": "2439",
           "label": "UNLV",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.543,
+          "lineProb": 0.543
         }
       ],
       "picks": {
@@ -1479,15 +1479,15 @@
           "key": "256",
           "label": "JMU",
           "score": 0,
-          "winProb": 0.616,
-          "lineProb": 0.616
+          "winProb": 0.622,
+          "lineProb": 0.622
         },
         {
           "key": "221",
           "label": "PITT",
           "score": 0,
-          "winProb": 0.384,
-          "lineProb": 0.384
+          "winProb": 0.378,
+          "lineProb": 0.378
         }
       ],
       "picks": {
@@ -2239,15 +2239,15 @@
           "key": "235",
           "label": "MEM",
           "score": 0,
-          "winProb": 0.609,
-          "lineProb": 0.609
+          "winProb": 0.681,
+          "lineProb": 0.681
         },
         {
           "key": "2348",
           "label": "LT",
           "score": 0,
-          "winProb": 0.391,
-          "lineProb": 0.391
+          "winProb": 0.319,
+          "lineProb": 0.319
         }
       ],
       "picks": {
