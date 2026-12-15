@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:27:03.799Z",
-  "dataFetchedAt": "2026-12-14T06:27:03.383Z",
+  "generatedAt": "2026-12-15T02:30:29.411Z",
+  "dataFetchedAt": "2026-12-15T02:30:29.113Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 46,
@@ -719,15 +719,15 @@
           "key": "338",
           "label": "KENN",
           "score": 0,
-          "winProb": 0.331,
-          "lineProb": 0.331
+          "winProb": 0.363,
+          "lineProb": 0.363
         },
         {
           "key": "202",
           "label": "TLSA",
           "score": 0,
-          "winProb": 0.669,
-          "lineProb": 0.669
+          "winProb": 0.637,
+          "lineProb": 0.637
         }
       ],
       "picks": {
@@ -795,15 +795,15 @@
           "key": "41",
           "label": "CONN",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.543,
+          "lineProb": 0.543
         },
         {
           "key": "2226",
           "label": "FAU",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.457,
+          "lineProb": 0.457
         }
       ],
       "picks": {
@@ -871,15 +871,15 @@
           "key": "84",
           "label": "IU",
           "score": 0,
-          "winProb": 0.468,
-          "lineProb": 0.468
+          "winProb": 0.496,
+          "lineProb": 0.496
         },
         {
           "key": "252",
           "label": "BYU",
           "score": 0,
-          "winProb": 0.532,
-          "lineProb": 0.532
+          "winProb": 0.504,
+          "lineProb": 0.504
         }
       ],
       "picks": {
@@ -909,15 +909,15 @@
           "key": "2294",
           "label": "IOWA",
           "score": 0,
-          "winProb": 0.363,
-          "lineProb": 0.363
+          "winProb": 0.343,
+          "lineProb": 0.343
         },
         {
           "key": "2633",
           "label": "TENN",
           "score": 0,
-          "winProb": 0.637,
-          "lineProb": 0.637
+          "winProb": 0.657,
+          "lineProb": 0.657
         }
       ],
       "picks": {
@@ -1023,15 +1023,15 @@
           "key": "2026",
           "label": "APP",
           "score": 0,
-          "winProb": 0.631,
-          "lineProb": 0.631
+          "winProb": 0.664,
+          "lineProb": 0.664
         },
         {
           "key": "2393",
           "label": "MTSU",
           "score": 0,
-          "winProb": 0.369,
-          "lineProb": 0.369
+          "winProb": 0.336,
+          "lineProb": 0.336
         }
       ],
       "picks": {
@@ -1061,15 +1061,15 @@
           "key": "2711",
           "label": "WMU",
           "score": 0,
-          "winProb": 0.223,
-          "lineProb": 0.223
+          "winProb": 0.218,
+          "lineProb": 0.218
         },
         {
           "key": "326",
           "label": "TXST",
           "score": 0,
-          "winProb": 0.777,
-          "lineProb": 0.777
+          "winProb": 0.782,
+          "lineProb": 0.782
         }
       ],
       "picks": {
@@ -1707,15 +1707,15 @@
           "key": "151",
           "label": "ECU",
           "score": 0,
-          "winProb": 0.204,
-          "lineProb": 0.204
+          "winProb": 0.183,
+          "lineProb": 0.183
         },
         {
           "key": "2579",
           "label": "SC",
           "score": 0,
-          "winProb": 0.796,
-          "lineProb": 0.796
+          "winProb": 0.817,
+          "lineProb": 0.817
         }
       ],
       "picks": {
@@ -1783,15 +1783,15 @@
           "key": "248",
           "label": "HOU",
           "score": 0,
-          "winProb": 0.378,
-          "lineProb": 0.378
+          "winProb": 0.391,
+          "lineProb": 0.391
         },
         {
           "key": "2483",
           "label": "ORE",
           "score": 0,
-          "winProb": 0.622,
-          "lineProb": 0.622
+          "winProb": 0.609,
+          "lineProb": 0.609
         }
       ],
       "picks": {
@@ -1935,15 +1935,15 @@
           "key": "57",
           "label": "FLA",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "158",
           "label": "NEB",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -1973,15 +1973,15 @@
           "key": "2567",
           "label": "SMU",
           "score": 0,
-          "winProb": 0.355,
-          "lineProb": 0.355
+          "winProb": 0.363,
+          "lineProb": 0.363
         },
         {
           "key": "26",
           "label": "UCLA",
           "score": 0,
-          "winProb": 0.645,
-          "lineProb": 0.645
+          "winProb": 0.637,
+          "lineProb": 0.637
         }
       ],
       "picks": {
