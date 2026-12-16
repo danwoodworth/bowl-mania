@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T09:51:35.888Z",
-  "dataFetchedAt": "2026-12-16T09:51:35.572Z",
+  "generatedAt": "2026-12-16T19:47:07.916Z",
+  "dataFetchedAt": "2026-12-16T19:47:07.519Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.33783783783784,
+    "mean": 50.310810810810814,
     "actual": null
   },
   "teams": {
@@ -842,15 +842,15 @@
           "key": "2132",
           "label": "CIN",
           "score": 0,
-          "winProb": 0.188,
-          "lineProb": 0.188
+          "winProb": 0.168,
+          "lineProb": 0.168
         },
         {
           "key": "333",
           "label": "ALA",
           "score": 0,
-          "winProb": 0.812,
-          "lineProb": 0.812
+          "winProb": 0.832,
+          "lineProb": 0.832
         }
       ],
       "picks": {
@@ -918,15 +918,15 @@
           "key": "2294",
           "label": "IOWA",
           "score": 0,
-          "winProb": 0.336,
-          "lineProb": 0.336
+          "winProb": 0.355,
+          "lineProb": 0.355
         },
         {
           "key": "2633",
           "label": "TENN",
           "score": 0,
-          "winProb": 0.664,
-          "lineProb": 0.664
+          "winProb": 0.645,
+          "lineProb": 0.645
         }
       ],
       "picks": {
@@ -956,15 +956,15 @@
           "key": "68",
           "label": "BOIS",
           "score": 0,
-          "winProb": 0.113,
-          "lineProb": 0.113
+          "winProb": 0.12,
+          "lineProb": 0.12
         },
         {
           "key": "251",
           "label": "TEX",
           "score": 0,
-          "winProb": 0.887,
-          "lineProb": 0.887
+          "winProb": 0.88,
+          "lineProb": 0.88
         }
       ],
       "picks": {
@@ -994,15 +994,15 @@
           "key": "2641",
           "label": "TTU",
           "score": 0,
-          "winProb": 0.256,
-          "lineProb": 0.256
+          "winProb": 0.266,
+          "lineProb": 0.266
         },
         {
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.744,
-          "lineProb": 0.744
+          "winProb": 0.734,
+          "lineProb": 0.734
         }
       ],
       "picks": {
@@ -1146,15 +1146,15 @@
           "key": "2649",
           "label": "TOL",
           "score": 0,
-          "winProb": 0.286,
-          "lineProb": 0.286
+          "winProb": 0.234,
+          "lineProb": 0.234
         },
         {
           "key": "290",
           "label": "GASO",
           "score": 0,
-          "winProb": 0.714,
-          "lineProb": 0.714
+          "winProb": 0.766,
+          "lineProb": 0.766
         }
       ],
       "picks": {
@@ -1564,15 +1564,15 @@
           "key": "276",
           "label": "MRSH",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.6,
+          "lineProb": 0.6
         },
         {
           "key": "2117",
           "label": "CMU",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.4,
+          "lineProb": 0.4
         }
       ],
       "picks": {
