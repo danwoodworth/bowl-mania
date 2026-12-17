@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:36:29.807Z",
-  "dataFetchedAt": "2026-12-17T07:36:29.522Z",
+  "generatedAt": "2026-12-17T14:38:29.326Z",
+  "dataFetchedAt": "2026-12-17T14:38:29.038Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -918,15 +918,15 @@
           "key": "2294",
           "label": "IOWA",
           "score": 0,
-          "winProb": 0.355,
-          "lineProb": 0.355
+          "winProb": 0.363,
+          "lineProb": 0.363
         },
         {
           "key": "2633",
           "label": "TENN",
           "score": 0,
-          "winProb": 0.645,
-          "lineProb": 0.645
+          "winProb": 0.637,
+          "lineProb": 0.637
         }
       ],
       "picks": {
@@ -1108,15 +1108,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.572,
+          "lineProb": 0.572
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.428,
+          "lineProb": 0.428
         }
       ],
       "picks": {
