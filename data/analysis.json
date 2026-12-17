@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T01:18:08.744Z",
-  "dataFetchedAt": "2026-12-17T01:18:08.453Z",
+  "generatedAt": "2026-12-17T07:36:29.807Z",
+  "dataFetchedAt": "2026-12-17T07:36:29.522Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -1868,15 +1868,15 @@
           "key": "213",
           "label": "PSU",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.437,
+          "lineProb": 0.437
         },
         {
           "key": "96",
           "label": "UK",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.563,
+          "lineProb": 0.563
         }
       ],
       "picks": {
