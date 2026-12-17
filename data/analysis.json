@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T19:47:07.916Z",
-  "dataFetchedAt": "2026-12-16T19:47:07.519Z",
+  "generatedAt": "2026-12-17T01:18:08.744Z",
+  "dataFetchedAt": "2026-12-17T01:18:08.453Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.310810810810814,
+    "mean": 50.391891891891895,
     "actual": null
   },
   "teams": {
@@ -880,15 +880,15 @@
           "key": "84",
           "label": "IU",
           "score": 0,
-          "winProb": 0.496,
-          "lineProb": 0.496
+          "winProb": 0.517,
+          "lineProb": 0.517
         },
         {
           "key": "252",
           "label": "BYU",
           "score": 0,
-          "winProb": 0.504,
-          "lineProb": 0.504
+          "winProb": 0.483,
+          "lineProb": 0.483
         }
       ],
       "picks": {
@@ -994,15 +994,15 @@
           "key": "2641",
           "label": "TTU",
           "score": 0,
-          "winProb": 0.266,
-          "lineProb": 0.266
+          "winProb": 0.256,
+          "lineProb": 0.256
         },
         {
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.734,
-          "lineProb": 0.734
+          "winProb": 0.744,
+          "lineProb": 0.744
         }
       ],
       "picks": {
@@ -1222,15 +1222,15 @@
           "key": "309",
           "label": "UL",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "55",
           "label": "JXST",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -2210,15 +2210,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.637,
-          "lineProb": 0.637
+          "winProb": 0.622,
+          "lineProb": 0.622
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.363,
-          "lineProb": 0.363
+          "winProb": 0.378,
+          "lineProb": 0.378
         }
       ],
       "picks": {
@@ -2248,15 +2248,15 @@
           "key": "235",
           "label": "MEM",
           "score": 0,
-          "winProb": 0.7,
-          "lineProb": 0.7
+          "winProb": 0.71,
+          "lineProb": 0.71
         },
         {
           "key": "2348",
           "label": "LT",
           "score": 0,
-          "winProb": 0.3,
-          "lineProb": 0.3
+          "winProb": 0.29,
+          "lineProb": 0.29
         }
       ],
       "picks": {
