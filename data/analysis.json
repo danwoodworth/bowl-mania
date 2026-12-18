@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T22:58:20.945Z",
-  "dataFetchedAt": "2026-12-17T22:58:20.542Z",
+  "generatedAt": "2026-12-18T02:03:14.760Z",
+  "dataFetchedAt": "2026-12-18T02:03:14.528Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.391891891891895,
+    "mean": 50.36486486486486,
     "actual": null
   },
   "teams": {
@@ -1716,15 +1716,15 @@
           "key": "151",
           "label": "ECU",
           "score": 0,
-          "winProb": 0.183,
-          "lineProb": 0.183
+          "winProb": 0.178,
+          "lineProb": 0.178
         },
         {
           "key": "2579",
           "label": "SC",
           "score": 0,
-          "winProb": 0.817,
-          "lineProb": 0.817
+          "winProb": 0.822,
+          "lineProb": 0.822
         }
       ],
       "picks": {
