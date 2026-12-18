@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T02:03:14.760Z",
-  "dataFetchedAt": "2026-12-18T02:03:14.528Z",
+  "generatedAt": "2026-12-18T08:14:46.937Z",
+  "dataFetchedAt": "2026-12-18T08:14:46.693Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.36486486486486,
+    "mean": 50.472972972972975,
     "actual": null
   },
   "teams": {
@@ -956,15 +956,15 @@
           "key": "68",
           "label": "BOIS",
           "score": 0,
-          "winProb": 0.128,
-          "lineProb": 0.128
+          "winProb": 0.132,
+          "lineProb": 0.132
         },
         {
           "key": "251",
           "label": "TEX",
           "score": 0,
-          "winProb": 0.872,
-          "lineProb": 0.872
+          "winProb": 0.868,
+          "lineProb": 0.868
         }
       ],
       "picks": {
@@ -994,15 +994,15 @@
           "key": "2641",
           "label": "TTU",
           "score": 0,
-          "winProb": 0.259,
-          "lineProb": 0.259
+          "winProb": 0.295,
+          "lineProb": 0.295
         },
         {
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.741,
-          "lineProb": 0.741
+          "winProb": 0.705,
+          "lineProb": 0.705
         }
       ],
       "picks": {
@@ -1070,15 +1070,15 @@
           "key": "2711",
           "label": "WMU",
           "score": 0,
-          "winProb": 0.218,
-          "lineProb": 0.218
+          "winProb": 0.209,
+          "lineProb": 0.209
         },
         {
           "key": "326",
           "label": "TXST",
           "score": 0,
-          "winProb": 0.782,
-          "lineProb": 0.782
+          "winProb": 0.791,
+          "lineProb": 0.791
         }
       ],
       "picks": {
