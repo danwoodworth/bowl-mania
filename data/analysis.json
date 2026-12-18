@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-18T15:06:07.140Z",
-  "dataFetchedAt": "2026-12-18T15:06:06.825Z",
+  "generatedAt": "2026-12-18T19:45:26.975Z",
+  "dataFetchedAt": "2026-12-18T19:45:26.576Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
-  "gamesRemaining": 44,
-  "gamesFinal": 3,
+  "gamesRemaining": 43,
+  "gamesFinal": 4,
   "settings": {
     "playoffPicks": "bracket",
     "pointsPerGame": 10
   },
   "warnings": [
-    "Bennett: we compute 0 pts, ESPN says 20.",
+    "Bennett: we compute 0 pts, ESPN says 30.",
     "Bennett: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
-    "Daniel's 1st Entry: we compute 0 pts, ESPN says 20.",
+    "Daniel's 1st Entry: we compute 0 pts, ESPN says 30.",
     "Daniel's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
-    "Alex's 1st Entry: we compute 0 pts, ESPN says 20.",
+    "Alex's 1st Entry: we compute 0 pts, ESPN says 30.",
     "Alex's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
-    "Linda : we compute 0 pts, ESPN says 20.",
+    "Linda : we compute 0 pts, ESPN says 30.",
     "Linda : we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
-    "Josh's 1st Entry: we compute 0 pts, ESPN says 20.",
+    "Josh's 1st Entry: we compute 0 pts, ESPN says 30.",
     "Josh's 1st Entry: we compute max 0, ESPN says 460. (Try playoffPicks=\"slot\"?)",
-    "Lucky LJ: we compute 0 pts, ESPN says 10.",
-    "Lucky LJ: we compute max 0, ESPN says 450. (Try playoffPicks=\"slot\"?)",
-    "Libby: we compute 0 pts, ESPN says 10.",
+    "Libby: we compute 0 pts, ESPN says 20.",
     "Libby: we compute max 0, ESPN says 450. (Try playoffPicks=\"slot\"?)",
+    "Lucky LJ: we compute 0 pts, ESPN says 10.",
+    "Lucky LJ: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
     "Grandpa Steve: we compute 0 pts, ESPN says 10.",
-    "Grandpa Steve: we compute max 0, ESPN says 450. (Try playoffPicks=\"slot\"?)",
+    "Grandpa Steve: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
     "Todd's 1st Entry: we compute 0 pts, ESPN says 10.",
-    "Todd's 1st Entry: we compute max 0, ESPN says 450. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)"
+    "Todd's 1st Entry: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 420. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.472972972972975,
+    "mean": 49.84285714285714,
     "actual": null
   },
   "teams": {
@@ -90,7 +90,7 @@
       "name": "UConn",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
       "color": "#0c2340",
-      "record": "7-5"
+      "record": "8-5"
     },
     "48": {
       "abbrev": "DEL",
@@ -489,7 +489,7 @@
       "name": "Florida Atlantic",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
       "color": "#003366",
-      "record": "8-4"
+      "record": "8-5"
     },
     "2294": {
       "abbrev": "IOWA",
@@ -707,8 +707,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -745,8 +745,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -783,8 +783,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -794,25 +794,25 @@
       "id": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
       "bowl": "CURE Auto Insurance Boca Raton Bowl",
       "shortName": "CONN @ FAU",
-      "date": "2026-12-18T16:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/18 - 11:00 AM EST",
+      "date": "2026-12-18T16:02:00.000Z",
+      "status": "final",
+      "statusDetail": "Final",
       "probSource": "moneyline",
-      "winner": null,
+      "winner": "41",
       "teams": [
         {
           "key": "41",
           "label": "CONN",
-          "score": 0,
-          "winProb": 0.511,
-          "lineProb": 0.511
+          "score": 42,
+          "winProb": null,
+          "lineProb": 0.517
         },
         {
           "key": "2226",
           "label": "FAU",
-          "score": 0,
-          "winProb": 0.489,
-          "lineProb": 0.489
+          "score": 17,
+          "winProb": null,
+          "lineProb": 0.483
         }
       ],
       "picks": {
@@ -821,8 +821,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -832,25 +832,25 @@
       "id": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
       "bowl": "Union Home Mortgage Gasparilla Bowl",
       "shortName": "CIN @ ALA",
-      "date": "2026-12-18T19:30:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/18 - 2:30 PM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-18T19:33:00.000Z",
+      "status": "live",
+      "statusDetail": "9:23 - 1st",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "2132",
           "label": "CIN",
           "score": 0,
-          "winProb": 0.168,
-          "lineProb": 0.168
+          "winProb": 0.122,
+          "lineProb": null
         },
         {
           "key": "333",
           "label": "ALA",
           "score": 0,
-          "winProb": 0.832,
-          "lineProb": 0.832
+          "winProb": 0.878,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -859,8 +859,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -897,8 +897,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -935,8 +935,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -973,8 +973,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1011,8 +1011,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1032,15 +1032,15 @@
           "key": "2026",
           "label": "APP",
           "score": 0,
-          "winProb": 0.681,
-          "lineProb": 0.681
+          "winProb": 0.691,
+          "lineProb": 0.691
         },
         {
           "key": "2393",
           "label": "MTSU",
           "score": 0,
-          "winProb": 0.319,
-          "lineProb": 0.319
+          "winProb": 0.309,
+          "lineProb": 0.309
         }
       ],
       "picks": {
@@ -1049,8 +1049,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1087,8 +1087,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1125,8 +1125,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1163,8 +1163,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1201,8 +1201,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1222,15 +1222,15 @@
           "key": "309",
           "label": "UL",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.583,
+          "lineProb": 0.583
         },
         {
           "key": "55",
           "label": "JXST",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.417,
+          "lineProb": 0.417
         }
       ],
       "picks": {
@@ -1239,8 +1239,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1277,8 +1277,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1315,8 +1315,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1353,8 +1353,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1391,8 +1391,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1429,8 +1429,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1467,8 +1467,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1505,8 +1505,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1543,8 +1543,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1581,8 +1581,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1619,8 +1619,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1657,8 +1657,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1695,8 +1695,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1733,8 +1733,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1771,8 +1771,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1809,8 +1809,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1847,8 +1847,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1885,8 +1885,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1923,8 +1923,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1961,8 +1961,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -1999,8 +1999,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2037,8 +2037,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2075,8 +2075,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2113,8 +2113,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2151,8 +2151,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2189,8 +2189,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2227,8 +2227,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2265,8 +2265,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2303,8 +2303,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2324,15 +2324,15 @@
           "key": "66",
           "label": "ISU",
           "score": 0,
-          "winProb": 0.309,
-          "lineProb": 0.309
+          "winProb": 0.3,
+          "lineProb": 0.3
         },
         {
           "key": "99",
           "label": "LSU",
           "score": 0,
-          "winProb": 0.691,
-          "lineProb": 0.691
+          "winProb": 0.7,
+          "lineProb": 0.7
         }
       ],
       "picks": {
@@ -2341,8 +2341,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2379,8 +2379,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2417,8 +2417,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2455,8 +2455,8 @@
         "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
         "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
@@ -2471,8 +2471,8 @@
       "member": "Dostal21",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -2742,8 +2742,8 @@
       "member": "danwoodworth.dw",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -3013,8 +3013,8 @@
       "member": "Dostal21",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -3284,8 +3284,8 @@
       "member": "linnieforfrost",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -3555,279 +3555,8 @@
       "member": "espnfan37541967",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
-      "rank": 1,
-      "behind": 0,
-      "maxPoints": 0,
-      "tiebreakGuess": null,
-      "winProb": 0.1,
-      "tieProb": 1,
-      "status": "tiebreak",
-      "expectedPoints": 0,
-      "expectedRank": 1,
-      "mostLikelyFinish": 1,
-      "rankDist": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "keyGames": [],
-      "paths": null,
-      "picks": [
-        {
-          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "0e3788b0-f1d3-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "2390c640-f1d3-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "dd74f860-f1d3-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        },
-        {
-          "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-          "team": null,
-          "result": "none"
-        }
-      ]
-    },
-    {
-      "id": "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
-      "name": "Lucky LJ",
-      "displayName": "Lucky LJ",
-      "member": "luckylj",
-      "points": 0,
-      "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4097,8 +3826,279 @@
       "member": "Dostal21",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
+      "rank": 1,
+      "behind": 0,
+      "maxPoints": 0,
+      "tiebreakGuess": null,
+      "winProb": 0.1,
+      "tieProb": 1,
+      "status": "tiebreak",
+      "expectedPoints": 0,
+      "expectedRank": 1,
+      "mostLikelyFinish": 1,
+      "rankDist": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "keyGames": [],
+      "paths": null,
+      "picks": [
+        {
+          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "0e3788b0-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "2390c640-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "993e33a0-f1d3-11f1-b291-cf9a77883fca",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "dd74f860-f1d3-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        }
+      ]
+    },
+    {
+      "id": "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
+      "name": "Lucky LJ",
+      "displayName": "Lucky LJ",
+      "member": "luckylj",
+      "points": 0,
+      "correct": 0,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4368,8 +4368,8 @@
       "member": "Grandpa Steve - GBR",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4639,8 +4639,8 @@
       "member": "Todderz",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4910,8 +4910,8 @@
       "member": "luckylj",
       "points": 0,
       "correct": 0,
-      "wrong": 3,
-      "pending": 44,
+      "wrong": 4,
+      "pending": 43,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -5195,8 +5195,8 @@
           "bb4a2860-f5d3-11f1-b611-3d8be6e35a99",
           "362b5370-f67d-11f1-88a2-cbc4561fead0",
           "001f9ce0-f67e-11f1-88a2-cbc4561fead0",
-          "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
           "14b50490-f5d6-11f1-8492-3d4f75a4a4fc",
+          "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
           "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa",
           "c670c990-f3fa-11f1-b096-e922e1ddc817",
           "358a0d30-f637-11f1-a17c-2bbbf58149aa"
@@ -5207,15 +5207,15 @@
           "Alex",
           "Linda",
           "Josh",
-          "Lucky LJ",
           "Libby",
+          "Lucky LJ",
           "Grandpa Steve",
           "Todd",
           "Laurie"
         ],
-        "detail": "The Chalk Bot (always picks the Vegas favorite) has 20 pts on these games",
-        "value": 20,
-        "blurb": "A robot that just picks the favorite is beating the whole family. The robot is not even trying.",
+        "detail": "The Chalk Bot (always picks the Vegas favorite) has 30 pts on these games",
+        "value": 30,
+        "blurb": "The Chalk Bot has no feelings, no strategy, and more points than the whole family.",
         "gameId": null
       },
       {
@@ -5228,8 +5228,8 @@
           "bb4a2860-f5d3-11f1-b611-3d8be6e35a99",
           "362b5370-f67d-11f1-88a2-cbc4561fead0",
           "001f9ce0-f67e-11f1-88a2-cbc4561fead0",
-          "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
           "14b50490-f5d6-11f1-8492-3d4f75a4a4fc",
+          "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
           "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa",
           "c670c990-f3fa-11f1-b096-e922e1ddc817",
           "358a0d30-f637-11f1-a17c-2bbbf58149aa"
@@ -5240,15 +5240,15 @@
           "Alex",
           "Linda",
           "Josh",
-          "Lucky LJ",
           "Libby",
+          "Lucky LJ",
           "Grandpa Steve",
           "Todd",
           "Laurie"
         ],
-        "detail": "30 of a possible 30 pts missed so far",
-        "value": 30,
-        "blurb": "The whole family has left 30 points on the table. That table is getting crowded.",
+        "detail": "40 of a possible 40 pts missed so far",
+        "value": 40,
+        "blurb": "40 points missed so far by the whole family. They're not lost, just... somewhere else.",
         "gameId": null
       }
     ],
@@ -5266,7 +5266,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5282,7 +5282,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5298,7 +5298,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5314,7 +5314,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5330,23 +5330,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
-        "bestDay": null,
-        "worstDay": null
-      },
-      "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": {
-        "upsetsCalled": 0,
-        "upsetsFallenFor": 0,
-        "loneWolfWins": 0,
-        "loneWolfLosses": 0,
-        "badBeats": 0,
-        "currentStreak": {
-          "type": null,
-          "n": 0
-        },
-        "longestWinStreak": 0,
-        "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5362,7 +5346,23 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
+        "bestDay": null,
+        "worstDay": null
+      },
+      "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": {
+        "upsetsCalled": 0,
+        "upsetsFallenFor": 0,
+        "loneWolfWins": 0,
+        "loneWolfLosses": 0,
+        "badBeats": 0,
+        "currentStreak": {
+          "type": null,
+          "n": 0
+        },
+        "longestWinStreak": 0,
+        "longestLossStreak": 0,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5378,7 +5378,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5394,7 +5394,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       },
@@ -5410,13 +5410,13 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -20,
+        "vsChalkBot": -30,
         "bestDay": null,
         "worstDay": null
       }
     },
-    "afterGames": 3,
-    "lastGameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca"
+    "afterGames": 4,
+    "lastGameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850"
   },
   "history": [
     {
@@ -5446,6 +5446,22 @@
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": 0.1,
         "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": 0.1,
         "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": 0.1,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": 0.1,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": 0.1,
+        "358a0d30-f637-11f1-a17c-2bbbf58149aa": 0.1
+      }
+    },
+    {
+      "at": "2026-12-18T19:45:26.576Z",
+      "gamesFinal": 4,
+      "winProb": {
+        "dd876d90-f676-11f1-8492-3d4f75a4a4fc": 0.1,
+        "375808f0-f593-11f1-b280-c394694a987c": 0.1,
+        "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": 0.1,
+        "362b5370-f67d-11f1-88a2-cbc4561fead0": 0.1,
+        "001f9ce0-f67e-11f1-88a2-cbc4561fead0": 0.1,
+        "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": 0.1,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": 0.1,
         "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": 0.1,
         "c670c990-f3fa-11f1-b096-e922e1ddc817": 0.1,
         "358a0d30-f637-11f1-a17c-2bbbf58149aa": 0.1
