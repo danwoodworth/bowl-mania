@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:14:46.937Z",
-  "dataFetchedAt": "2026-12-18T08:14:46.693Z",
+  "generatedAt": "2026-12-18T15:06:07.140Z",
+  "dataFetchedAt": "2026-12-18T15:06:06.825Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 44,
@@ -804,15 +804,15 @@
           "key": "41",
           "label": "CONN",
           "score": 0,
-          "winProb": 0.532,
-          "lineProb": 0.532
+          "winProb": 0.511,
+          "lineProb": 0.511
         },
         {
           "key": "2226",
           "label": "FAU",
           "score": 0,
-          "winProb": 0.468,
-          "lineProb": 0.468
+          "winProb": 0.489,
+          "lineProb": 0.489
         }
       ],
       "picks": {
@@ -842,15 +842,15 @@
           "key": "2132",
           "label": "CIN",
           "score": 0,
-          "winProb": 0.163,
-          "lineProb": 0.163
+          "winProb": 0.168,
+          "lineProb": 0.168
         },
         {
           "key": "333",
           "label": "ALA",
           "score": 0,
-          "winProb": 0.837,
-          "lineProb": 0.837
+          "winProb": 0.832,
+          "lineProb": 0.832
         }
       ],
       "picks": {
@@ -1108,15 +1108,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.572,
+          "lineProb": 0.572
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.428,
+          "lineProb": 0.428
         }
       ],
       "picks": {
@@ -1792,15 +1792,15 @@
           "key": "248",
           "label": "HOU",
           "score": 0,
-          "winProb": 0.391,
-          "lineProb": 0.391
+          "winProb": 0.4,
+          "lineProb": 0.4
         },
         {
           "key": "2483",
           "label": "ORE",
           "score": 0,
-          "winProb": 0.609,
-          "lineProb": 0.609
+          "winProb": 0.6,
+          "lineProb": 0.6
         }
       ],
       "picks": {
