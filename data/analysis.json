@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T08:25:28.671Z",
-  "dataFetchedAt": "2026-12-19T08:25:28.331Z",
+  "generatedAt": "2026-12-19T18:42:31.568Z",
+  "dataFetchedAt": "2026-12-19T18:42:31.251Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 41,
@@ -28,11 +28,11 @@
     "Libby: we compute max 0, ESPN says 430. (Try playoffPicks=\"slot\"?)",
     "Grandpa Steve: we compute 0 pts, ESPN says 20.",
     "Grandpa Steve: we compute max 0, ESPN says 430. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 410. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 400. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.871428571428574,
+    "mean": 50.294117647058826,
     "actual": null
   },
   "teams": {
@@ -908,25 +908,25 @@
       "id": "918a84c0-f1cd-11f1-a618-ab362c108947",
       "bowl": "College Football Playoff First Round Game",
       "shortName": "IOWA @ TENN",
-      "date": "2026-12-19T17:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/19 - 12:00 PM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-19T17:11:00.000Z",
+      "status": "live",
+      "statusDetail": "1:25 - 2nd",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "2294",
           "label": "IOWA",
-          "score": 0,
-          "winProb": 0.363,
-          "lineProb": 0.363
+          "score": 16,
+          "winProb": 0.676,
+          "lineProb": null
         },
         {
           "key": "2633",
           "label": "TENN",
-          "score": 0,
-          "winProb": 0.637,
-          "lineProb": 0.637
+          "score": 7,
+          "winProb": 0.324,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1336,15 +1336,15 @@
           "key": "2335",
           "label": "LIB",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.593,
+          "lineProb": 0.593
         },
         {
           "key": "167",
           "label": "UNM",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.407,
+          "lineProb": 0.407
         }
       ],
       "picks": {
@@ -1374,15 +1374,15 @@
           "key": "2751",
           "label": "WYO",
           "score": 0,
-          "winProb": 0.532,
-          "lineProb": 0.532
+          "winProb": 0.543,
+          "lineProb": 0.543
         },
         {
           "key": "2655",
           "label": "TULN",
           "score": 0,
-          "winProb": 0.468,
-          "lineProb": 0.468
+          "winProb": 0.457,
+          "lineProb": 0.457
         }
       ],
       "picks": {
@@ -1450,15 +1450,15 @@
           "key": "258",
           "label": "UVA",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.437,
+          "lineProb": 0.437
         },
         {
           "key": "77",
           "label": "NU",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.563,
+          "lineProb": 0.563
         }
       ],
       "picks": {
@@ -1640,15 +1640,15 @@
           "key": "349",
           "label": "ARMY",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.449,
+          "lineProb": 0.449
         },
         {
           "key": "259",
           "label": "VT",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.551,
+          "lineProb": 0.551
         }
       ],
       "picks": {
