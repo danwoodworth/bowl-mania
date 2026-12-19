@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T23:22:10.243Z",
-  "dataFetchedAt": "2026-12-18T23:22:09.849Z",
+  "generatedAt": "2026-12-19T02:28:11.854Z",
+  "dataFetchedAt": "2026-12-19T02:28:11.467Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 42,
@@ -28,11 +28,11 @@
     "Grandpa Steve: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
     "Todd's 1st Entry: we compute 0 pts, ESPN says 20.",
     "Todd's 1st Entry: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 420. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 410. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.81428571428572,
+    "mean": 49.94117647058823,
     "actual": null
   },
   "teams": {
@@ -870,25 +870,25 @@
       "id": "677b7590-f1cd-11f1-b291-cf9a77883fca",
       "bowl": "College Football Playoff First Round Game",
       "shortName": "IU @ BYU",
-      "date": "2026-12-19T01:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/18 - 8:00 PM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-19T01:10:00.000Z",
+      "status": "live",
+      "statusDetail": "0:58 - 2nd",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "84",
           "label": "IU",
-          "score": 0,
-          "winProb": 0.489,
-          "lineProb": 0.489
+          "score": 14,
+          "winProb": 0.176,
+          "lineProb": null
         },
         {
           "key": "252",
           "label": "BYU",
-          "score": 0,
-          "winProb": 0.511,
-          "lineProb": 0.511
+          "score": 21,
+          "winProb": 0.824,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1298,15 +1298,15 @@
           "key": "24",
           "label": "STAN",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.474,
+          "lineProb": 0.474
         },
         {
           "key": "204",
           "label": "ORST",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.526,
+          "lineProb": 0.526
         }
       ],
       "picks": {
