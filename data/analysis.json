@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:52:48.189Z",
-  "dataFetchedAt": "2026-12-20T15:52:47.903Z",
+  "generatedAt": "2026-12-20T19:48:41.813Z",
+  "dataFetchedAt": "2026-12-20T19:48:41.558Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 38,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.042857142857144,
+    "mean": 50.07142857142857,
     "actual": null
   },
   "teams": {
@@ -1070,15 +1070,15 @@
           "key": "2711",
           "label": "WMU",
           "score": 0,
-          "winProb": 0.2,
-          "lineProb": 0.2
+          "winProb": 0.192,
+          "lineProb": 0.192
         },
         {
           "key": "326",
           "label": "TXST",
           "score": 0,
-          "winProb": 0.8,
-          "lineProb": 0.8
+          "winProb": 0.808,
+          "lineProb": 0.808
         }
       ],
       "picks": {
