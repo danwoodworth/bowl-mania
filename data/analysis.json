@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:43:01.694Z",
-  "dataFetchedAt": "2026-12-20T10:43:01.464Z",
+  "generatedAt": "2026-12-20T15:52:48.189Z",
+  "dataFetchedAt": "2026-12-20T15:52:47.903Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 38,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.01428571428571,
+    "mean": 50.042857142857144,
     "actual": null
   },
   "teams": {
@@ -1108,15 +1108,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -1374,15 +1374,15 @@
           "key": "2751",
           "label": "WYO",
           "score": 0,
-          "winProb": 0.532,
-          "lineProb": 0.532
+          "winProb": 0.543,
+          "lineProb": 0.543
         },
         {
           "key": "2655",
           "label": "TULN",
           "score": 0,
-          "winProb": 0.468,
-          "lineProb": 0.468
+          "winProb": 0.457,
+          "lineProb": 0.457
         }
       ],
       "picks": {
