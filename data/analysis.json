@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T21:43:47.982Z",
-  "dataFetchedAt": "2026-12-19T21:43:47.670Z",
+  "generatedAt": "2026-12-20T00:06:47.845Z",
+  "dataFetchedAt": "2026-12-20T00:06:47.494Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 40,
@@ -948,22 +948,22 @@
       "shortName": "BOIS @ TEX",
       "date": "2026-12-19T20:40:00.000Z",
       "status": "live",
-      "statusDetail": "9:29 - 2nd",
+      "statusDetail": "5:00 - 4th",
       "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "68",
           "label": "BOIS",
-          "score": 0,
-          "winProb": 0.04,
+          "score": 18,
+          "winProb": 0.001,
           "lineProb": null
         },
         {
           "key": "251",
           "label": "TEX",
-          "score": 14,
-          "winProb": 0.96,
+          "score": 44,
+          "winProb": 0.999,
           "lineProb": null
         }
       ],
@@ -994,15 +994,15 @@
           "key": "2641",
           "label": "TTU",
           "score": 0,
-          "winProb": 0.278,
-          "lineProb": 0.278
+          "winProb": 0.266,
+          "lineProb": 0.266
         },
         {
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.722,
-          "lineProb": 0.722
+          "winProb": 0.734,
+          "lineProb": 0.734
         }
       ],
       "picks": {
@@ -1260,15 +1260,15 @@
           "key": "2636",
           "label": "UTSA",
           "score": 0,
-          "winProb": 0.259,
-          "lineProb": 0.259
+          "winProb": 0.252,
+          "lineProb": 0.252
         },
         {
           "key": "2005",
           "label": "AFA",
           "score": 0,
-          "winProb": 0.741,
-          "lineProb": 0.741
+          "winProb": 0.748,
+          "lineProb": 0.748
         }
       ],
       "picks": {
@@ -1374,15 +1374,15 @@
           "key": "2751",
           "label": "WYO",
           "score": 0,
-          "winProb": 0.543,
-          "lineProb": 0.543
+          "winProb": 0.532,
+          "lineProb": 0.532
         },
         {
           "key": "2655",
           "label": "TULN",
           "score": 0,
-          "winProb": 0.457,
-          "lineProb": 0.457
+          "winProb": 0.468,
+          "lineProb": 0.468
         }
       ],
       "picks": {
@@ -1716,15 +1716,15 @@
           "key": "151",
           "label": "ECU",
           "score": 0,
-          "winProb": 0.178,
-          "lineProb": 0.178
+          "winProb": 0.168,
+          "lineProb": 0.168
         },
         {
           "key": "2579",
           "label": "SC",
           "score": 0,
-          "winProb": 0.822,
-          "lineProb": 0.822
+          "winProb": 0.832,
+          "lineProb": 0.832
         }
       ],
       "picks": {
