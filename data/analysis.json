@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T19:48:41.813Z",
-  "dataFetchedAt": "2026-12-20T19:48:41.558Z",
+  "generatedAt": "2026-12-20T23:05:11.531Z",
+  "dataFetchedAt": "2026-12-20T23:05:11.244Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 38,
@@ -1108,15 +1108,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.551,
+          "lineProb": 0.551
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.449,
+          "lineProb": 0.449
         }
       ],
       "picks": {
@@ -2324,15 +2324,15 @@
           "key": "66",
           "label": "ISU",
           "score": 0,
-          "winProb": 0.3,
-          "lineProb": 0.3
+          "winProb": 0.295,
+          "lineProb": 0.295
         },
         {
           "key": "99",
           "label": "LSU",
           "score": 0,
-          "winProb": 0.7,
-          "lineProb": 0.7
+          "winProb": 0.705,
+          "lineProb": 0.705
         }
       ],
       "picks": {
