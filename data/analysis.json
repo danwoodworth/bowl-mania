@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T23:05:11.531Z",
-  "dataFetchedAt": "2026-12-20T23:05:11.244Z",
+  "generatedAt": "2026-12-21T02:03:48.333Z",
+  "dataFetchedAt": "2026-12-21T02:03:47.954Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 38,
@@ -1108,15 +1108,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -1564,15 +1564,15 @@
           "key": "276",
           "label": "MRSH",
           "score": 0,
-          "winProb": 0.6,
-          "lineProb": 0.6
+          "winProb": 0.609,
+          "lineProb": 0.609
         },
         {
           "key": "2117",
           "label": "CMU",
           "score": 0,
-          "winProb": 0.4,
-          "lineProb": 0.4
+          "winProb": 0.391,
+          "lineProb": 0.391
         }
       ],
       "picks": {
@@ -1895,7 +1895,7 @@
     {
       "id": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
       "bowl": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
-      "shortName": "TBD @ UTAH",
+      "shortName": "MIA @ UTAH",
       "date": "2026-12-31T00:30:00.000Z",
       "status": "scheduled",
       "statusDetail": "12/30 - 7:30 PM EST",
@@ -2085,7 +2085,7 @@
     {
       "id": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
       "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "shortName": "TBD @ ND",
+      "shortName": "IOWA @ ND",
       "date": "2027-01-01T17:00:00.000Z",
       "status": "scheduled",
       "statusDetail": "1/1 - 12:00 PM EST",
@@ -2123,7 +2123,7 @@
     {
       "id": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
       "bowl": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
-      "shortName": "TBD @ UGA",
+      "shortName": "BYU @ UGA",
       "date": "2027-01-01T21:00:00.000Z",
       "status": "scheduled",
       "statusDetail": "1/1 - 4:00 PM EST",
@@ -2161,7 +2161,7 @@
     {
       "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
       "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
-      "shortName": "TBD @ WAKE",
+      "shortName": "TEX @ WAKE",
       "date": "2027-01-02T01:00:00.000Z",
       "status": "scheduled",
       "statusDetail": "1/1 - 8:00 PM EST",
