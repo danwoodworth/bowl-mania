@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:53:39.143Z",
-  "dataFetchedAt": "2026-12-21T08:53:38.780Z",
+  "generatedAt": "2026-12-21T18:39:00.474Z",
+  "dataFetchedAt": "2026-12-21T18:39:00.179Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 38,
@@ -28,11 +28,11 @@
     "Grandpa Steve: we compute max 0, ESPN says 410. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 20.",
     "Libby: we compute max 0, ESPN says 400. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 380. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 370. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 50.1,
+    "mean": 50.05882352941177,
     "actual": null
   },
   "teams": {
@@ -1002,25 +1002,25 @@
       "id": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
       "bowl": "Myrtle Beach Bowl",
       "shortName": "APP @ MTSU",
-      "date": "2026-12-21T16:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/21 - 11:00 AM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-21T16:02:00.000Z",
+      "status": "live",
+      "statusDetail": "13:25 - 4th",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "2026",
           "label": "APP",
-          "score": 0,
-          "winProb": 0.7,
-          "lineProb": 0.7
+          "score": 45,
+          "winProb": 0.999,
+          "lineProb": null
         },
         {
           "key": "2393",
           "label": "MTSU",
-          "score": 0,
-          "winProb": 0.3,
-          "lineProb": 0.3
+          "score": 7,
+          "winProb": 0.001,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1088,15 +1088,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.551,
+          "lineProb": 0.551
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.449,
+          "lineProb": 0.449
         }
       ],
       "picks": {
@@ -1164,15 +1164,15 @@
           "key": "9",
           "label": "ASU",
           "score": 0,
-          "winProb": 0.266,
-          "lineProb": 0.266
+          "winProb": 0.252,
+          "lineProb": 0.252
         },
         {
           "key": "264",
           "label": "WASH",
           "score": 0,
-          "winProb": 0.734,
-          "lineProb": 0.734
+          "winProb": 0.748,
+          "lineProb": 0.748
         }
       ],
       "picks": {
@@ -1506,15 +1506,15 @@
           "key": "356",
           "label": "ILL",
           "score": 0,
-          "winProb": 0.315,
-          "lineProb": 0.315
+          "winProb": 0.325,
+          "lineProb": 0.325
         },
         {
           "key": "153",
           "label": "UNC",
           "score": 0,
-          "winProb": 0.685,
-          "lineProb": 0.685
+          "winProb": 0.675,
+          "lineProb": 0.675
         }
       ],
       "picks": {
@@ -2190,15 +2190,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.6,
-          "lineProb": 0.6
+          "winProb": 0.593,
+          "lineProb": 0.593
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.4,
-          "lineProb": 0.4
+          "winProb": 0.407,
+          "lineProb": 0.407
         }
       ],
       "picks": {
