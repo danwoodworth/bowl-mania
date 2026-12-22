@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T07:33:19.169Z",
-  "dataFetchedAt": "2026-12-22T07:33:18.887Z",
+  "generatedAt": "2026-12-22T15:18:39.735Z",
+  "dataFetchedAt": "2026-12-22T15:18:39.377Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 36,
@@ -1088,15 +1088,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.572,
+          "lineProb": 0.572
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.428,
+          "lineProb": 0.428
         }
       ],
       "picks": {
@@ -2038,15 +2038,15 @@
           "key": "239",
           "label": "BAY",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.417,
+          "lineProb": 0.417
         },
         {
           "key": "142",
           "label": "MIZ",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.583,
+          "lineProb": 0.583
         }
       ],
       "picks": {

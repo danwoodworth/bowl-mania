@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:33:18.887Z",
+  "fetchedAt": "2026-12-22T15:18:39.377Z",
   "season": 2026,
   "challengeKey": "college-football-bowl-mania-2026",
   "lockDate": "2026-12-12T17:04:00.000Z",
@@ -641,8 +641,8 @@
       "lockedForPicks": false,
       "line": {
         "provider": "DraftKings",
-        "details": "DEL -2.5",
-        "overUnder": 56.5
+        "details": "DEL -3",
+        "overUnder": 57.5
       },
       "teams": [
         {
@@ -657,12 +657,12 @@
           "color": "#00539f",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -135,
-          "spread": -2.5,
+          "moneyline": -148,
+          "spread": -3,
           "pickPct": {
-            "spread": 0.2003,
-            "standard": 0.1205,
-            "confidence": 0.2379
+            "spread": 0.2069,
+            "standard": 0.123,
+            "confidence": 0.2463
           }
         },
         {
@@ -677,12 +677,12 @@
           "color": "#c41230",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 114,
-          "spread": 2.5,
+          "moneyline": 124,
+          "spread": 3,
           "pickPct": {
-            "spread": 0.7997,
-            "confidence": 0.7621,
-            "standard": 0.8795
+            "spread": 0.7931,
+            "confidence": 0.7537,
+            "standard": 0.877
           }
         }
       ]
@@ -702,7 +702,7 @@
       "line": {
         "provider": "DraftKings",
         "details": "GASO -10.5",
-        "overUnder": 52.5
+        "overUnder": 51.5
       },
       "teams": [
         {
@@ -720,9 +720,9 @@
           "moneyline": 320,
           "spread": 10.5,
           "pickPct": {
-            "standard": 0.7163,
-            "spread": 0.6981,
-            "confidence": 0.502
+            "standard": 0.7137,
+            "spread": 0.6921,
+            "confidence": 0.4942
           }
         },
         {
@@ -740,9 +740,9 @@
           "moneyline": -410,
           "spread": -10.5,
           "pickPct": {
-            "spread": 0.3019,
-            "standard": 0.2837,
-            "confidence": 0.498
+            "spread": 0.3079,
+            "standard": 0.2863,
+            "confidence": 0.5058
           }
         }
       ]
@@ -762,7 +762,7 @@
       "line": {
         "provider": "DraftKings",
         "details": "WASH -9.5",
-        "overUnder": 49.5
+        "overUnder": 48.5
       },
       "teams": [
         {
@@ -780,9 +780,9 @@
           "moneyline": 280,
           "spread": 9.5,
           "pickPct": {
-            "spread": 0.1304,
-            "confidence": 0.0496,
-            "standard": 0.0553
+            "spread": 0.1285,
+            "confidence": 0.0484,
+            "standard": 0.0552
           }
         },
         {
@@ -800,9 +800,9 @@
           "moneyline": -355,
           "spread": -9.5,
           "pickPct": {
-            "standard": 0.9447,
-            "confidence": 0.9504,
-            "spread": 0.8696
+            "standard": 0.9448,
+            "confidence": 0.9516,
+            "spread": 0.8715
           }
         }
       ]
@@ -822,7 +822,7 @@
       "line": {
         "provider": "DraftKings",
         "details": "UL -3",
-        "overUnder": 49.5
+        "overUnder": 48.5
       },
       "teams": [
         {
@@ -840,9 +840,9 @@
           "moneyline": -162,
           "spread": -3,
           "pickPct": {
-            "spread": 0.407,
-            "confidence": 0.3697,
-            "standard": 0.3213
+            "spread": 0.408,
+            "confidence": 0.3711,
+            "standard": 0.3218
           }
         },
         {
@@ -860,9 +860,9 @@
           "moneyline": 136,
           "spread": 3,
           "pickPct": {
-            "spread": 0.593,
-            "standard": 0.6787,
-            "confidence": 0.6303
+            "spread": 0.592,
+            "standard": 0.6782,
+            "confidence": 0.6289
           }
         }
       ]
@@ -900,9 +900,9 @@
           "moneyline": 280,
           "spread": 10,
           "pickPct": {
-            "confidence": 0.5598,
-            "spread": 0.7116,
-            "standard": 0.7228
+            "confidence": 0.5584,
+            "spread": 0.7104,
+            "standard": 0.7221
           }
         },
         {
@@ -920,9 +920,9 @@
           "moneyline": -355,
           "spread": -10,
           "pickPct": {
-            "spread": 0.2884,
-            "standard": 0.2772,
-            "confidence": 0.4402
+            "spread": 0.2896,
+            "standard": 0.2779,
+            "confidence": 0.4416
           }
         }
       ]
@@ -960,9 +960,9 @@
           "moneyline": 105,
           "spread": 1.5,
           "pickPct": {
-            "spread": 0.2527,
-            "confidence": 0.1679,
-            "standard": 0.185
+            "spread": 0.2529,
+            "confidence": 0.1682,
+            "standard": 0.1851
           }
         },
         {
@@ -980,9 +980,9 @@
           "moneyline": -125,
           "spread": -1.5,
           "pickPct": {
-            "confidence": 0.8321,
-            "standard": 0.815,
-            "spread": 0.7473
+            "confidence": 0.8318,
+            "standard": 0.8149,
+            "spread": 0.7471
           }
         }
       ]
@@ -1020,9 +1020,9 @@
           "moneyline": -170,
           "spread": -3.5,
           "pickPct": {
-            "standard": 0.2809,
-            "confidence": 0.3699,
-            "spread": 0.2928
+            "standard": 0.2813,
+            "confidence": 0.3704,
+            "spread": 0.2931
           }
         },
         {
@@ -1040,9 +1040,9 @@
           "moneyline": 142,
           "spread": 3.5,
           "pickPct": {
-            "standard": 0.7191,
-            "confidence": 0.6301,
-            "spread": 0.7072
+            "standard": 0.7187,
+            "confidence": 0.6296,
+            "spread": 0.7069
           }
         }
       ]
@@ -1080,9 +1080,9 @@
           "moneyline": -125,
           "spread": -1.5,
           "pickPct": {
-            "confidence": 0.7852,
-            "spread": 0.5625,
-            "standard": 0.7075
+            "confidence": 0.7853,
+            "spread": 0.5622,
+            "standard": 0.7074
           }
         },
         {
@@ -1100,9 +1100,9 @@
           "moneyline": 105,
           "spread": 1.5,
           "pickPct": {
-            "standard": 0.2925,
-            "confidence": 0.2148,
-            "spread": 0.4375
+            "standard": 0.2926,
+            "confidence": 0.2147,
+            "spread": 0.4378
           }
         }
       ]
@@ -1140,9 +1140,9 @@
           "moneyline": 120,
           "spread": 2.5,
           "pickPct": {
-            "standard": 0.0953,
-            "spread": 0.1909,
-            "confidence": 0.0973
+            "standard": 0.0954,
+            "spread": 0.1908,
+            "confidence": 0.097
           }
         },
         {
@@ -1160,9 +1160,9 @@
           "moneyline": -142,
           "spread": -2.5,
           "pickPct": {
-            "spread": 0.8091,
-            "confidence": 0.9027,
-            "standard": 0.9047
+            "spread": 0.8092,
+            "confidence": 0.903,
+            "standard": 0.9046
           }
         }
       ]
@@ -1200,9 +1200,9 @@
           "moneyline": 114,
           "spread": 2.5,
           "pickPct": {
-            "spread": 0.2878,
-            "standard": 0.2387,
-            "confidence": 0.238
+            "spread": 0.2876,
+            "standard": 0.2386,
+            "confidence": 0.2377
           }
         },
         {
@@ -1220,9 +1220,9 @@
           "moneyline": -135,
           "spread": -2.5,
           "pickPct": {
-            "spread": 0.7122,
-            "standard": 0.7613,
-            "confidence": 0.762
+            "spread": 0.7124,
+            "standard": 0.7614,
+            "confidence": 0.7623
           }
         }
       ]
@@ -1260,9 +1260,9 @@
           "moneyline": -198,
           "spread": -4.5,
           "pickPct": {
-            "confidence": 0.8196,
-            "standard": 0.76,
-            "spread": 0.6242
+            "confidence": 0.8199,
+            "standard": 0.7599,
+            "spread": 0.6246
           }
         },
         {
@@ -1280,9 +1280,9 @@
           "moneyline": 164,
           "spread": 4.5,
           "pickPct": {
-            "spread": 0.3758,
-            "confidence": 0.1804,
-            "standard": 0.24
+            "spread": 0.3754,
+            "confidence": 0.1801,
+            "standard": 0.2401
           }
         }
       ]
@@ -1320,9 +1320,9 @@
           "moneyline": 195,
           "spread": 6.5,
           "pickPct": {
-            "spread": 0.3569,
-            "confidence": 0.2628,
-            "standard": 0.3073
+            "spread": 0.3567,
+            "confidence": 0.2625,
+            "standard": 0.3072
           }
         },
         {
@@ -1340,9 +1340,9 @@
           "moneyline": -238,
           "spread": -6.5,
           "pickPct": {
-            "standard": 0.6927,
-            "confidence": 0.7372,
-            "spread": 0.6431
+            "standard": 0.6928,
+            "confidence": 0.7375,
+            "spread": 0.6433
           }
         }
       ]
@@ -1380,9 +1380,9 @@
           "moneyline": -175,
           "spread": -3.5,
           "pickPct": {
-            "spread": 0.7354,
-            "confidence": 0.771,
-            "standard": 0.8536
+            "spread": 0.7356,
+            "confidence": 0.7712,
+            "standard": 0.8534
           }
         },
         {
@@ -1400,9 +1400,9 @@
           "moneyline": 145,
           "spread": 3.5,
           "pickPct": {
-            "spread": 0.2646,
-            "confidence": 0.229,
-            "standard": 0.1464
+            "spread": 0.2644,
+            "confidence": 0.2288,
+            "standard": 0.1466
           }
         }
       ]
@@ -1440,9 +1440,9 @@
           "moneyline": 136,
           "spread": 3,
           "pickPct": {
-            "confidence": 0.5394,
-            "spread": 0.5722,
-            "standard": 0.5564
+            "confidence": 0.5391,
+            "spread": 0.5719,
+            "standard": 0.5561
           }
         },
         {
@@ -1460,9 +1460,9 @@
           "moneyline": -162,
           "spread": -3,
           "pickPct": {
-            "standard": 0.4436,
-            "confidence": 0.4606,
-            "spread": 0.4278
+            "standard": 0.4439,
+            "confidence": 0.4609,
+            "spread": 0.4281
           }
         }
       ]
@@ -1500,9 +1500,9 @@
           "moneyline": 110,
           "spread": 2.5,
           "pickPct": {
-            "standard": 0.1852,
-            "confidence": 0.1858,
-            "spread": 0.2699
+            "standard": 0.1853,
+            "confidence": 0.1857,
+            "spread": 0.2702
           }
         },
         {
@@ -1520,9 +1520,9 @@
           "moneyline": -130,
           "spread": -2.5,
           "pickPct": {
-            "standard": 0.8148,
-            "confidence": 0.8142,
-            "spread": 0.7301
+            "standard": 0.8147,
+            "confidence": 0.8143,
+            "spread": 0.7298
           }
         }
       ]
@@ -1560,9 +1560,9 @@
           "moneyline": 170,
           "spread": 5.5,
           "pickPct": {
-            "spread": 0.2316,
+            "spread": 0.2317,
             "confidence": 0.061,
-            "standard": 0.0698
+            "standard": 0.0699
           }
         },
         {
@@ -1580,9 +1580,9 @@
           "moneyline": -205,
           "spread": -5.5,
           "pickPct": {
-            "standard": 0.9302,
+            "standard": 0.9301,
             "confidence": 0.939,
-            "spread": 0.7684
+            "spread": 0.7683
           }
         }
       ]
@@ -1620,9 +1620,9 @@
           "moneyline": 470,
           "spread": 14.5,
           "pickPct": {
-            "spread": 0.2854,
-            "standard": 0.0867,
-            "confidence": 0.0665
+            "spread": 0.2852,
+            "standard": 0.0866,
+            "confidence": 0.0664
           }
         },
         {
@@ -1640,9 +1640,9 @@
           "moneyline": -650,
           "spread": -14.5,
           "pickPct": {
-            "spread": 0.7146,
-            "standard": 0.9133,
-            "confidence": 0.9335
+            "spread": 0.7148,
+            "standard": 0.9134,
+            "confidence": 0.9336
           }
         }
       ]
@@ -1680,9 +1680,9 @@
           "moneyline": 110,
           "spread": 2.5,
           "pickPct": {
-            "confidence": 0.5991,
-            "standard": 0.6285,
-            "spread": 0.5904
+            "confidence": 0.5988,
+            "standard": 0.6282,
+            "spread": 0.59
           }
         },
         {
@@ -1700,9 +1700,9 @@
           "moneyline": -130,
           "spread": -2.5,
           "pickPct": {
-            "standard": 0.3715,
-            "confidence": 0.4009,
-            "spread": 0.4096
+            "standard": 0.3718,
+            "confidence": 0.4012,
+            "spread": 0.41
           }
         }
       ]
@@ -1721,7 +1721,7 @@
       "lockedForPicks": false,
       "line": {
         "provider": "DraftKings",
-        "details": "ORE -3.5",
+        "details": "ORE -3",
         "overUnder": 56.5
       },
       "teams": [
@@ -1738,11 +1738,11 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": 140,
-          "spread": 3.5,
+          "spread": 3,
           "pickPct": {
             "spread": 0.3219,
-            "standard": 0.2715,
-            "confidence": 0.2211
+            "standard": 0.2714,
+            "confidence": 0.221
           }
         },
         {
@@ -1758,10 +1758,10 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": -166,
-          "spread": -3.5,
+          "spread": -3,
           "pickPct": {
-            "standard": 0.7285,
-            "confidence": 0.7789,
+            "standard": 0.7286,
+            "confidence": 0.779,
             "spread": 0.6781
           }
         }
@@ -1801,8 +1801,8 @@
           "spread": 7.5,
           "pickPct": {
             "standard": 0.1401,
-            "confidence": 0.1218,
-            "spread": 0.1939
+            "confidence": 0.1216,
+            "spread": 0.1938
           }
         },
         {
@@ -1820,8 +1820,8 @@
           "moneyline": -270,
           "spread": -7.5,
           "pickPct": {
-            "confidence": 0.8782,
-            "spread": 0.8061,
+            "confidence": 0.8784,
+            "spread": 0.8062,
             "standard": 0.8599
           }
         }
@@ -1861,8 +1861,8 @@
           "spread": 3,
           "pickPct": {
             "standard": 0.1316,
-            "spread": 0.2167,
-            "confidence": 0.1196
+            "spread": 0.2166,
+            "confidence": 0.1195
           }
         },
         {
@@ -1881,8 +1881,8 @@
           "spread": -3,
           "pickPct": {
             "standard": 0.8684,
-            "confidence": 0.8804,
-            "spread": 0.7833
+            "confidence": 0.8805,
+            "spread": 0.7834
           }
         }
       ]
@@ -1920,9 +1920,9 @@
           "moneyline": -120,
           "spread": -1.5,
           "pickPct": {
-            "standard": 0.2193,
-            "confidence": 0.2623,
-            "spread": 0.275
+            "standard": 0.2196,
+            "confidence": 0.2628,
+            "spread": 0.2751
           }
         },
         {
@@ -1940,9 +1940,9 @@
           "moneyline": 100,
           "spread": 1.5,
           "pickPct": {
-            "confidence": 0.7377,
-            "standard": 0.7807,
-            "spread": 0.725
+            "confidence": 0.7372,
+            "standard": 0.7804,
+            "spread": 0.7249
           }
         }
       ]
@@ -1961,8 +1961,8 @@
       "lockedForPicks": false,
       "line": {
         "provider": "DraftKings",
-        "details": "FLA -3",
-        "overUnder": 46.5
+        "details": "FLA -2.5",
+        "overUnder": 47.5
       },
       "teams": [
         {
@@ -1978,11 +1978,11 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": -142,
-          "spread": -3,
+          "spread": -2.5,
           "pickPct": {
-            "confidence": 0.8215,
+            "confidence": 0.8216,
             "spread": 0.7484,
-            "standard": 0.8264
+            "standard": 0.8263
           }
         },
         {
@@ -1998,10 +1998,10 @@
           "isPlaceholder": false,
           "score": 0,
           "moneyline": 120,
-          "spread": 3,
+          "spread": 2.5,
           "pickPct": {
-            "standard": 0.1736,
-            "confidence": 0.1785,
+            "standard": 0.1737,
+            "confidence": 0.1784,
             "spread": 0.2516
           }
         }
@@ -2040,8 +2040,8 @@
           "moneyline": 164,
           "spread": 4.5,
           "pickPct": {
-            "spread": 0.2506,
-            "confidence": 0.121,
+            "spread": 0.2507,
+            "confidence": 0.1209,
             "standard": 0.1254
           }
         },
@@ -2060,9 +2060,9 @@
           "moneyline": -198,
           "spread": -4.5,
           "pickPct": {
-            "spread": 0.7494,
+            "spread": 0.7493,
             "standard": 0.8746,
-            "confidence": 0.879
+            "confidence": 0.8791
           }
         }
       ]
@@ -2101,8 +2101,8 @@
           "spread": -1.5,
           "pickPct": {
             "spread": 0.6198,
-            "standard": 0.6319,
-            "confidence": 0.6522
+            "standard": 0.6318,
+            "confidence": 0.6525
           }
         },
         {
@@ -2121,8 +2121,8 @@
           "spread": 1.5,
           "pickPct": {
             "spread": 0.3802,
-            "standard": 0.3681,
-            "confidence": 0.3478
+            "standard": 0.3682,
+            "confidence": 0.3475
           }
         }
       ]
@@ -2142,7 +2142,7 @@
       "line": {
         "provider": "DraftKings",
         "details": "MIZ -3",
-        "overUnder": 41.5
+        "overUnder": 42.5
       },
       "teams": [
         {
@@ -2157,11 +2157,11 @@
           "color": "#154734",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 124,
+          "moneyline": 130,
           "spread": 3,
           "pickPct": {
-            "confidence": 0.0895,
-            "spread": 0.3182,
+            "confidence": 0.0894,
+            "spread": 0.3184,
             "standard": 0.091
           }
         },
@@ -2177,12 +2177,12 @@
           "color": "#f1b82d",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -148,
+          "moneyline": -155,
           "spread": -3,
           "pickPct": {
             "standard": 0.909,
-            "confidence": 0.9105,
-            "spread": 0.6818
+            "confidence": 0.9106,
+            "spread": 0.6816
           }
         }
       ]
@@ -2220,8 +2220,8 @@
           "moneyline": 300,
           "spread": 9.5,
           "pickPct": {
-            "confidence": 0.1657,
-            "spread": 0.1874,
+            "confidence": 0.1652,
+            "spread": 0.1887,
             "standard": 0.1707
           }
         },
@@ -2240,8 +2240,8 @@
           "moneyline": -380,
           "spread": -9.5,
           "pickPct": {
-            "confidence": 0.8343,
-            "spread": 0.8126,
+            "confidence": 0.8348,
+            "spread": 0.8113,
             "standard": 0.8293
           }
         }
@@ -2280,8 +2280,8 @@
           "moneyline": 600,
           "spread": 17.5,
           "pickPct": {
-            "spread": 0.0742,
-            "confidence": 0.0645,
+            "spread": 0.0759,
+            "confidence": 0.0642,
             "standard": 0.0539
           }
         },
@@ -2301,8 +2301,8 @@
           "spread": -17.5,
           "pickPct": {
             "standard": 0.9461,
-            "confidence": 0.9355,
-            "spread": 0.9258
+            "confidence": 0.9358,
+            "spread": 0.9241
           }
         }
       ]
@@ -2340,9 +2340,9 @@
           "moneyline": -166,
           "spread": -3,
           "pickPct": {
-            "confidence": 0.5042,
-            "spread": 0.4471,
-            "standard": 0.4408
+            "confidence": 0.5054,
+            "spread": 0.4472,
+            "standard": 0.4412
           }
         },
         {
@@ -2360,9 +2360,9 @@
           "moneyline": 140,
           "spread": 3,
           "pickPct": {
-            "confidence": 0.4958,
-            "spread": 0.5529,
-            "standard": 0.5592
+            "confidence": 0.4946,
+            "spread": 0.5528,
+            "standard": 0.5588
           }
         }
       ]
@@ -2400,9 +2400,9 @@
           "moneyline": -162,
           "spread": -3,
           "pickPct": {
-            "confidence": 0.8481,
-            "spread": 0.7082,
-            "standard": 0.8293
+            "confidence": 0.8483,
+            "spread": 0.7079,
+            "standard": 0.8292
           }
         },
         {
@@ -2420,9 +2420,9 @@
           "moneyline": 136,
           "spread": 3,
           "pickPct": {
-            "spread": 0.2918,
-            "confidence": 0.1519,
-            "standard": 0.1707
+            "spread": 0.2921,
+            "confidence": 0.1517,
+            "standard": 0.1708
           }
         }
       ]
@@ -2460,9 +2460,9 @@
           "moneyline": -298,
           "spread": -7.5,
           "pickPct": {
-            "spread": 0.5832,
-            "confidence": 0.4264,
-            "standard": 0.3828
+            "spread": 0.5833,
+            "confidence": 0.4273,
+            "standard": 0.383
           }
         },
         {
@@ -2480,9 +2480,9 @@
           "moneyline": 240,
           "spread": 7.5,
           "pickPct": {
-            "confidence": 0.5736,
-            "spread": 0.4168,
-            "standard": 0.6172
+            "confidence": 0.5727,
+            "spread": 0.4167,
+            "standard": 0.617
           }
         }
       ]
@@ -2521,7 +2521,7 @@
           "spread": 10.5,
           "pickPct": {
             "standard": 0.0629,
-            "confidence": 0.0574,
+            "confidence": 0.0572,
             "spread": 0.3128
           }
         },
@@ -2540,7 +2540,7 @@
           "moneyline": -395,
           "spread": -10.5,
           "pickPct": {
-            "confidence": 0.9426,
+            "confidence": 0.9428,
             "spread": 0.6872,
             "standard": 0.9371
           }
@@ -2580,9 +2580,9 @@
           "moneyline": 225,
           "spread": 7,
           "pickPct": {
-            "spread": 0.2348,
-            "confidence": 0.0976,
-            "standard": 0.1125
+            "spread": 0.2346,
+            "confidence": 0.0975,
+            "standard": 0.1126
           }
         },
         {
@@ -2600,9 +2600,9 @@
           "moneyline": -278,
           "spread": -7,
           "pickPct": {
-            "spread": 0.7652,
-            "confidence": 0.9024,
-            "standard": 0.8875
+            "spread": 0.7654,
+            "confidence": 0.9025,
+            "standard": 0.8874
           }
         }
       ]
@@ -2692,7 +2692,7 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.3071,
+            "confidence": 0.3074,
             "spread": 0.3712,
             "standard": 0.2996
           }
@@ -2712,7 +2712,7 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.6929,
+            "confidence": 0.6926,
             "spread": 0.6288,
             "standard": 0.7004
           }
@@ -2748,9 +2748,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.2137,
-            "spread": 0.2459,
-            "standard": 0.639
+            "confidence": 0.2138,
+            "spread": 0.2458,
+            "standard": 0.6389
           }
         },
         {
@@ -2768,9 +2768,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.7863,
-            "spread": 0.7541,
-            "standard": 0.361
+            "confidence": 0.7862,
+            "spread": 0.7542,
+            "standard": 0.3611
           }
         }
       ]
