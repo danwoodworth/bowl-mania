@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T01:00:40.598Z",
-  "dataFetchedAt": "2026-12-22T01:00:40.242Z",
+  "generatedAt": "2026-12-22T07:33:19.169Z",
+  "dataFetchedAt": "2026-12-22T07:33:18.887Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 36,
@@ -1088,15 +1088,15 @@
           "key": "48",
           "label": "DEL",
           "score": 0,
-          "winProb": 0.543,
-          "lineProb": 0.543
+          "winProb": 0.551,
+          "lineProb": 0.551
         },
         {
           "key": "193",
           "label": "M-OH",
           "score": 0,
-          "winProb": 0.457,
-          "lineProb": 0.457
+          "winProb": 0.449,
+          "lineProb": 0.449
         }
       ],
       "picks": {
@@ -1392,15 +1392,15 @@
           "key": "21",
           "label": "SDSU",
           "score": 0,
-          "winProb": 0.457,
-          "lineProb": 0.457
+          "winProb": 0.437,
+          "lineProb": 0.437
         },
         {
           "key": "2439",
           "label": "UNLV",
           "score": 0,
-          "winProb": 0.543,
-          "lineProb": 0.543
+          "winProb": 0.563,
+          "lineProb": 0.563
         }
       ],
       "picks": {
@@ -1658,15 +1658,15 @@
           "key": "150",
           "label": "DUKE",
           "score": 0,
-          "winProb": 0.343,
-          "lineProb": 0.343
+          "winProb": 0.355,
+          "lineProb": 0.355
         },
         {
           "key": "12",
           "label": "ARIZ",
           "score": 0,
-          "winProb": 0.657,
-          "lineProb": 0.657
+          "winProb": 0.645,
+          "lineProb": 0.645
         }
       ],
       "picks": {
