@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T15:18:39.735Z",
-  "dataFetchedAt": "2026-12-22T15:18:39.377Z",
+  "generatedAt": "2026-12-22T20:58:02.856Z",
+  "dataFetchedAt": "2026-12-22T20:58:02.606Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 36,
@@ -28,11 +28,11 @@
     "Todd's 1st Entry: we compute max 0, ESPN says 410. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 20.",
     "Libby: we compute max 0, ESPN says 380. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 360. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 350. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.74242424242424,
+    "mean": 49.4375,
     "actual": null
   },
   "teams": {
@@ -1079,24 +1079,24 @@
       "bowl": "Sanders Grossman Law Puerto Rico Bowl",
       "shortName": "DEL @ M-OH",
       "date": "2026-12-22T18:30:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/22 - 1:30 PM EST",
-      "probSource": "moneyline",
+      "status": "live",
+      "statusDetail": "3:37 - 3rd",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "48",
           "label": "DEL",
-          "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "score": 3,
+          "winProb": 0.22,
+          "lineProb": null
         },
         {
           "key": "193",
           "label": "M-OH",
-          "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "score": 7,
+          "winProb": 0.78,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1126,15 +1126,15 @@
           "key": "2649",
           "label": "TOL",
           "score": 0,
-          "winProb": 0.228,
-          "lineProb": 0.228
+          "winProb": 0.218,
+          "lineProb": 0.218
         },
         {
           "key": "290",
           "label": "GASO",
           "score": 0,
-          "winProb": 0.772,
-          "lineProb": 0.772
+          "winProb": 0.782,
+          "lineProb": 0.782
         }
       ],
       "picks": {
@@ -1278,15 +1278,15 @@
           "key": "24",
           "label": "STAN",
           "score": 0,
-          "winProb": 0.468,
-          "lineProb": 0.468
+          "winProb": 0.483,
+          "lineProb": 0.483
         },
         {
           "key": "204",
           "label": "ORST",
           "score": 0,
-          "winProb": 0.532,
-          "lineProb": 0.532
+          "winProb": 0.517,
+          "lineProb": 0.517
         }
       ],
       "picks": {
@@ -1354,15 +1354,15 @@
           "key": "2751",
           "label": "WYO",
           "score": 0,
-          "winProb": 0.532,
-          "lineProb": 0.532
+          "winProb": 0.526,
+          "lineProb": 0.526
         },
         {
           "key": "2655",
           "label": "TULN",
           "score": 0,
-          "winProb": 0.468,
-          "lineProb": 0.468
+          "winProb": 0.474,
+          "lineProb": 0.474
         }
       ],
       "picks": {
@@ -1734,15 +1734,15 @@
           "key": "197",
           "label": "OKST",
           "score": 0,
-          "winProb": 0.457,
-          "lineProb": 0.457
+          "winProb": 0.449,
+          "lineProb": 0.449
         },
         {
           "key": "228",
           "label": "CLEM",
           "score": 0,
-          "winProb": 0.543,
-          "lineProb": 0.543
+          "winProb": 0.551,
+          "lineProb": 0.551
         }
       ],
       "picks": {
