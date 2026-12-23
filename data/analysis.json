@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T07:17:23.382Z",
-  "dataFetchedAt": "2026-12-23T07:17:23.045Z",
+  "generatedAt": "2026-12-23T15:03:28.256Z",
+  "dataFetchedAt": "2026-12-23T15:03:28.058Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 33,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.46666666666667,
+    "mean": 49.5,
     "actual": null
   },
   "teams": {
@@ -1202,15 +1202,15 @@
           "key": "309",
           "label": "UL",
           "score": 0,
-          "winProb": 0.593,
-          "lineProb": 0.593
+          "winProb": 0.609,
+          "lineProb": 0.609
         },
         {
           "key": "55",
           "label": "JXST",
           "score": 0,
-          "winProb": 0.407,
-          "lineProb": 0.407
+          "winProb": 0.391,
+          "lineProb": 0.391
         }
       ],
       "picks": {
@@ -1240,15 +1240,15 @@
           "key": "2636",
           "label": "UTSA",
           "score": 0,
-          "winProb": 0.243,
-          "lineProb": 0.243
+          "winProb": 0.249,
+          "lineProb": 0.249
         },
         {
           "key": "2005",
           "label": "AFA",
           "score": 0,
-          "winProb": 0.757,
-          "lineProb": 0.757
+          "winProb": 0.751,
+          "lineProb": 0.751
         }
       ],
       "picks": {
@@ -2228,15 +2228,15 @@
           "key": "235",
           "label": "MEM",
           "score": 0,
-          "winProb": 0.718,
-          "lineProb": 0.718
+          "winProb": 0.734,
+          "lineProb": 0.734
         },
         {
           "key": "2348",
           "label": "LT",
           "score": 0,
-          "winProb": 0.282,
-          "lineProb": 0.282
+          "winProb": 0.266,
+          "lineProb": 0.266
         }
       ],
       "picks": {
