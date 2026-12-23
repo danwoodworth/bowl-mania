@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T15:03:28.256Z",
-  "dataFetchedAt": "2026-12-23T15:03:28.058Z",
+  "generatedAt": "2026-12-23T20:41:17.984Z",
+  "dataFetchedAt": "2026-12-23T20:41:17.626Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 33,
@@ -28,7 +28,7 @@
     "Bennett: we compute max 0, ESPN says 390. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 40.",
     "Libby: we compute max 0, ESPN says 370. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 330. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 320. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
@@ -1192,25 +1192,25 @@
       "id": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
       "bowl": "AWM New Orleans Bowl",
       "shortName": "UL @ JXST",
-      "date": "2026-12-23T19:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/23 - 2:00 PM EST",
+      "date": "2026-12-23T19:03:00.000Z",
+      "status": "live",
+      "statusDetail": "Halftime",
       "probSource": "moneyline",
       "winner": null,
       "teams": [
         {
           "key": "309",
           "label": "UL",
-          "score": 0,
-          "winProb": 0.609,
-          "lineProb": 0.609
+          "score": 21,
+          "winProb": 0.675,
+          "lineProb": 0.675
         },
         {
           "key": "55",
           "label": "JXST",
-          "score": 0,
-          "winProb": 0.391,
-          "lineProb": 0.391
+          "score": 10,
+          "winProb": 0.325,
+          "lineProb": 0.325
         }
       ],
       "picks": {
@@ -1240,15 +1240,15 @@
           "key": "2636",
           "label": "UTSA",
           "score": 0,
-          "winProb": 0.249,
-          "lineProb": 0.249
+          "winProb": 0.256,
+          "lineProb": 0.256
         },
         {
           "key": "2005",
           "label": "AFA",
           "score": 0,
-          "winProb": 0.751,
-          "lineProb": 0.751
+          "winProb": 0.744,
+          "lineProb": 0.744
         }
       ],
       "picks": {
@@ -1278,15 +1278,15 @@
           "key": "24",
           "label": "STAN",
           "score": 0,
-          "winProb": 0.483,
-          "lineProb": 0.483
+          "winProb": 0.489,
+          "lineProb": 0.489
         },
         {
           "key": "204",
           "label": "ORST",
           "score": 0,
-          "winProb": 0.517,
-          "lineProb": 0.517
+          "winProb": 0.511,
+          "lineProb": 0.511
         }
       ],
       "picks": {
@@ -1316,15 +1316,15 @@
           "key": "2335",
           "label": "LIB",
           "score": 0,
-          "winProb": 0.604,
-          "lineProb": 0.604
+          "winProb": 0.583,
+          "lineProb": 0.583
         },
         {
           "key": "167",
           "label": "UNM",
           "score": 0,
-          "winProb": 0.396,
-          "lineProb": 0.396
+          "winProb": 0.417,
+          "lineProb": 0.417
         }
       ],
       "picks": {
@@ -2038,15 +2038,15 @@
           "key": "239",
           "label": "BAY",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.417,
+          "lineProb": 0.417
         },
         {
           "key": "142",
           "label": "MIZ",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.583,
+          "lineProb": 0.583
         }
       ],
       "picks": {
