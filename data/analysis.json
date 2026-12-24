@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T14:50:49.044Z",
-  "dataFetchedAt": "2026-12-24T14:50:48.794Z",
+  "generatedAt": "2026-12-24T20:28:56.574Z",
+  "dataFetchedAt": "2026-12-24T20:28:56.347Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 29,
@@ -28,11 +28,11 @@
     "Bennett: we compute max 0, ESPN says 350. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 40.",
     "Libby: we compute max 0, ESPN says 330. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 290. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 280. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 48.96153846153846,
+    "mean": 49.02,
     "actual": null
   },
   "teams": {
@@ -1344,25 +1344,25 @@
       "id": "bd948420-f1ce-11f1-b291-cf9a77883fca",
       "bowl": "Isleta New Mexico Bowl",
       "shortName": "WYO @ TULN",
-      "date": "2026-12-24T19:30:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/24 - 2:30 PM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-24T19:33:00.000Z",
+      "status": "live",
+      "statusDetail": "8:40 - 2nd",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "2751",
           "label": "WYO",
-          "score": 0,
-          "winProb": 0.504,
-          "lineProb": 0.504
+          "score": 17,
+          "winProb": 0.696,
+          "lineProb": null
         },
         {
           "key": "2655",
           "label": "TULN",
-          "score": 0,
-          "winProb": 0.496,
-          "lineProb": 0.496
+          "score": 7,
+          "winProb": 0.304,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1392,15 +1392,15 @@
           "key": "21",
           "label": "SDSU",
           "score": 0,
-          "winProb": 0.407,
-          "lineProb": 0.407
+          "winProb": 0.343,
+          "lineProb": 0.343
         },
         {
           "key": "2439",
           "label": "UNLV",
           "score": 0,
-          "winProb": 0.593,
-          "lineProb": 0.593
+          "winProb": 0.657,
+          "lineProb": 0.657
         }
       ],
       "picks": {
@@ -1468,15 +1468,15 @@
           "key": "256",
           "label": "JMU",
           "score": 0,
-          "winProb": 0.645,
-          "lineProb": 0.645
+          "winProb": 0.657,
+          "lineProb": 0.657
         },
         {
           "key": "221",
           "label": "PITT",
           "score": 0,
-          "winProb": 0.355,
-          "lineProb": 0.355
+          "winProb": 0.343,
+          "lineProb": 0.343
         }
       ],
       "picks": {
@@ -1658,15 +1658,15 @@
           "key": "150",
           "label": "DUKE",
           "score": 0,
-          "winProb": 0.355,
-          "lineProb": 0.355
+          "winProb": 0.343,
+          "lineProb": 0.343
         },
         {
           "key": "12",
           "label": "ARIZ",
           "score": 0,
-          "winProb": 0.645,
-          "lineProb": 0.645
+          "winProb": 0.657,
+          "lineProb": 0.657
         }
       ],
       "picks": {
@@ -1848,15 +1848,15 @@
           "key": "213",
           "label": "PSU",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.407,
+          "lineProb": 0.407
         },
         {
           "key": "96",
           "label": "UK",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.593,
+          "lineProb": 0.593
         }
       ],
       "picks": {
@@ -2190,15 +2190,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.593,
-          "lineProb": 0.593
+          "winProb": 0.583,
+          "lineProb": 0.583
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.407,
-          "lineProb": 0.407
+          "winProb": 0.417,
+          "lineProb": 0.417
         }
       ],
       "picks": {
