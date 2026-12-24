@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T07:03:33.044Z",
-  "dataFetchedAt": "2026-12-24T07:03:32.720Z",
+  "generatedAt": "2026-12-24T14:50:49.044Z",
+  "dataFetchedAt": "2026-12-24T14:50:48.794Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 29,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49,
+    "mean": 48.96153846153846,
     "actual": null
   },
   "teams": {
@@ -1354,15 +1354,15 @@
           "key": "2751",
           "label": "WYO",
           "score": 0,
-          "winProb": 0.517,
-          "lineProb": 0.517
+          "winProb": 0.504,
+          "lineProb": 0.504
         },
         {
           "key": "2655",
           "label": "TULN",
           "score": 0,
-          "winProb": 0.483,
-          "lineProb": 0.483
+          "winProb": 0.496,
+          "lineProb": 0.496
         }
       ],
       "picks": {
@@ -1392,15 +1392,15 @@
           "key": "21",
           "label": "SDSU",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.407,
+          "lineProb": 0.407
         },
         {
           "key": "2439",
           "label": "UNLV",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.593,
+          "lineProb": 0.593
         }
       ],
       "picks": {
@@ -1506,15 +1506,15 @@
           "key": "356",
           "label": "ILL",
           "score": 0,
-          "winProb": 0.325,
-          "lineProb": 0.325
+          "winProb": 0.315,
+          "lineProb": 0.315
         },
         {
           "key": "153",
           "label": "UNC",
           "score": 0,
-          "winProb": 0.675,
-          "lineProb": 0.675
+          "winProb": 0.685,
+          "lineProb": 0.685
         }
       ],
       "picks": {
