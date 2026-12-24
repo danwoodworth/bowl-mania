@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-23T20:41:17.984Z",
-  "dataFetchedAt": "2026-12-23T20:41:17.626Z",
+  "generatedAt": "2026-12-24T00:53:30.343Z",
+  "dataFetchedAt": "2026-12-24T00:53:30.142Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
-  "gamesRemaining": 33,
-  "gamesFinal": 14,
+  "gamesRemaining": 32,
+  "gamesFinal": 15,
   "settings": {
     "playoffPicks": "bracket",
     "pointsPerGame": 10
   },
   "warnings": [
-    "Linda : we compute 0 pts, ESPN says 110.",
+    "Linda : we compute 0 pts, ESPN says 120.",
     "Linda : we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
-    "Josh’s Picks R Gr8: we compute 0 pts, ESPN says 110.",
+    "Josh’s Picks R Gr8: we compute 0 pts, ESPN says 120.",
     "Josh’s Picks R Gr8: we compute max 0, ESPN says 440. (Try playoffPicks=\"slot\"?)",
-    "Daniel's 1st Entry: we compute 0 pts, ESPN says 100.",
+    "Daniel's 1st Entry: we compute 0 pts, ESPN says 110.",
     "Daniel's 1st Entry: we compute max 0, ESPN says 430. (Try playoffPicks=\"slot\"?)",
-    "Alex's 1st Entry: we compute 0 pts, ESPN says 90.",
+    "Alex's 1st Entry: we compute 0 pts, ESPN says 100.",
     "Alex's 1st Entry: we compute max 0, ESPN says 420. (Try playoffPicks=\"slot\"?)",
-    "Lucky LJ: we compute 0 pts, ESPN says 80.",
+    "Lucky LJ: we compute 0 pts, ESPN says 90.",
     "Lucky LJ: we compute max 0, ESPN says 410. (Try playoffPicks=\"slot\"?)",
     "Grandpa Steve: we compute 0 pts, ESPN says 80.",
-    "Grandpa Steve: we compute max 0, ESPN says 410. (Try playoffPicks=\"slot\"?)",
-    "Todd's 1st Entry: we compute 0 pts, ESPN says 70.",
+    "Grandpa Steve: we compute max 0, ESPN says 400. (Try playoffPicks=\"slot\"?)",
+    "Todd's 1st Entry: we compute 0 pts, ESPN says 80.",
     "Todd's 1st Entry: we compute max 0, ESPN says 400. (Try playoffPicks=\"slot\"?)",
     "Bennett: we compute 0 pts, ESPN says 60.",
-    "Bennett: we compute max 0, ESPN says 390. (Try playoffPicks=\"slot\"?)",
+    "Bennett: we compute max 0, ESPN says 380. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 40.",
-    "Libby: we compute max 0, ESPN says 370. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 320. (Try playoffPicks=\"slot\"?)"
+    "Libby: we compute max 0, ESPN says 360. (Try playoffPicks=\"slot\"?)",
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 300. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.5,
+    "mean": 48.870370370370374,
     "actual": null
   },
   "teams": {
@@ -104,7 +104,7 @@
       "name": "Jacksonville State",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
       "color": "#cc0000",
-      "record": "10-3"
+      "record": "10-4"
     },
     "57": {
       "abbrev": "FLA",
@@ -405,7 +405,7 @@
       "name": "Louisiana",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
       "color": "#ce181e",
-      "record": "9-3"
+      "record": "10-3"
     },
     "326": {
       "abbrev": "TXST",
@@ -1193,23 +1193,23 @@
       "bowl": "AWM New Orleans Bowl",
       "shortName": "UL @ JXST",
       "date": "2026-12-23T19:03:00.000Z",
-      "status": "live",
-      "statusDetail": "Halftime",
+      "status": "final",
+      "statusDetail": "Final",
       "probSource": "moneyline",
-      "winner": null,
+      "winner": "309",
       "teams": [
         {
           "key": "309",
           "label": "UL",
-          "score": 21,
-          "winProb": 0.675,
+          "score": 31,
+          "winProb": null,
           "lineProb": 0.675
         },
         {
           "key": "55",
           "label": "JXST",
-          "score": 10,
-          "winProb": 0.325,
+          "score": 25,
+          "winProb": null,
           "lineProb": 0.325
         }
       ],
@@ -1231,24 +1231,24 @@
       "bowl": "Lockheed Martin Armed Forces Bowl",
       "shortName": "UTSA @ AFA",
       "date": "2026-12-23T22:30:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/23 - 5:30 PM EST",
-      "probSource": "moneyline",
+      "status": "live",
+      "statusDetail": "End of 3rd",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "2636",
           "label": "UTSA",
           "score": 0,
-          "winProb": 0.256,
-          "lineProb": 0.256
+          "winProb": 0.002,
+          "lineProb": null
         },
         {
           "key": "2005",
           "label": "AFA",
-          "score": 0,
-          "winProb": 0.744,
-          "lineProb": 0.744
+          "score": 31,
+          "winProb": 0.998,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1268,25 +1268,25 @@
       "id": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
       "bowl": "San Diego County Credit Union Poinsettia Bowl",
       "shortName": "STAN @ ORST",
-      "date": "2026-12-24T00:30:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/23 - 7:30 PM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-24T00:42:00.000Z",
+      "status": "live",
+      "statusDetail": "11:53 - 1st",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "24",
           "label": "STAN",
-          "score": 0,
-          "winProb": 0.489,
-          "lineProb": 0.489
+          "score": 7,
+          "winProb": 0.503,
+          "lineProb": null
         },
         {
           "key": "204",
           "label": "ORST",
           "score": 0,
-          "winProb": 0.511,
-          "lineProb": 0.511
+          "winProb": 0.497,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1430,15 +1430,15 @@
           "key": "258",
           "label": "UVA",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.437,
+          "lineProb": 0.437
         },
         {
           "key": "77",
           "label": "NU",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.563,
+          "lineProb": 0.563
         }
       ],
       "picks": {
@@ -2451,8 +2451,8 @@
       "member": "linnieforfrost",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -2722,8 +2722,8 @@
       "member": "espnfan37541967",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -2993,8 +2993,8 @@
       "member": "danwoodworth.dw",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -3264,8 +3264,8 @@
       "member": "Dostal21",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -3535,8 +3535,8 @@
       "member": "luckylj",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -3806,8 +3806,8 @@
       "member": "Grandpa Steve - GBR",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4077,8 +4077,8 @@
       "member": "Todderz",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4348,8 +4348,8 @@
       "member": "Dostal21",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4619,8 +4619,8 @@
       "member": "Dostal21",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -4890,8 +4890,8 @@
       "member": "luckylj",
       "points": 0,
       "correct": 0,
-      "wrong": 14,
-      "pending": 33,
+      "wrong": 15,
+      "pending": 32,
       "rank": 1,
       "behind": 0,
       "maxPoints": 0,
@@ -5193,9 +5193,9 @@
           "Libby",
           "Laurie"
         ],
-        "detail": "The Chalk Bot (always picks the Vegas favorite) has 110 pts on these games",
-        "value": 110,
-        "blurb": "A robot that just picks the favorite is beating the whole family. The robot is not even trying.",
+        "detail": "The Chalk Bot (always picks the Vegas favorite) has 120 pts on these games",
+        "value": 120,
+        "blurb": "The Chalk Bot has no feelings, no strategy, and more points than the whole family.",
         "gameId": null
       },
       {
@@ -5226,9 +5226,9 @@
           "Libby",
           "Laurie"
         ],
-        "detail": "140 of a possible 140 pts missed so far",
-        "value": 140,
-        "blurb": "The whole family has left 140 points on the table. That table is getting crowded.",
+        "detail": "150 of a possible 150 pts missed so far",
+        "value": 150,
+        "blurb": "150 points missed so far by the whole family. They're not lost, just... somewhere else.",
         "gameId": null
       }
     ],
@@ -5246,7 +5246,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5270,7 +5270,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5294,7 +5294,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5318,7 +5318,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5342,7 +5342,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5366,7 +5366,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5390,7 +5390,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5414,7 +5414,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5438,7 +5438,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5462,7 +5462,7 @@
         },
         "longestWinStreak": 0,
         "longestLossStreak": 0,
-        "vsChalkBot": -110,
+        "vsChalkBot": -120,
         "bestDay": {
           "day": "2026-12-18",
           "w": 0,
@@ -5475,8 +5475,8 @@
         }
       }
     },
-    "afterGames": 14,
-    "lastGameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca"
+    "afterGames": 15,
+    "lastGameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca"
   },
   "history": [
     {
@@ -5642,6 +5642,22 @@
     {
       "at": "2026-12-23T07:17:23.045Z",
       "gamesFinal": 14,
+      "winProb": {
+        "362b5370-f67d-11f1-88a2-cbc4561fead0": 0.1,
+        "001f9ce0-f67e-11f1-88a2-cbc4561fead0": 0.1,
+        "375808f0-f593-11f1-b280-c394694a987c": 0.1,
+        "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": 0.1,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": 0.1,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": 0.1,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": 0.1,
+        "dd876d90-f676-11f1-8492-3d4f75a4a4fc": 0.1,
+        "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": 0.1,
+        "358a0d30-f637-11f1-a17c-2bbbf58149aa": 0.1
+      }
+    },
+    {
+      "at": "2026-12-24T00:53:30.142Z",
+      "gamesFinal": 15,
       "winProb": {
         "362b5370-f67d-11f1-88a2-cbc4561fead0": 0.1,
         "001f9ce0-f67e-11f1-88a2-cbc4561fead0": 0.1,
