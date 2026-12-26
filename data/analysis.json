@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T05:38:49.089Z",
-  "dataFetchedAt": "2026-12-26T05:38:48.873Z",
+  "generatedAt": "2026-12-26T11:57:14.261Z",
+  "dataFetchedAt": "2026-12-26T11:57:14.057Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 27,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 48.833333333333336,
+    "mean": 48.791666666666664,
     "actual": null
   },
   "teams": {
@@ -1430,15 +1430,15 @@
           "key": "258",
           "label": "UVA",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.428,
+          "lineProb": 0.428
         },
         {
           "key": "77",
           "label": "NU",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.572,
+          "lineProb": 0.572
         }
       ],
       "picks": {
@@ -1468,15 +1468,15 @@
           "key": "256",
           "label": "JMU",
           "score": 0,
-          "winProb": 0.696,
-          "lineProb": 0.696
+          "winProb": 0.705,
+          "lineProb": 0.705
         },
         {
           "key": "221",
           "label": "PITT",
           "score": 0,
-          "winProb": 0.304,
-          "lineProb": 0.304
+          "winProb": 0.295,
+          "lineProb": 0.295
         }
       ],
       "picks": {
@@ -1582,15 +1582,15 @@
           "key": "135",
           "label": "MINN",
           "score": 0,
-          "winProb": 0.396,
-          "lineProb": 0.396
+          "winProb": 0.384,
+          "lineProb": 0.384
         },
         {
           "key": "2116",
           "label": "UCF",
           "score": 0,
-          "winProb": 0.604,
-          "lineProb": 0.604
+          "winProb": 0.616,
+          "lineProb": 0.616
         }
       ],
       "picks": {
