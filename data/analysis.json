@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T11:57:14.261Z",
-  "dataFetchedAt": "2026-12-26T11:57:14.057Z",
+  "generatedAt": "2026-12-26T17:31:36.369Z",
+  "dataFetchedAt": "2026-12-26T17:31:36.182Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 27,
@@ -28,11 +28,11 @@
     "Bennett: we compute max 0, ESPN says 330. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 50.",
     "Libby: we compute max 0, ESPN says 320. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 270. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 260. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 48.791666666666664,
+    "mean": 48.80434782608695,
     "actual": null
   },
   "teams": {
@@ -1420,25 +1420,25 @@
       "id": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
       "bowl": "Bad Boy Mowers Pinstripe Bowl",
       "shortName": "UVA @ NU",
-      "date": "2026-12-26T17:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/26 - 12:00 PM EST",
-      "probSource": "moneyline",
+      "date": "2026-12-26T17:06:00.000Z",
+      "status": "live",
+      "statusDetail": "5:20 - 1st",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "258",
           "label": "UVA",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.379,
+          "lineProb": null
         },
         {
           "key": "77",
           "label": "NU",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.621,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1468,15 +1468,15 @@
           "key": "256",
           "label": "JMU",
           "score": 0,
-          "winProb": 0.705,
-          "lineProb": 0.705
+          "winProb": 0.751,
+          "lineProb": 0.751
         },
         {
           "key": "221",
           "label": "PITT",
           "score": 0,
-          "winProb": 0.295,
-          "lineProb": 0.295
+          "winProb": 0.249,
+          "lineProb": 0.249
         }
       ],
       "picks": {
@@ -1506,15 +1506,15 @@
           "key": "356",
           "label": "ILL",
           "score": 0,
-          "winProb": 0.295,
-          "lineProb": 0.295
+          "winProb": 0.278,
+          "lineProb": 0.278
         },
         {
           "key": "153",
           "label": "UNC",
           "score": 0,
-          "winProb": 0.705,
-          "lineProb": 0.705
+          "winProb": 0.722,
+          "lineProb": 0.722
         }
       ],
       "picks": {
@@ -1544,15 +1544,15 @@
           "key": "276",
           "label": "MRSH",
           "score": 0,
-          "winProb": 0.616,
-          "lineProb": 0.616
+          "winProb": 0.637,
+          "lineProb": 0.637
         },
         {
           "key": "2117",
           "label": "CMU",
           "score": 0,
-          "winProb": 0.384,
-          "lineProb": 0.384
+          "winProb": 0.363,
+          "lineProb": 0.363
         }
       ],
       "picks": {
@@ -1582,15 +1582,15 @@
           "key": "135",
           "label": "MINN",
           "score": 0,
-          "winProb": 0.384,
-          "lineProb": 0.384
+          "winProb": 0.378,
+          "lineProb": 0.378
         },
         {
           "key": "2116",
           "label": "UCF",
           "score": 0,
-          "winProb": 0.616,
-          "lineProb": 0.616
+          "winProb": 0.622,
+          "lineProb": 0.622
         }
       ],
       "picks": {
@@ -1620,15 +1620,15 @@
           "key": "349",
           "label": "ARMY",
           "score": 0,
-          "winProb": 0.457,
-          "lineProb": 0.457
+          "winProb": 0.468,
+          "lineProb": 0.468
         },
         {
           "key": "259",
           "label": "VT",
           "score": 0,
-          "winProb": 0.543,
-          "lineProb": 0.543
+          "winProb": 0.532,
+          "lineProb": 0.532
         }
       ],
       "picks": {
@@ -1658,15 +1658,15 @@
           "key": "150",
           "label": "DUKE",
           "score": 0,
-          "winProb": 0.343,
-          "lineProb": 0.343
+          "winProb": 0.331,
+          "lineProb": 0.331
         },
         {
           "key": "12",
           "label": "ARIZ",
           "score": 0,
-          "winProb": 0.657,
-          "lineProb": 0.657
+          "winProb": 0.669,
+          "lineProb": 0.669
         }
       ],
       "picks": {
@@ -1962,15 +1962,15 @@
           "key": "2567",
           "label": "SMU",
           "score": 0,
-          "winProb": 0.363,
-          "lineProb": 0.363
+          "winProb": 0.343,
+          "lineProb": 0.343
         },
         {
           "key": "26",
           "label": "UCLA",
           "score": 0,
-          "winProb": 0.637,
-          "lineProb": 0.637
+          "winProb": 0.657,
+          "lineProb": 0.657
         }
       ],
       "picks": {
@@ -2000,15 +2000,15 @@
           "key": "30",
           "label": "USC",
           "score": 0,
-          "winProb": 0.517,
-          "lineProb": 0.517
+          "winProb": 0.526,
+          "lineProb": 0.526
         },
         {
           "key": "145",
           "label": "MISS",
           "score": 0,
-          "winProb": 0.483,
-          "lineProb": 0.483
+          "winProb": 0.474,
+          "lineProb": 0.474
         }
       ],
       "picks": {
