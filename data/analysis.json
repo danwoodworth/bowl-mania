@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T00:00:00.396Z",
-  "dataFetchedAt": "2026-12-26T00:00:00.198Z",
+  "generatedAt": "2026-12-26T05:38:49.089Z",
+  "dataFetchedAt": "2026-12-26T05:38:48.873Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 27,
@@ -1430,15 +1430,15 @@
           "key": "258",
           "label": "UVA",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.437,
+          "lineProb": 0.437
         },
         {
           "key": "77",
           "label": "NU",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.563,
+          "lineProb": 0.563
         }
       ],
       "picks": {
@@ -1468,15 +1468,15 @@
           "key": "256",
           "label": "JMU",
           "score": 0,
-          "winProb": 0.664,
-          "lineProb": 0.664
+          "winProb": 0.696,
+          "lineProb": 0.696
         },
         {
           "key": "221",
           "label": "PITT",
           "score": 0,
-          "winProb": 0.336,
-          "lineProb": 0.336
+          "winProb": 0.304,
+          "lineProb": 0.304
         }
       ],
       "picks": {
@@ -1506,15 +1506,15 @@
           "key": "356",
           "label": "ILL",
           "score": 0,
-          "winProb": 0.3,
-          "lineProb": 0.3
+          "winProb": 0.295,
+          "lineProb": 0.295
         },
         {
           "key": "153",
           "label": "UNC",
           "score": 0,
-          "winProb": 0.7,
-          "lineProb": 0.7
+          "winProb": 0.705,
+          "lineProb": 0.705
         }
       ],
       "picks": {
@@ -1544,15 +1544,15 @@
           "key": "276",
           "label": "MRSH",
           "score": 0,
-          "winProb": 0.609,
-          "lineProb": 0.609
+          "winProb": 0.616,
+          "lineProb": 0.616
         },
         {
           "key": "2117",
           "label": "CMU",
           "score": 0,
-          "winProb": 0.391,
-          "lineProb": 0.391
+          "winProb": 0.384,
+          "lineProb": 0.384
         }
       ],
       "picks": {
