@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T20:10:59.963Z",
-  "dataFetchedAt": "2026-12-25T20:10:59.765Z",
+  "generatedAt": "2026-12-26T00:00:00.396Z",
+  "dataFetchedAt": "2026-12-26T00:00:00.198Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 27,
@@ -1430,15 +1430,15 @@
           "key": "258",
           "label": "UVA",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.449,
+          "lineProb": 0.449
         },
         {
           "key": "77",
           "label": "NU",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.551,
+          "lineProb": 0.551
         }
       ],
       "picks": {
