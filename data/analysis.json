@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T14:14:58.153Z",
-  "dataFetchedAt": "2026-12-27T14:14:57.883Z",
+  "generatedAt": "2026-12-27T18:56:35.451Z",
+  "dataFetchedAt": "2026-12-27T18:56:35.249Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 22,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.921052631578945,
+    "mean": 49.81578947368421,
     "actual": null
   },
   "teams": {
@@ -1620,15 +1620,15 @@
           "key": "349",
           "label": "ARMY",
           "score": 0,
-          "winProb": 0.489,
-          "lineProb": 0.489
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "259",
           "label": "VT",
           "score": 0,
-          "winProb": 0.511,
-          "lineProb": 0.511
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -1658,15 +1658,15 @@
           "key": "150",
           "label": "DUKE",
           "score": 0,
-          "winProb": 0.315,
-          "lineProb": 0.315
+          "winProb": 0.295,
+          "lineProb": 0.295
         },
         {
           "key": "12",
           "label": "ARIZ",
           "score": 0,
-          "winProb": 0.685,
-          "lineProb": 0.685
+          "winProb": 0.705,
+          "lineProb": 0.705
         }
       ],
       "picks": {
@@ -1924,15 +1924,15 @@
           "key": "57",
           "label": "FLA",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "158",
           "label": "NEB",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
@@ -2076,15 +2076,15 @@
           "key": "2294",
           "label": "IOWA",
           "score": 0,
-          "winProb": 0.24,
-          "lineProb": 0.24
+          "winProb": 0.234,
+          "lineProb": 0.234
         },
         {
           "key": "87",
           "label": "ND",
           "score": 0,
-          "winProb": 0.76,
-          "lineProb": 0.76
+          "winProb": 0.766,
+          "lineProb": 0.766
         }
       ],
       "picks": {
