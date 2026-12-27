@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T06:52:26.258Z",
-  "dataFetchedAt": "2026-12-27T06:52:26.056Z",
+  "generatedAt": "2026-12-27T14:14:58.153Z",
+  "dataFetchedAt": "2026-12-27T14:14:57.883Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 22,
@@ -1620,15 +1620,15 @@
           "key": "349",
           "label": "ARMY",
           "score": 0,
-          "winProb": 0.478,
-          "lineProb": 0.478
+          "winProb": 0.489,
+          "lineProb": 0.489
         },
         {
           "key": "259",
           "label": "VT",
           "score": 0,
-          "winProb": 0.522,
-          "lineProb": 0.522
+          "winProb": 0.511,
+          "lineProb": 0.511
         }
       ],
       "picks": {
@@ -1810,15 +1810,15 @@
           "key": "97",
           "label": "LOU",
           "score": 0,
-          "winProb": 0.3,
-          "lineProb": 0.3
+          "winProb": 0.286,
+          "lineProb": 0.286
         },
         {
           "key": "2",
           "label": "AUB",
           "score": 0,
-          "winProb": 0.7,
-          "lineProb": 0.7
+          "winProb": 0.714,
+          "lineProb": 0.714
         }
       ],
       "picks": {
