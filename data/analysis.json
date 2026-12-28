@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T10:25:54.394Z",
-  "dataFetchedAt": "2026-12-28T10:25:54.178Z",
+  "generatedAt": "2026-12-28T20:59:51.369Z",
+  "dataFetchedAt": "2026-12-28T20:59:51.088Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 22,
@@ -28,11 +28,11 @@
     "Libby: we compute max 0, ESPN says 300. (Try playoffPicks=\"slot\"?)",
     "Bennett: we compute 0 pts, ESPN says 70.",
     "Bennett: we compute max 0, ESPN says 290. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 220. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 210. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.6578947368421,
+    "mean": 49.77777777777778,
     "actual": null
   },
   "teams": {
@@ -1611,24 +1611,24 @@
       "bowl": "Freedom Mortgage Military Bowl",
       "shortName": "ARMY @ VT",
       "date": "2026-12-28T19:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/28 - 2:00 PM EST",
-      "probSource": "moneyline",
+      "status": "live",
+      "statusDetail": "12:33 - 3rd",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "349",
           "label": "ARMY",
-          "score": 0,
-          "winProb": 0.622,
-          "lineProb": 0.622
+          "score": 27,
+          "winProb": 0.896,
+          "lineProb": null
         },
         {
           "key": "259",
           "label": "VT",
-          "score": 0,
-          "winProb": 0.378,
-          "lineProb": 0.378
+          "score": 12,
+          "winProb": 0.104,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1658,15 +1658,15 @@
           "key": "150",
           "label": "DUKE",
           "score": 0,
-          "winProb": 0.252,
-          "lineProb": 0.252
+          "winProb": 0.209,
+          "lineProb": 0.209
         },
         {
           "key": "12",
           "label": "ARIZ",
           "score": 0,
-          "winProb": 0.748,
-          "lineProb": 0.748
+          "winProb": 0.791,
+          "lineProb": 0.791
         }
       ],
       "picks": {
@@ -1696,15 +1696,15 @@
           "key": "151",
           "label": "ECU",
           "score": 0,
-          "winProb": 0.173,
-          "lineProb": 0.173
+          "winProb": 0.178,
+          "lineProb": 0.178
         },
         {
           "key": "2579",
           "label": "SC",
           "score": 0,
-          "winProb": 0.827,
-          "lineProb": 0.827
+          "winProb": 0.822,
+          "lineProb": 0.822
         }
       ],
       "picks": {
@@ -1734,15 +1734,15 @@
           "key": "197",
           "label": "OKST",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.428,
+          "lineProb": 0.428
         },
         {
           "key": "228",
           "label": "CLEM",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.572,
+          "lineProb": 0.572
         }
       ],
       "picks": {
@@ -1772,15 +1772,15 @@
           "key": "248",
           "label": "HOU",
           "score": 0,
-          "winProb": 0.378,
-          "lineProb": 0.378
+          "winProb": 0.391,
+          "lineProb": 0.391
         },
         {
           "key": "2483",
           "label": "ORE",
           "score": 0,
-          "winProb": 0.622,
-          "lineProb": 0.622
+          "winProb": 0.609,
+          "lineProb": 0.609
         }
       ],
       "picks": {
@@ -1810,15 +1810,15 @@
           "key": "97",
           "label": "LOU",
           "score": 0,
-          "winProb": 0.278,
-          "lineProb": 0.278
+          "winProb": 0.24,
+          "lineProb": 0.24
         },
         {
           "key": "2",
           "label": "AUB",
           "score": 0,
-          "winProb": 0.722,
-          "lineProb": 0.722
+          "winProb": 0.76,
+          "lineProb": 0.76
         }
       ],
       "picks": {
@@ -1848,15 +1848,15 @@
           "key": "213",
           "label": "PSU",
           "score": 0,
-          "winProb": 0.384,
-          "lineProb": 0.384
+          "winProb": 0.355,
+          "lineProb": 0.355
         },
         {
           "key": "96",
           "label": "UK",
           "score": 0,
-          "winProb": 0.616,
-          "lineProb": 0.616
+          "winProb": 0.645,
+          "lineProb": 0.645
         }
       ],
       "picks": {
@@ -1886,15 +1886,15 @@
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.511,
-          "lineProb": 0.511
+          "winProb": 0.5,
+          "lineProb": 0.5
         },
         {
           "key": "254",
           "label": "UTAH",
           "score": 0,
-          "winProb": 0.489,
-          "lineProb": 0.489
+          "winProb": 0.5,
+          "lineProb": 0.5
         }
       ],
       "picks": {
@@ -1962,15 +1962,15 @@
           "key": "2567",
           "label": "SMU",
           "score": 0,
-          "winProb": 0.319,
-          "lineProb": 0.319
+          "winProb": 0.3,
+          "lineProb": 0.3
         },
         {
           "key": "26",
           "label": "UCLA",
           "score": 0,
-          "winProb": 0.681,
-          "lineProb": 0.681
+          "winProb": 0.7,
+          "lineProb": 0.7
         }
       ],
       "picks": {
@@ -2000,15 +2000,15 @@
           "key": "30",
           "label": "USC",
           "score": 0,
-          "winProb": 0.526,
-          "lineProb": 0.526
+          "winProb": 0.517,
+          "lineProb": 0.517
         },
         {
           "key": "145",
           "label": "MISS",
           "score": 0,
-          "winProb": 0.474,
-          "lineProb": 0.474
+          "winProb": 0.483,
+          "lineProb": 0.483
         }
       ],
       "picks": {
@@ -2228,15 +2228,15 @@
           "key": "235",
           "label": "MEM",
           "score": 0,
-          "winProb": 0.741,
-          "lineProb": 0.741
+          "winProb": 0.757,
+          "lineProb": 0.757
         },
         {
           "key": "2348",
           "label": "LT",
           "score": 0,
-          "winProb": 0.259,
-          "lineProb": 0.259
+          "winProb": 0.243,
+          "lineProb": 0.243
         }
       ],
       "picks": {
