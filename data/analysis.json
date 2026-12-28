@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T22:47:43.440Z",
-  "dataFetchedAt": "2026-12-27T22:47:43.165Z",
+  "generatedAt": "2026-12-28T02:41:15.068Z",
+  "dataFetchedAt": "2026-12-28T02:41:14.853Z",
   "method": "monte-carlo",
   "outcomesConsidered": 50000,
   "gamesRemaining": 22,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.76315789473684,
+    "mean": 49.71052631578947,
     "actual": null
   },
   "teams": {
@@ -1620,15 +1620,15 @@
           "key": "349",
           "label": "ARMY",
           "score": 0,
-          "winProb": 0.593,
-          "lineProb": 0.593
+          "winProb": 0.6,
+          "lineProb": 0.6
         },
         {
           "key": "259",
           "label": "VT",
           "score": 0,
-          "winProb": 0.407,
-          "lineProb": 0.407
+          "winProb": 0.4,
+          "lineProb": 0.4
         }
       ],
       "picks": {
@@ -1962,15 +1962,15 @@
           "key": "2567",
           "label": "SMU",
           "score": 0,
-          "winProb": 0.331,
-          "lineProb": 0.331
+          "winProb": 0.319,
+          "lineProb": 0.319
         },
         {
           "key": "26",
           "label": "UCLA",
           "score": 0,
-          "winProb": 0.669,
-          "lineProb": 0.669
+          "winProb": 0.681,
+          "lineProb": 0.681
         }
       ],
       "picks": {
@@ -2190,15 +2190,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.572,
+          "lineProb": 0.572
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.428,
+          "lineProb": 0.428
         }
       ],
       "picks": {
