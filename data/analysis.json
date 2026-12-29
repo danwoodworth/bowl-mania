@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:42:36.341Z",
-  "dataFetchedAt": "2026-12-29T11:42:34.258Z",
+  "generatedAt": "2026-12-29T19:12:46.510Z",
+  "dataFetchedAt": "2026-12-29T19:12:45.300Z",
   "method": "exact",
   "outcomesConsidered": 1048576,
   "gamesRemaining": 20,
@@ -28,11 +28,11 @@
     "Bennett: we compute max 0, ESPN says 280. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 80.",
     "Libby: we compute max 0, ESPN says 280. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 200. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 190. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.6764705882353,
+    "mean": 49.8125,
     "actual": null
   },
   "teams": {
@@ -1687,24 +1687,24 @@
       "bowl": "JLab Birmingham Bowl",
       "shortName": "ECU @ SC",
       "date": "2026-12-29T19:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/29 - 2:00 PM EST",
-      "probSource": "moneyline",
+      "status": "live",
+      "statusDetail": "12:39 - 1st",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "151",
           "label": "ECU",
-          "score": 0,
-          "winProb": 0.178,
-          "lineProb": 0.178
+          "score": 7,
+          "winProb": 0.356,
+          "lineProb": null
         },
         {
           "key": "2579",
           "label": "SC",
           "score": 0,
-          "winProb": 0.822,
-          "lineProb": 0.822
+          "winProb": 0.644,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -1734,15 +1734,15 @@
           "key": "197",
           "label": "OKST",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.355,
+          "lineProb": 0.355
         },
         {
           "key": "228",
           "label": "CLEM",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.645,
+          "lineProb": 0.645
         }
       ],
       "picks": {
@@ -1772,15 +1772,15 @@
           "key": "248",
           "label": "HOU",
           "score": 0,
-          "winProb": 0.378,
-          "lineProb": 0.378
+          "winProb": 0.369,
+          "lineProb": 0.369
         },
         {
           "key": "2483",
           "label": "ORE",
           "score": 0,
-          "winProb": 0.622,
-          "lineProb": 0.622
+          "winProb": 0.631,
+          "lineProb": 0.631
         }
       ],
       "picks": {
@@ -1810,15 +1810,15 @@
           "key": "97",
           "label": "LOU",
           "score": 0,
-          "winProb": 0.228,
-          "lineProb": 0.228
+          "winProb": 0.204,
+          "lineProb": 0.204
         },
         {
           "key": "2",
           "label": "AUB",
           "score": 0,
-          "winProb": 0.772,
-          "lineProb": 0.772
+          "winProb": 0.796,
+          "lineProb": 0.796
         }
       ],
       "picks": {
@@ -1848,15 +1848,15 @@
           "key": "213",
           "label": "PSU",
           "score": 0,
-          "winProb": 0.355,
-          "lineProb": 0.355
+          "winProb": 0.378,
+          "lineProb": 0.378
         },
         {
           "key": "96",
           "label": "UK",
           "score": 0,
-          "winProb": 0.645,
-          "lineProb": 0.645
+          "winProb": 0.622,
+          "lineProb": 0.622
         }
       ],
       "picks": {
@@ -1924,15 +1924,15 @@
           "key": "57",
           "label": "FLA",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.551,
+          "lineProb": 0.551
         },
         {
           "key": "158",
           "label": "NEB",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.449,
+          "lineProb": 0.449
         }
       ],
       "picks": {
@@ -1962,15 +1962,15 @@
           "key": "2567",
           "label": "SMU",
           "score": 0,
-          "winProb": 0.29,
-          "lineProb": 0.29
+          "winProb": 0.282,
+          "lineProb": 0.282
         },
         {
           "key": "26",
           "label": "UCLA",
           "score": 0,
-          "winProb": 0.71,
-          "lineProb": 0.71
+          "winProb": 0.718,
+          "lineProb": 0.718
         }
       ],
       "picks": {
@@ -2000,15 +2000,15 @@
           "key": "30",
           "label": "USC",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.391,
+          "lineProb": 0.391
         },
         {
           "key": "145",
           "label": "MISS",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.609,
+          "lineProb": 0.609
         }
       ],
       "picks": {
@@ -2038,15 +2038,15 @@
           "key": "239",
           "label": "BAY",
           "score": 0,
-          "winProb": 0.417,
-          "lineProb": 0.417
+          "winProb": 0.428,
+          "lineProb": 0.428
         },
         {
           "key": "142",
           "label": "MIZ",
           "score": 0,
-          "winProb": 0.583,
-          "lineProb": 0.583
+          "winProb": 0.572,
+          "lineProb": 0.572
         }
       ],
       "picks": {
@@ -2152,15 +2152,15 @@
           "key": "251",
           "label": "TEX",
           "score": 0,
-          "winProb": 0.6,
-          "lineProb": 0.6
+          "winProb": 0.609,
+          "lineProb": 0.609
         },
         {
           "key": "154",
           "label": "WAKE",
           "score": 0,
-          "winProb": 0.4,
-          "lineProb": 0.4
+          "winProb": 0.391,
+          "lineProb": 0.391
         }
       ],
       "picks": {
@@ -2190,15 +2190,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.572,
-          "lineProb": 0.572
+          "winProb": 0.551,
+          "lineProb": 0.551
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.428,
-          "lineProb": 0.428
+          "winProb": 0.449,
+          "lineProb": 0.449
         }
       ],
       "picks": {
@@ -2228,15 +2228,15 @@
           "key": "235",
           "label": "MEM",
           "score": 0,
-          "winProb": 0.757,
-          "lineProb": 0.757
+          "winProb": 0.766,
+          "lineProb": 0.766
         },
         {
           "key": "2348",
           "label": "LT",
           "score": 0,
-          "winProb": 0.243,
-          "lineProb": 0.243
+          "winProb": 0.234,
+          "lineProb": 0.234
         }
       ],
       "picks": {
