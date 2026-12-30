@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:23:06.697Z",
-  "dataFetchedAt": "2026-12-30T07:23:06.456Z",
+  "generatedAt": "2026-12-30T15:26:10.058Z",
+  "dataFetchedAt": "2026-12-30T15:26:09.776Z",
   "method": "exact",
   "outcomesConsidered": 131072,
   "gamesRemaining": 17,
@@ -32,7 +32,7 @@
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 49.285714285714285,
+    "mean": 49.214285714285715,
     "actual": null
   },
   "teams": {
@@ -1810,15 +1810,15 @@
           "key": "97",
           "label": "LOU",
           "score": 0,
-          "winProb": 0.204,
-          "lineProb": 0.204
+          "winProb": 0.188,
+          "lineProb": 0.188
         },
         {
           "key": "2",
           "label": "AUB",
           "score": 0,
-          "winProb": 0.796,
-          "lineProb": 0.796
+          "winProb": 0.812,
+          "lineProb": 0.812
         }
       ],
       "picks": {
@@ -1886,15 +1886,15 @@
           "key": "2390",
           "label": "MIA",
           "score": 0,
-          "winProb": 0.5,
-          "lineProb": 0.5
+          "winProb": 0.496,
+          "lineProb": 0.496
         },
         {
           "key": "254",
           "label": "UTAH",
           "score": 0,
-          "winProb": 0.5,
-          "lineProb": 0.5
+          "winProb": 0.504,
+          "lineProb": 0.504
         }
       ],
       "picks": {
@@ -2190,15 +2190,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.563,
+          "lineProb": 0.563
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.437,
+          "lineProb": 0.437
         }
       ],
       "picks": {
