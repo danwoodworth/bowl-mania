@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:10:05.696Z",
-  "dataFetchedAt": "2026-12-31T09:10:05.601Z",
+  "generatedAt": "2026-12-31T17:12:12.387Z",
+  "dataFetchedAt": "2026-12-31T17:12:12.221Z",
   "method": "exact",
   "outcomesConsidered": 16384,
   "gamesRemaining": 14,
@@ -28,11 +28,11 @@
     "Bennett: we compute max 0, ESPN says 250. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 100.",
     "Libby: we compute max 0, ESPN says 240. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 140. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 130. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 48.59090909090909,
+    "mean": 49.2,
     "actual": null
   },
   "teams": {
@@ -1914,9 +1914,9 @@
       "id": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
       "bowl": "ReliaQuest Bowl",
       "shortName": "FLA @ NEB",
-      "date": "2026-12-31T17:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "12/31 - 12:00 PM EST",
+      "date": "2026-12-31T17:03:00.000Z",
+      "status": "live",
+      "statusDetail": "10:21 - 1st",
       "probSource": "moneyline",
       "winner": null,
       "teams": [
@@ -1924,15 +1924,15 @@
           "key": "57",
           "label": "FLA",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.504,
+          "lineProb": 0.504
         },
         {
           "key": "158",
           "label": "NEB",
-          "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "score": 3,
+          "winProb": 0.496,
+          "lineProb": 0.496
         }
       ],
       "picks": {
@@ -1962,15 +1962,15 @@
           "key": "2567",
           "label": "SMU",
           "score": 0,
-          "winProb": 0.252,
-          "lineProb": 0.252
+          "winProb": 0.243,
+          "lineProb": 0.243
         },
         {
           "key": "26",
           "label": "UCLA",
           "score": 0,
-          "winProb": 0.748,
-          "lineProb": 0.748
+          "winProb": 0.757,
+          "lineProb": 0.757
         }
       ],
       "picks": {
@@ -2000,15 +2000,15 @@
           "key": "30",
           "label": "USC",
           "score": 0,
-          "winProb": 0.384,
-          "lineProb": 0.384
+          "winProb": 0.319,
+          "lineProb": 0.319
         },
         {
           "key": "145",
           "label": "MISS",
           "score": 0,
-          "winProb": 0.616,
-          "lineProb": 0.616
+          "winProb": 0.681,
+          "lineProb": 0.681
         }
       ],
       "picks": {
@@ -2190,15 +2190,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.563,
-          "lineProb": 0.563
+          "winProb": 0.551,
+          "lineProb": 0.551
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.437,
-          "lineProb": 0.437
+          "winProb": 0.449,
+          "lineProb": 0.449
         }
       ],
       "picks": {
