@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T22:40:50.347Z",
+  "fetchedAt": "2027-01-01T03:16:51.440Z",
   "season": 2026,
   "challengeKey": "college-football-bowl-mania-2026",
   "lockDate": "2026-12-12T17:04:00.000Z",
@@ -1978,10 +1978,10 @@
       "shortName": "USC @ MISS",
       "date": "2026-12-31T20:51:00.000Z",
       "displayOrder": 36,
-      "status": "live",
-      "statusDetail": "Halftime",
-      "liveHomeWinPct": 0.3801,
-      "winnerOutcomeId": null,
+      "status": "final",
+      "statusDetail": "Final",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": "ec512af2-f1d0-11f1-afa2-c76bb6e63850",
       "lockedForPicks": true,
       "line": null,
       "teams": [
@@ -1991,12 +1991,12 @@
           "abbrev": "USC",
           "name": "USC Trojans",
           "shortName": "USC",
-          "record": "9-3",
+          "record": "9-4",
           "homeAway": "away",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
           "color": "#9d2235",
           "isPlaceholder": false,
-          "score": 17,
+          "score": 24,
           "moneyline": 235,
           "spread": null,
           "pickPct": {
@@ -2011,12 +2011,12 @@
           "abbrev": "MISS",
           "name": "Ole Miss Rebels",
           "shortName": "Ole Miss",
-          "record": "8-4",
+          "record": "9-4",
           "homeAway": "home",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
           "color": "#13294b",
           "isPlaceholder": false,
-          "score": 14,
+          "score": 35,
           "moneyline": -290,
           "spread": null,
           "pickPct": {
@@ -2032,18 +2032,14 @@
       "eventId": "401874431",
       "bowl": "Kinder's Texas Bowl",
       "shortName": "BAY @ MIZ",
-      "date": "2027-01-01T00:30:00.000Z",
+      "date": "2027-01-01T00:36:00.000Z",
       "displayOrder": 37,
-      "status": "scheduled",
-      "statusDetail": "12/31 - 7:30 PM EST",
-      "liveHomeWinPct": null,
+      "status": "live",
+      "statusDetail": "13:47 - 4th",
+      "liveHomeWinPct": 0.8489,
       "winnerOutcomeId": null,
-      "lockedForPicks": false,
-      "line": {
-        "provider": "DraftKings",
-        "details": "MIZ -3.5",
-        "overUnder": 46.5
-      },
+      "lockedForPicks": true,
+      "line": null,
       "teams": [
         {
           "outcomeId": "fcef5171-f1d0-11f1-afa2-c76bb6e63850",
@@ -2056,13 +2052,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
           "color": "#154734",
           "isPlaceholder": false,
-          "score": 0,
-          "moneyline": 145,
-          "spread": 3.5,
+          "score": 22,
+          "moneyline": 140,
+          "spread": null,
           "pickPct": {
-            "confidence": 0.0954,
-            "spread": 0.3451,
-            "standard": 0.093
+            "confidence": 0.0963,
+            "spread": 0.3467,
+            "standard": 0.0934
           }
         },
         {
@@ -2076,13 +2072,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
           "color": "#f1b82d",
           "isPlaceholder": false,
-          "score": 0,
-          "moneyline": -175,
-          "spread": -3.5,
+          "score": 30,
+          "moneyline": -166,
+          "spread": null,
           "pickPct": {
-            "standard": 0.907,
-            "confidence": 0.9046,
-            "spread": 0.6549
+            "standard": 0.9066,
+            "confidence": 0.9037,
+            "spread": 0.6533
           }
         }
       ]
@@ -2120,9 +2116,9 @@
           "moneyline": 310,
           "spread": 10.5,
           "pickPct": {
-            "confidence": 0.1532,
-            "spread": 0.252,
-            "standard": 0.1719
+            "confidence": 0.1531,
+            "spread": 0.255,
+            "standard": 0.1721
           }
         },
         {
@@ -2140,9 +2136,9 @@
           "moneyline": -395,
           "spread": -10.5,
           "pickPct": {
-            "confidence": 0.8468,
-            "spread": 0.748,
-            "standard": 0.8281
+            "confidence": 0.8469,
+            "spread": 0.745,
+            "standard": 0.8279
           }
         }
       ]
@@ -2180,9 +2176,9 @@
           "moneyline": 600,
           "spread": 17.5,
           "pickPct": {
-            "spread": 0.1588,
-            "confidence": 0.0548,
-            "standard": 0.0561
+            "spread": 0.1627,
+            "confidence": 0.0545,
+            "standard": 0.0562
           }
         },
         {
@@ -2200,9 +2196,9 @@
           "moneyline": -900,
           "spread": -17.5,
           "pickPct": {
-            "standard": 0.9439,
-            "confidence": 0.9452,
-            "spread": 0.8412
+            "standard": 0.9438,
+            "confidence": 0.9455,
+            "spread": 0.8373
           }
         }
       ]
@@ -2240,9 +2236,9 @@
           "moneyline": -175,
           "spread": -3.5,
           "pickPct": {
-            "confidence": 0.5444,
+            "confidence": 0.5461,
             "spread": 0.455,
-            "standard": 0.4648
+            "standard": 0.4658
           }
         },
         {
@@ -2260,9 +2256,9 @@
           "moneyline": 145,
           "spread": 3.5,
           "pickPct": {
-            "confidence": 0.4556,
+            "confidence": 0.4539,
             "spread": 0.545,
-            "standard": 0.5352
+            "standard": 0.5342
           }
         }
       ]
@@ -2300,9 +2296,9 @@
           "moneyline": -135,
           "spread": -2.5,
           "pickPct": {
-            "confidence": 0.8485,
-            "spread": 0.6994,
-            "standard": 0.8283
+            "confidence": 0.8482,
+            "spread": 0.699,
+            "standard": 0.828
           }
         },
         {
@@ -2320,9 +2316,9 @@
           "moneyline": 114,
           "spread": 2.5,
           "pickPct": {
-            "spread": 0.3006,
-            "confidence": 0.1515,
-            "standard": 0.1717
+            "spread": 0.301,
+            "confidence": 0.1518,
+            "standard": 0.172
           }
         }
       ]
@@ -2342,7 +2338,7 @@
       "line": {
         "provider": "DraftKings",
         "details": "MEM -10.5",
-        "overUnder": 55.5
+        "overUnder": 54.5
       },
       "teams": [
         {
@@ -2360,9 +2356,9 @@
           "moneyline": -425,
           "spread": -10.5,
           "pickPct": {
-            "spread": 0.5925,
-            "confidence": 0.4703,
-            "standard": 0.3952
+            "spread": 0.5929,
+            "confidence": 0.4718,
+            "standard": 0.3961
           }
         },
         {
@@ -2380,9 +2376,9 @@
           "moneyline": 330,
           "spread": 10.5,
           "pickPct": {
-            "confidence": 0.5297,
-            "spread": 0.4075,
-            "standard": 0.6048
+            "confidence": 0.5282,
+            "spread": 0.4071,
+            "standard": 0.6039
           }
         }
       ]
@@ -2420,8 +2416,8 @@
           "moneyline": 310,
           "spread": 10,
           "pickPct": {
-            "standard": 0.0625,
-            "confidence": 0.0525,
+            "standard": 0.0626,
+            "confidence": 0.0524,
             "spread": 0.3125
           }
         },
@@ -2440,9 +2436,9 @@
           "moneyline": -395,
           "spread": -10,
           "pickPct": {
-            "confidence": 0.9475,
+            "confidence": 0.9476,
             "spread": 0.6875,
-            "standard": 0.9375
+            "standard": 0.9374
           }
         }
       ]
@@ -2480,8 +2476,8 @@
           "moneyline": 225,
           "spread": 7,
           "pickPct": {
-            "spread": 0.2355,
-            "confidence": 0.093,
+            "spread": 0.2357,
+            "confidence": 0.0929,
             "standard": 0.1121
           }
         },
@@ -2500,8 +2496,8 @@
           "moneyline": -278,
           "spread": -7,
           "pickPct": {
-            "spread": 0.7645,
-            "confidence": 0.907,
+            "spread": 0.7643,
+            "confidence": 0.9071,
             "standard": 0.8879
           }
         }
@@ -2538,7 +2534,7 @@
           "pickPct": {
             "confidence": 0.1599,
             "spread": 0.1585,
-            "standard": 0.1253
+            "standard": 0.1252
           }
         },
         {
@@ -2558,7 +2554,7 @@
           "pickPct": {
             "spread": 0.8415,
             "confidence": 0.8401,
-            "standard": 0.8747
+            "standard": 0.8748
           }
         }
       ]
@@ -2592,8 +2588,8 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.3116,
-            "spread": 0.3708,
+            "confidence": 0.3115,
+            "spread": 0.3705,
             "standard": 0.3001
           }
         },
@@ -2612,8 +2608,8 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.6884,
-            "spread": 0.6292,
+            "confidence": 0.6885,
+            "spread": 0.6295,
             "standard": 0.6999
           }
         }
@@ -2648,9 +2644,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.2149,
-            "spread": 0.2463,
-            "standard": 0.6377
+            "confidence": 0.2148,
+            "spread": 0.2464,
+            "standard": 0.6376
           }
         },
         {
@@ -2668,9 +2664,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.7851,
-            "spread": 0.7537,
-            "standard": 0.3623
+            "confidence": 0.7852,
+            "spread": 0.7536,
+            "standard": 0.3624
           }
         }
       ]
@@ -2683,690 +2679,9 @@
       "member": "danwoodworth.dw",
       "scoringFormat": "standard",
       "points": 240,
-      "maxPoints": 360,
-      "rank": 28672,
-      "wins": 24,
-      "losses": 11,
-      "eliminated": false,
-      "tiebreak": [],
-      "picks": [
-        {
-          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        }
-      ]
-    },
-    {
-      "id": "362b5370-f67d-11f1-88a2-cbc4561fead0",
-      "name": "Linda ",
-      "member": "linnieforfrost",
-      "scoringFormat": "standard",
-      "points": 240,
-      "maxPoints": 360,
-      "rank": 28672,
-      "wins": 24,
-      "losses": 10,
-      "eliminated": false,
-      "tiebreak": [],
-      "picks": [
-        {
-          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        }
-      ]
-    },
-    {
-      "id": "001f9ce0-f67e-11f1-88a2-cbc4561fead0",
-      "name": "Josh’s Picks R Gr8",
-      "member": "espnfan37541967",
-      "scoringFormat": "standard",
-      "points": 240,
-      "maxPoints": 360,
-      "rank": 28672,
-      "wins": 24,
-      "losses": 10,
-      "eliminated": false,
-      "tiebreak": [],
-      "picks": [
-        {
-          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        }
-      ]
-    },
-    {
-      "id": "bb4a2860-f5d3-11f1-b611-3d8be6e35a99",
-      "name": "Alex's 1st Entry",
-      "member": "Dostal21",
-      "scoringFormat": "standard",
-      "points": 230,
       "maxPoints": 350,
-      "rank": 58727,
-      "wins": 23,
+      "rank": 39054,
+      "wins": 24,
       "losses": 12,
       "eliminated": false,
       "tiebreak": [],
@@ -3586,6 +2901,711 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        }
+      ]
+    },
+    {
+      "id": "362b5370-f67d-11f1-88a2-cbc4561fead0",
+      "name": "Linda ",
+      "member": "linnieforfrost",
+      "scoringFormat": "standard",
+      "points": 240,
+      "maxPoints": 350,
+      "rank": 39054,
+      "wins": 24,
+      "losses": 11,
+      "eliminated": false,
+      "tiebreak": [],
+      "picks": [
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        }
+      ]
+    },
+    {
+      "id": "001f9ce0-f67e-11f1-88a2-cbc4561fead0",
+      "name": "Josh’s Picks R Gr8",
+      "member": "espnfan37541967",
+      "scoringFormat": "standard",
+      "points": 240,
+      "maxPoints": 350,
+      "rank": 39054,
+      "wins": 24,
+      "losses": 11,
+      "eliminated": false,
+      "tiebreak": [],
+      "picks": [
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        }
+      ]
+    },
+    {
+      "id": "bb4a2860-f5d3-11f1-b611-3d8be6e35a99",
+      "name": "Alex's 1st Entry",
+      "member": "Dostal21",
+      "scoringFormat": "standard",
+      "points": 230,
+      "maxPoints": 340,
+      "rank": 73876,
+      "wins": 23,
+      "losses": 13,
+      "eliminated": false,
+      "tiebreak": [],
+      "picks": [
+        {
+          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -3594,10 +3614,10 @@
       "name": "Grandpa Steve",
       "member": "Grandpa Steve - GBR",
       "scoringFormat": "standard",
-      "points": 210,
+      "points": 220,
       "maxPoints": 330,
-      "rank": 160660,
-      "wins": 21,
+      "rank": 121849,
+      "wins": 22,
       "losses": 14,
       "eliminated": false,
       "tiebreak": null,
@@ -3817,234 +3837,9 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
-        }
-      ]
-    },
-    {
-      "id": "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
-      "name": "Lucky LJ",
-      "member": "luckylj",
-      "scoringFormat": "standard",
-      "points": 200,
-      "maxPoints": 320,
-      "rank": 236257,
-      "wins": 20,
-      "losses": 15,
-      "eliminated": false,
-      "tiebreak": [],
-      "picks": [
-        {
-          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
         },
         {
-          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
           "outcomeId": null,
           "confidence": null,
           "result": null
@@ -4056,10 +3851,10 @@
       "name": "Todd's 1st Entry",
       "member": "Todderz",
       "scoringFormat": "standard",
-      "points": 200,
+      "points": 210,
       "maxPoints": 320,
-      "rank": 236257,
-      "wins": 20,
+      "rank": 184391,
+      "wins": 21,
       "losses": 15,
       "eliminated": false,
       "tiebreak": [],
@@ -4276,6 +4071,249 @@
         },
         {
           "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        }
+      ]
+    },
+    {
+      "id": "20f4eaf0-f5df-11f1-b611-3d8be6e35a99",
+      "name": "Lucky LJ",
+      "member": "luckylj",
+      "scoringFormat": "standard",
+      "points": 200,
+      "maxPoints": 310,
+      "rank": 258536,
+      "wins": 20,
+      "losses": 16,
+      "eliminated": false,
+      "tiebreak": [],
+      "picks": [
+        {
+          "gameId": "b5a26fe0-f1cc-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
           "outcomeId": null,
           "confidence": null,
           "result": null
@@ -4288,10 +4326,10 @@
       "member": "Dostal21",
       "scoringFormat": "standard",
       "points": 130,
-      "maxPoints": 250,
-      "rank": 411831,
+      "maxPoints": 240,
+      "rank": 413005,
       "wins": 13,
-      "losses": 21,
+      "losses": 22,
       "eliminated": false,
       "tiebreak": [],
       "picks": [
@@ -4504,6 +4542,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4513,10 +4557,10 @@
       "member": "Dostal21",
       "scoringFormat": "standard",
       "points": 110,
-      "maxPoints": 230,
-      "rank": 416579,
+      "maxPoints": 220,
+      "rank": 417029,
       "wins": 11,
-      "losses": 24,
+      "losses": 25,
       "eliminated": false,
       "tiebreak": [],
       "picks": [
@@ -4735,6 +4779,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4744,8 +4794,8 @@
       "member": "luckylj",
       "scoringFormat": "standard",
       "points": 0,
-      "maxPoints": 110,
-      "rank": 440376,
+      "maxPoints": 100,
+      "rank": 440719,
       "wins": 0,
       "losses": 0,
       "eliminated": false,
