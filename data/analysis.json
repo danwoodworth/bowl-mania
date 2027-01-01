@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T11:39:40.564Z",
-  "dataFetchedAt": "2027-01-01T11:39:38.917Z",
+  "generatedAt": "2027-01-01T19:03:34.344Z",
+  "dataFetchedAt": "2027-01-01T19:03:32.803Z",
   "method": "exact",
   "outcomesConsidered": 1024,
   "gamesRemaining": 10,
@@ -28,11 +28,11 @@
     "Bennett: we compute max 0, ESPN says 230. (Try playoffPicks=\"slot\"?)",
     "Libby: we compute 0 pts, ESPN says 120.",
     "Libby: we compute max 0, ESPN says 220. (Try playoffPicks=\"slot\"?)",
-    "Laurie's 2nd Entry: we compute max 0, ESPN says 100. (Try playoffPicks=\"slot\"?)"
+    "Laurie's 2nd Entry: we compute max 0, ESPN says 90. (Try playoffPicks=\"slot\"?)"
   ],
   "tiebreak": {
     "gameId": "277202a0-f1d4-11f1-a618-ab362c108947",
-    "mean": 46.785714285714285,
+    "mean": 47.666666666666664,
     "actual": null
   },
   "teams": {
@@ -2066,25 +2066,25 @@
       "id": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
       "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
       "shortName": "IOWA @ ND",
-      "date": "2027-01-01T17:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "1/1 - 12:00 PM EST",
-      "probSource": "moneyline",
+      "date": "2027-01-01T17:10:00.000Z",
+      "status": "live",
+      "statusDetail": "Halftime",
+      "probSource": "live",
       "winner": null,
       "teams": [
         {
           "key": "2294",
           "label": "IOWA",
-          "score": 0,
-          "winProb": 0.234,
-          "lineProb": 0.234
+          "score": 14,
+          "winProb": 0.147,
+          "lineProb": null
         },
         {
           "key": "87",
           "label": "ND",
-          "score": 0,
-          "winProb": 0.766,
-          "lineProb": 0.766
+          "score": 21,
+          "winProb": 0.853,
+          "lineProb": null
         }
       ],
       "picks": {
@@ -2114,53 +2114,15 @@
           "key": "252",
           "label": "BYU",
           "score": 0,
-          "winProb": 0.137,
-          "lineProb": 0.137
+          "winProb": 0.128,
+          "lineProb": 0.128
         },
         {
           "key": "61",
           "label": "UGA",
           "score": 0,
-          "winProb": 0.863,
-          "lineProb": 0.863
-        }
-      ],
-      "picks": {
-        "375808f0-f593-11f1-b280-c394694a987c": null,
-        "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
-        "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
-        "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
-        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
-        "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
-        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
-        "dd876d90-f676-11f1-8492-3d4f75a4a4fc": null,
-        "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
-        "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
-      }
-    },
-    {
-      "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-      "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
-      "shortName": "TEX @ WAKE",
-      "date": "2027-01-02T01:00:00.000Z",
-      "status": "scheduled",
-      "statusDetail": "1/1 - 8:00 PM EST",
-      "probSource": "moneyline",
-      "winner": null,
-      "teams": [
-        {
-          "key": "251",
-          "label": "TEX",
-          "score": 0,
-          "winProb": 0.609,
-          "lineProb": 0.609
-        },
-        {
-          "key": "154",
-          "label": "WAKE",
-          "score": 0,
-          "winProb": 0.391,
-          "lineProb": 0.391
+          "winProb": 0.872,
+          "lineProb": 0.872
         }
       ],
       "picks": {
@@ -2190,15 +2152,15 @@
           "key": "201",
           "label": "OU",
           "score": 0,
-          "winProb": 0.551,
-          "lineProb": 0.551
+          "winProb": 0.543,
+          "lineProb": 0.543
         },
         {
           "key": "275",
           "label": "WIS",
           "score": 0,
-          "winProb": 0.449,
-          "lineProb": 0.449
+          "winProb": 0.457,
+          "lineProb": 0.457
         }
       ],
       "picks": {
@@ -2228,15 +2190,53 @@
           "key": "235",
           "label": "MEM",
           "score": 0,
-          "winProb": 0.777,
-          "lineProb": 0.777
+          "winProb": 0.782,
+          "lineProb": 0.782
         },
         {
           "key": "2348",
           "label": "LT",
           "score": 0,
-          "winProb": 0.223,
-          "lineProb": 0.223
+          "winProb": 0.218,
+          "lineProb": 0.218
+        }
+      ],
+      "picks": {
+        "375808f0-f593-11f1-b280-c394694a987c": null,
+        "362b5370-f67d-11f1-88a2-cbc4561fead0": null,
+        "001f9ce0-f67e-11f1-88a2-cbc4561fead0": null,
+        "bb4a2860-f5d3-11f1-b611-3d8be6e35a99": null,
+        "c1ddd5d0-f56c-11f1-a17c-2bbbf58149aa": null,
+        "c670c990-f3fa-11f1-b096-e922e1ddc817": null,
+        "20f4eaf0-f5df-11f1-b611-3d8be6e35a99": null,
+        "dd876d90-f676-11f1-8492-3d4f75a4a4fc": null,
+        "14b50490-f5d6-11f1-8492-3d4f75a4a4fc": null,
+        "358a0d30-f637-11f1-a17c-2bbbf58149aa": null
+      }
+    },
+    {
+      "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+      "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+      "shortName": "TEX @ WAKE",
+      "date": "2027-01-02T21:00:00.000Z",
+      "status": "scheduled",
+      "statusDetail": "1/2 - 4:00 PM EST",
+      "probSource": "moneyline",
+      "winner": null,
+      "teams": [
+        {
+          "key": "251",
+          "label": "TEX",
+          "score": 0,
+          "winProb": 0.6,
+          "lineProb": 0.6
+        },
+        {
+          "key": "154",
+          "label": "WAKE",
+          "score": 0,
+          "winProb": 0.4,
+          "lineProb": 0.4
         }
       ],
       "picks": {
@@ -2684,17 +2684,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -2965,17 +2965,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -3246,17 +3246,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -3527,17 +3527,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -3808,17 +3808,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -4089,17 +4089,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -4370,17 +4370,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -4651,17 +4651,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -4932,17 +4932,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },
@@ -5213,17 +5213,17 @@
           "result": "none"
         },
         {
-          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-          "team": null,
-          "result": "none"
-        },
-        {
           "gameId": "f06edea0-f1d2-11f1-b291-cf9a77883fca",
           "team": null,
           "result": "none"
         },
         {
           "gameId": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+          "team": null,
+          "result": "none"
+        },
+        {
+          "gameId": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
           "team": null,
           "result": "none"
         },

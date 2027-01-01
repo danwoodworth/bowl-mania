@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T11:39:38.917Z",
+  "fetchedAt": "2027-01-01T19:03:32.803Z",
   "season": 2026,
   "challengeKey": "college-football-bowl-mania-2026",
   "lockDate": "2026-12-12T17:04:00.000Z",
@@ -2088,18 +2088,14 @@
       "eventId": "401874320",
       "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
       "shortName": "IOWA @ ND",
-      "date": "2027-01-01T17:00:00.000Z",
+      "date": "2027-01-01T17:10:00.000Z",
       "displayOrder": 38,
-      "status": "scheduled",
-      "statusDetail": "1/1 - 12:00 PM EST",
-      "liveHomeWinPct": null,
+      "status": "live",
+      "statusDetail": "Halftime",
+      "liveHomeWinPct": 0.8528,
       "winnerOutcomeId": null,
-      "lockedForPicks": false,
-      "line": {
-        "provider": "DraftKings",
-        "details": "ND -10.5",
-        "overUnder": 44.5
-      },
+      "lockedForPicks": true,
+      "line": null,
       "teams": [
         {
           "outcomeId": "35116f71-f1d1-11f1-afa2-c76bb6e63850",
@@ -2112,13 +2108,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
           "color": "#231f20",
           "isPlaceholder": false,
-          "score": 0,
-          "moneyline": 310,
-          "spread": 10.5,
+          "score": 14,
+          "moneyline": 340,
+          "spread": null,
           "pickPct": {
-            "confidence": 0.1528,
-            "spread": 0.2585,
-            "standard": 0.1723
+            "confidence": 0.1527,
+            "spread": 0.2655,
+            "standard": 0.1731
           }
         },
         {
@@ -2132,13 +2128,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
           "color": "#062340",
           "isPlaceholder": false,
-          "score": 0,
-          "moneyline": -395,
-          "spread": -10.5,
+          "score": 21,
+          "moneyline": -440,
+          "spread": null,
           "pickPct": {
-            "confidence": 0.8472,
-            "spread": 0.7415,
-            "standard": 0.8277
+            "confidence": 0.8473,
+            "spread": 0.7345,
+            "standard": 0.8269
           }
         }
       ]
@@ -2156,7 +2152,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "UGA -17.5",
         "overUnder": 49.5
       },
@@ -2173,12 +2169,12 @@
           "color": "#0047ba",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 600,
+          "moneyline": 650,
           "spread": 17.5,
           "pickPct": {
-            "spread": 0.1668,
-            "confidence": 0.0542,
-            "standard": 0.0564
+            "spread": 0.178,
+            "confidence": 0.053,
+            "standard": 0.0569
           }
         },
         {
@@ -2193,72 +2189,12 @@
           "color": "#ba0c2f",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -900,
+          "moneyline": -1000,
           "spread": -17.5,
           "pickPct": {
-            "standard": 0.9436,
-            "confidence": 0.9458,
-            "spread": 0.8332
-          }
-        }
-      ]
-    },
-    {
-      "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
-      "eventId": "401874321",
-      "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
-      "shortName": "TEX @ WAKE",
-      "date": "2027-01-02T01:00:00.000Z",
-      "displayOrder": 40,
-      "status": "scheduled",
-      "statusDetail": "1/1 - 8:00 PM EST",
-      "liveHomeWinPct": null,
-      "winnerOutcomeId": null,
-      "lockedForPicks": false,
-      "line": {
-        "provider": "DraftKings",
-        "details": "TEX -3.5",
-        "overUnder": 43.5
-      },
-      "teams": [
-        {
-          "outcomeId": "ce032ed1-f1d1-11f1-912a-fb16f022341b",
-          "teamId": "251",
-          "abbrev": "TEX",
-          "name": "Texas Longhorns",
-          "shortName": "Texas",
-          "record": "11-3",
-          "homeAway": "away",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-          "color": "#af5c37",
-          "isPlaceholder": false,
-          "score": 0,
-          "moneyline": -175,
-          "spread": -3.5,
-          "pickPct": {
-            "confidence": 0.5472,
-            "spread": 0.4555,
-            "standard": 0.4666
-          }
-        },
-        {
-          "outcomeId": "ce032ed2-f1d1-11f1-912a-fb16f022341b",
-          "teamId": "154",
-          "abbrev": "WAKE",
-          "name": "Wake Forest Demon Deacons",
-          "shortName": "Wake Forest",
-          "record": "12-1",
-          "homeAway": "home",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-          "color": "#2c2a29",
-          "isPlaceholder": false,
-          "score": 0,
-          "moneyline": 145,
-          "spread": 3.5,
-          "pickPct": {
-            "confidence": 0.4528,
-            "spread": 0.5445,
-            "standard": 0.5334
+            "standard": 0.9431,
+            "confidence": 0.947,
+            "spread": 0.822
           }
         }
       ]
@@ -2276,9 +2212,9 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "DraftKings",
-        "details": "OU -2.5",
-        "overUnder": 38.5
+        "provider": "Draft Kings",
+        "details": "OU -1.5",
+        "overUnder": 37.5
       },
       "teams": [
         {
@@ -2293,12 +2229,12 @@
           "color": "#990000",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -135,
-          "spread": -2.5,
+          "moneyline": -130,
+          "spread": -1.5,
           "pickPct": {
-            "confidence": 0.8478,
-            "spread": 0.6982,
-            "standard": 0.8278
+            "confidence": 0.8461,
+            "spread": 0.6962,
+            "standard": 0.8272
           }
         },
         {
@@ -2313,12 +2249,12 @@
           "color": "#a00000",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 114,
-          "spread": 2.5,
+          "moneyline": 110,
+          "spread": 1.5,
           "pickPct": {
-            "spread": 0.3018,
-            "confidence": 0.1522,
-            "standard": 0.1722
+            "spread": 0.3038,
+            "confidence": 0.1539,
+            "standard": 0.1728
           }
         }
       ]
@@ -2336,8 +2272,8 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "DraftKings",
-        "details": "MEM -10.5",
+        "provider": "Draft Kings",
+        "details": "MEM -11.5",
         "overUnder": 54.5
       },
       "teams": [
@@ -2353,12 +2289,12 @@
           "color": "#004991",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -425,
-          "spread": -10.5,
+          "moneyline": -440,
+          "spread": -11.5,
           "pickPct": {
-            "spread": 0.5934,
-            "confidence": 0.4736,
-            "standard": 0.3968
+            "spread": 0.5948,
+            "confidence": 0.4773,
+            "standard": 0.3982
           }
         },
         {
@@ -2373,12 +2309,72 @@
           "color": "#003087",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 330,
-          "spread": 10.5,
+          "moneyline": 340,
+          "spread": 11.5,
           "pickPct": {
-            "confidence": 0.5264,
-            "spread": 0.4066,
-            "standard": 0.6032
+            "confidence": 0.5227,
+            "spread": 0.4052,
+            "standard": 0.6018
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce032ed0-f1d1-11f1-912a-fb16f022341b",
+      "eventId": "401874321",
+      "bowl": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+      "shortName": "TEX @ WAKE",
+      "date": "2027-01-02T21:00:00.000Z",
+      "displayOrder": 40,
+      "status": "scheduled",
+      "statusDetail": "1/2 - 4:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "Draft Kings",
+        "details": "TEX -3.5",
+        "overUnder": 47.5
+      },
+      "teams": [
+        {
+          "outcomeId": "ce032ed1-f1d1-11f1-912a-fb16f022341b",
+          "teamId": "251",
+          "abbrev": "TEX",
+          "name": "Texas Longhorns",
+          "shortName": "Texas",
+          "record": "11-3",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+          "color": "#af5c37",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -166,
+          "spread": -3.5,
+          "pickPct": {
+            "confidence": 0.5501,
+            "spread": 0.4565,
+            "standard": 0.4683
+          }
+        },
+        {
+          "outcomeId": "ce032ed2-f1d1-11f1-912a-fb16f022341b",
+          "teamId": "154",
+          "abbrev": "WAKE",
+          "name": "Wake Forest Demon Deacons",
+          "shortName": "Wake Forest",
+          "record": "12-1",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+          "color": "#2c2a29",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 140,
+          "spread": 3.5,
+          "pickPct": {
+            "confidence": 0.4499,
+            "spread": 0.5435,
+            "standard": 0.5317
           }
         }
       ]
@@ -2396,7 +2392,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "NDSU -10",
         "overUnder": 44.5
       },
@@ -2418,7 +2414,7 @@
           "pickPct": {
             "standard": 0.0626,
             "confidence": 0.0524,
-            "spread": 0.3126
+            "spread": 0.3129
           }
         },
         {
@@ -2437,7 +2433,7 @@
           "spread": -10,
           "pickPct": {
             "confidence": 0.9476,
-            "spread": 0.6874,
+            "spread": 0.6871,
             "standard": 0.9374
           }
         }
@@ -2456,7 +2452,7 @@
       "winnerOutcomeId": null,
       "lockedForPicks": false,
       "line": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "details": "LSU -7",
         "overUnder": 52.5
       },
@@ -2476,9 +2472,9 @@
           "moneyline": 225,
           "spread": 7,
           "pickPct": {
-            "spread": 0.2357,
-            "confidence": 0.0931,
-            "standard": 0.1122
+            "spread": 0.2361,
+            "confidence": 0.0933,
+            "standard": 0.1123
           }
         },
         {
@@ -2496,9 +2492,9 @@
           "moneyline": -278,
           "spread": -7,
           "pickPct": {
-            "spread": 0.7643,
-            "confidence": 0.9069,
-            "standard": 0.8878
+            "spread": 0.7639,
+            "confidence": 0.9067,
+            "standard": 0.8877
           }
         }
       ]
@@ -2532,8 +2528,8 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.1597,
-            "spread": 0.1584,
+            "confidence": 0.1593,
+            "spread": 0.1583,
             "standard": 0.1252
           }
         },
@@ -2552,8 +2548,8 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "spread": 0.8416,
-            "confidence": 0.8403,
+            "spread": 0.8417,
+            "confidence": 0.8407,
             "standard": 0.8748
           }
         }
@@ -2589,7 +2585,7 @@
           "spread": null,
           "pickPct": {
             "confidence": 0.3113,
-            "spread": 0.3704,
+            "spread": 0.3703,
             "standard": 0.3001
           }
         },
@@ -2609,7 +2605,7 @@
           "spread": null,
           "pickPct": {
             "confidence": 0.6887,
-            "spread": 0.6296,
+            "spread": 0.6297,
             "standard": 0.6999
           }
         }
@@ -2645,7 +2641,7 @@
           "spread": null,
           "pickPct": {
             "confidence": 0.2148,
-            "spread": 0.2463,
+            "spread": 0.2464,
             "standard": 0.6375
           }
         },
@@ -2665,7 +2661,7 @@
           "spread": null,
           "pickPct": {
             "confidence": 0.7852,
-            "spread": 0.7537,
+            "spread": 0.7536,
             "standard": 0.3625
           }
         }
@@ -2907,6 +2903,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -3138,6 +3140,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -3366,6 +3374,12 @@
         },
         {
           "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
           "outcomeId": null,
           "confidence": null,
           "result": null
@@ -3606,6 +3620,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -3840,6 +3860,12 @@
         },
         {
           "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
           "outcomeId": null,
           "confidence": null,
           "result": null
@@ -4080,6 +4106,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4317,6 +4349,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4545,6 +4583,12 @@
         },
         {
           "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
           "outcomeId": null,
           "confidence": null,
           "result": null
@@ -4785,6 +4829,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4794,7 +4844,7 @@
       "member": "luckylj",
       "scoringFormat": "standard",
       "points": 0,
-      "maxPoints": 100,
+      "maxPoints": 90,
       "rank": 441208,
       "wins": 0,
       "losses": 0,
