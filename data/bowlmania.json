@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T19:03:32.803Z",
+  "fetchedAt": "2027-01-02T00:43:37.584Z",
   "season": 2026,
   "challengeKey": "college-football-bowl-mania-2026",
   "lockDate": "2026-12-12T17:04:00.000Z",
@@ -2090,10 +2090,10 @@
       "shortName": "IOWA @ ND",
       "date": "2027-01-01T17:10:00.000Z",
       "displayOrder": 38,
-      "status": "live",
-      "statusDetail": "Halftime",
-      "liveHomeWinPct": 0.8528,
-      "winnerOutcomeId": null,
+      "status": "final",
+      "statusDetail": "Final",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": "35116f72-f1d1-11f1-afa2-c76bb6e63850",
       "lockedForPicks": true,
       "line": null,
       "teams": [
@@ -2103,12 +2103,12 @@
           "abbrev": "IOWA",
           "name": "Iowa Hawkeyes",
           "shortName": "Iowa",
-          "record": "11-2",
+          "record": "11-3",
           "homeAway": "away",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
           "color": "#231f20",
           "isPlaceholder": false,
-          "score": 14,
+          "score": 21,
           "moneyline": 340,
           "spread": null,
           "pickPct": {
@@ -2123,12 +2123,12 @@
           "abbrev": "ND",
           "name": "Notre Dame Fighting Irish",
           "shortName": "Notre Dame",
-          "record": "11-1",
+          "record": "12-1",
           "homeAway": "home",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
           "color": "#062340",
           "isPlaceholder": false,
-          "score": 21,
+          "score": 34,
           "moneyline": -440,
           "spread": null,
           "pickPct": {
@@ -2146,16 +2146,12 @@
       "shortName": "BYU @ UGA",
       "date": "2027-01-01T21:00:00.000Z",
       "displayOrder": 39,
-      "status": "scheduled",
-      "statusDetail": "1/1 - 4:00 PM EST",
+      "status": "final",
+      "statusDetail": "Final",
       "liveHomeWinPct": null,
-      "winnerOutcomeId": null,
-      "lockedForPicks": false,
-      "line": {
-        "provider": "Draft Kings",
-        "details": "UGA -17.5",
-        "overUnder": 49.5
-      },
+      "winnerOutcomeId": "89c194a2-f1d1-11f1-b291-cf9a77883fca",
+      "lockedForPicks": true,
+      "line": null,
       "teams": [
         {
           "outcomeId": "89c194a1-f1d1-11f1-b291-cf9a77883fca",
@@ -2163,18 +2159,18 @@
           "abbrev": "BYU",
           "name": "BYU Cougars",
           "shortName": "BYU",
-          "record": "11-2",
+          "record": "11-3",
           "homeAway": "away",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
           "color": "#0047ba",
           "isPlaceholder": false,
-          "score": 0,
-          "moneyline": 650,
-          "spread": 17.5,
+          "score": 15,
+          "moneyline": 700,
+          "spread": null,
           "pickPct": {
-            "spread": 0.178,
-            "confidence": 0.053,
-            "standard": 0.0569
+            "spread": 0.1797,
+            "confidence": 0.0539,
+            "standard": 0.0575
           }
         },
         {
@@ -2183,18 +2179,18 @@
           "abbrev": "UGA",
           "name": "Georgia Bulldogs",
           "shortName": "Georgia",
-          "record": "12-1",
+          "record": "13-1",
           "homeAway": "home",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
           "color": "#ba0c2f",
           "isPlaceholder": false,
-          "score": 0,
-          "moneyline": -1000,
-          "spread": -17.5,
+          "score": 31,
+          "moneyline": -1100,
+          "spread": null,
           "pickPct": {
-            "standard": 0.9431,
-            "confidence": 0.947,
-            "spread": 0.822
+            "standard": 0.9425,
+            "confidence": 0.9461,
+            "spread": 0.8203
           }
         }
       ]
@@ -2214,7 +2210,7 @@
       "line": {
         "provider": "Draft Kings",
         "details": "OU -1.5",
-        "overUnder": 37.5
+        "overUnder": 38.5
       },
       "teams": [
         {
@@ -2229,12 +2225,12 @@
           "color": "#990000",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -130,
+          "moneyline": -125,
           "spread": -1.5,
           "pickPct": {
-            "confidence": 0.8461,
-            "spread": 0.6962,
-            "standard": 0.8272
+            "confidence": 0.8439,
+            "spread": 0.6934,
+            "standard": 0.8266
           }
         },
         {
@@ -2249,72 +2245,12 @@
           "color": "#a00000",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 110,
+          "moneyline": 105,
           "spread": 1.5,
           "pickPct": {
-            "spread": 0.3038,
-            "confidence": 0.1539,
-            "standard": 0.1728
-          }
-        }
-      ]
-    },
-    {
-      "id": "fda4faf0-f1d2-11f1-a618-ab362c108947",
-      "eventId": "401874433",
-      "bowl": "SERVPRO First Responder Bowl",
-      "shortName": "MEM @ LT",
-      "date": "2027-01-02T20:30:00.000Z",
-      "displayOrder": 42,
-      "status": "scheduled",
-      "statusDetail": "1/2 - 3:30 PM EST",
-      "liveHomeWinPct": null,
-      "winnerOutcomeId": null,
-      "lockedForPicks": false,
-      "line": {
-        "provider": "Draft Kings",
-        "details": "MEM -11.5",
-        "overUnder": 54.5
-      },
-      "teams": [
-        {
-          "outcomeId": "fda4faf1-f1d2-11f1-a618-ab362c108947",
-          "teamId": "235",
-          "abbrev": "MEM",
-          "name": "Memphis Tigers",
-          "shortName": "Memphis",
-          "record": "8-4",
-          "homeAway": "away",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-          "color": "#004991",
-          "isPlaceholder": false,
-          "score": 0,
-          "moneyline": -440,
-          "spread": -11.5,
-          "pickPct": {
-            "spread": 0.5948,
-            "confidence": 0.4773,
-            "standard": 0.3982
-          }
-        },
-        {
-          "outcomeId": "fda4faf2-f1d2-11f1-a618-ab362c108947",
-          "teamId": "2348",
-          "abbrev": "LT",
-          "name": "Louisiana Tech Bulldogs",
-          "shortName": "Louisiana Tech",
-          "record": "9-4",
-          "homeAway": "home",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-          "color": "#003087",
-          "isPlaceholder": false,
-          "score": 0,
-          "moneyline": 340,
-          "spread": 11.5,
-          "pickPct": {
-            "confidence": 0.5227,
-            "spread": 0.4052,
-            "standard": 0.6018
+            "spread": 0.3066,
+            "confidence": 0.1561,
+            "standard": 0.1734
           }
         }
       ]
@@ -2333,8 +2269,8 @@
       "lockedForPicks": false,
       "line": {
         "provider": "Draft Kings",
-        "details": "TEX -3.5",
-        "overUnder": 47.5
+        "details": "TEX -3",
+        "overUnder": 49.5
       },
       "teams": [
         {
@@ -2349,12 +2285,12 @@
           "color": "#af5c37",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": -166,
-          "spread": -3.5,
+          "moneyline": -170,
+          "spread": -3,
           "pickPct": {
-            "confidence": 0.5501,
-            "spread": 0.4565,
-            "standard": 0.4683
+            "confidence": 0.5518,
+            "spread": 0.4572,
+            "standard": 0.4693
           }
         },
         {
@@ -2369,12 +2305,72 @@
           "color": "#2c2a29",
           "isPlaceholder": false,
           "score": 0,
-          "moneyline": 140,
-          "spread": 3.5,
+          "moneyline": 142,
+          "spread": 3,
           "pickPct": {
-            "confidence": 0.4499,
-            "spread": 0.5435,
-            "standard": 0.5317
+            "confidence": 0.4482,
+            "spread": 0.5428,
+            "standard": 0.5307
+          }
+        }
+      ]
+    },
+    {
+      "id": "fda4faf0-f1d2-11f1-a618-ab362c108947",
+      "eventId": "401874433",
+      "bowl": "SERVPRO First Responder Bowl",
+      "shortName": "MEM @ LT",
+      "date": "2027-01-02T21:00:00.000Z",
+      "displayOrder": 42,
+      "status": "scheduled",
+      "statusDetail": "1/2 - 4:00 PM EST",
+      "liveHomeWinPct": null,
+      "winnerOutcomeId": null,
+      "lockedForPicks": false,
+      "line": {
+        "provider": "Draft Kings",
+        "details": "MEM -12.5",
+        "overUnder": 54.5
+      },
+      "teams": [
+        {
+          "outcomeId": "fda4faf1-f1d2-11f1-a618-ab362c108947",
+          "teamId": "235",
+          "abbrev": "MEM",
+          "name": "Memphis Tigers",
+          "shortName": "Memphis",
+          "record": "8-4",
+          "homeAway": "away",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+          "color": "#004991",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": -470,
+          "spread": -12.5,
+          "pickPct": {
+            "spread": 0.5967,
+            "confidence": 0.4813,
+            "standard": 0.3998
+          }
+        },
+        {
+          "outcomeId": "fda4faf2-f1d2-11f1-a618-ab362c108947",
+          "teamId": "2348",
+          "abbrev": "LT",
+          "name": "Louisiana Tech Bulldogs",
+          "shortName": "Louisiana Tech",
+          "record": "9-4",
+          "homeAway": "home",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+          "color": "#003087",
+          "isPlaceholder": false,
+          "score": 0,
+          "moneyline": 360,
+          "spread": 12.5,
+          "pickPct": {
+            "confidence": 0.5187,
+            "spread": 0.4033,
+            "standard": 0.6002
           }
         }
       ]
@@ -2394,7 +2390,7 @@
       "line": {
         "provider": "Draft Kings",
         "details": "NDSU -10",
-        "overUnder": 44.5
+        "overUnder": 43.5
       },
       "teams": [
         {
@@ -2414,7 +2410,7 @@
           "pickPct": {
             "standard": 0.0626,
             "confidence": 0.0524,
-            "spread": 0.3129
+            "spread": 0.3135
           }
         },
         {
@@ -2433,7 +2429,7 @@
           "spread": -10,
           "pickPct": {
             "confidence": 0.9476,
-            "spread": 0.6871,
+            "spread": 0.6865,
             "standard": 0.9374
           }
         }
@@ -2454,7 +2450,7 @@
       "line": {
         "provider": "Draft Kings",
         "details": "LSU -7",
-        "overUnder": 52.5
+        "overUnder": 53.5
       },
       "teams": [
         {
@@ -2472,9 +2468,9 @@
           "moneyline": 225,
           "spread": 7,
           "pickPct": {
-            "spread": 0.2361,
+            "spread": 0.2363,
             "confidence": 0.0933,
-            "standard": 0.1123
+            "standard": 0.1124
           }
         },
         {
@@ -2492,9 +2488,9 @@
           "moneyline": -278,
           "spread": -7,
           "pickPct": {
-            "spread": 0.7639,
+            "spread": 0.7637,
             "confidence": 0.9067,
-            "standard": 0.8877
+            "standard": 0.8876
           }
         }
       ]
@@ -2528,14 +2524,14 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.1593,
-            "spread": 0.1583,
-            "standard": 0.1252
+            "confidence": 0.158,
+            "spread": 0.1581,
+            "standard": 0.125
           }
         },
         {
           "outcomeId": "993e33a2-f1d3-11f1-b291-cf9a77883fca",
-          "teamId": null,
+          "teamId": "61",
           "abbrev": "Peach Bowl Winner",
           "name": "Peach Bowl Winner",
           "shortName": "Peach Bowl Winner",
@@ -2548,9 +2544,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "spread": 0.8417,
-            "confidence": 0.8407,
-            "standard": 0.8748
+            "spread": 0.8419,
+            "confidence": 0.842,
+            "standard": 0.875
           }
         }
       ]
@@ -2567,11 +2563,15 @@
       "liveHomeWinPct": null,
       "winnerOutcomeId": null,
       "lockedForPicks": false,
-      "line": null,
+      "line": {
+        "provider": "Draft Kings",
+        "details": "ND -6",
+        "overUnder": 56.5
+      },
       "teams": [
         {
           "outcomeId": "dd74f861-f1d3-11f1-a618-ab362c108947",
-          "teamId": null,
+          "teamId": "87",
           "abbrev": "Cotton Bowl Classic Winner",
           "name": "Cotton Bowl Classic Winner",
           "shortName": "Cotton Bowl Classic Winner",
@@ -2581,12 +2581,12 @@
           "color": "#808080",
           "isPlaceholder": true,
           "score": 0,
-          "moneyline": null,
-          "spread": null,
+          "moneyline": -225,
+          "spread": -6,
           "pickPct": {
-            "confidence": 0.3113,
-            "spread": 0.3703,
-            "standard": 0.3001
+            "confidence": 0.3135,
+            "spread": 0.3705,
+            "standard": 0.3006
           }
         },
         {
@@ -2601,12 +2601,12 @@
           "color": "#808080",
           "isPlaceholder": true,
           "score": 0,
-          "moneyline": null,
-          "spread": null,
+          "moneyline": 185,
+          "spread": 6,
           "pickPct": {
-            "confidence": 0.6887,
-            "spread": 0.6297,
-            "standard": 0.6999
+            "confidence": 0.6865,
+            "spread": 0.6295,
+            "standard": 0.6994
           }
         }
       ]
@@ -2640,9 +2640,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.2148,
+            "confidence": 0.2145,
             "spread": 0.2464,
-            "standard": 0.6375
+            "standard": 0.6368
           }
         },
         {
@@ -2660,9 +2660,9 @@
           "moneyline": null,
           "spread": null,
           "pickPct": {
-            "confidence": 0.7852,
+            "confidence": 0.7855,
             "spread": 0.7536,
-            "standard": 0.3625
+            "standard": 0.3632
           }
         }
       ]
@@ -2674,10 +2674,10 @@
       "name": "Daniel's 1st Entry",
       "member": "danwoodworth.dw",
       "scoringFormat": "standard",
-      "points": 250,
+      "points": 270,
       "maxPoints": 350,
-      "rank": 37262,
-      "wins": 25,
+      "rank": 32849,
+      "wins": 27,
       "losses": 12,
       "eliminated": false,
       "tiebreak": [],
@@ -2909,6 +2909,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -2917,10 +2923,10 @@
       "name": "Linda ",
       "member": "linnieforfrost",
       "scoringFormat": "standard",
-      "points": 250,
+      "points": 270,
       "maxPoints": 350,
-      "rank": 37262,
-      "wins": 25,
+      "rank": 32849,
+      "wins": 27,
       "losses": 11,
       "eliminated": false,
       "tiebreak": [],
@@ -3146,240 +3152,9 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
-        }
-      ]
-    },
-    {
-      "id": "001f9ce0-f67e-11f1-88a2-cbc4561fead0",
-      "name": "Josh’s Picks R Gr8",
-      "member": "espnfan37541967",
-      "scoringFormat": "standard",
-      "points": 250,
-      "maxPoints": 350,
-      "rank": 37262,
-      "wins": 25,
-      "losses": 11,
-      "eliminated": false,
-      "tiebreak": [],
-      "picks": [
-        {
-          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
         },
         {
-          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
-          "outcomeId": null,
-          "confidence": null,
-          "result": null
-        },
-        {
-          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
           "outcomeId": null,
           "confidence": null,
           "result": null
@@ -3391,10 +3166,10 @@
       "name": "Alex's 1st Entry",
       "member": "Dostal21",
       "scoringFormat": "standard",
-      "points": 240,
+      "points": 260,
       "maxPoints": 340,
-      "rank": 71063,
-      "wins": 24,
+      "rank": 60589,
+      "wins": 26,
       "losses": 13,
       "eliminated": false,
       "tiebreak": [],
@@ -3626,6 +3401,255 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        }
+      ]
+    },
+    {
+      "id": "001f9ce0-f67e-11f1-88a2-cbc4561fead0",
+      "name": "Josh’s Picks R Gr8",
+      "member": "espnfan37541967",
+      "scoringFormat": "standard",
+      "points": 250,
+      "maxPoints": 330,
+      "rank": 103358,
+      "wins": 25,
+      "losses": 13,
+      "eliminated": false,
+      "tiebreak": [],
+      "picks": [
+        {
+          "gameId": "d4d9ec30-f1cc-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0523fbb0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "347c3120-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "4b3db140-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "677b7590-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "918a84c0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a5ec42f0-f1cd-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c5be9fb0-f1cd-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e1730fc0-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "f6942650-f1cd-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1061fc10-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "23633fe0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "3c156c70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "5de98ca0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "711562e0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "8c2862d0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "a7deceb0-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "bd948420-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ce964e70-f1ce-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "e15ad760-f1ce-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "0901e740-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "1b059130-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "2fac95c0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "45228310-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "54ccfac0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "63f98fe0-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "761332d0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "88dcebe0-f1cf-11f1-a618-ab362c108947",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "9d7c9d70-f1cf-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b3dff800-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c67a3ca0-f1cf-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "b2b2cd30-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "c641ab00-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "d83ec540-f1d0-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "ec512af0-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "fcef5170-f1d0-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "35116f70-f1d1-11f1-afa2-c76bb6e63850",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -3634,10 +3658,10 @@
       "name": "Grandpa Steve",
       "member": "Grandpa Steve - GBR",
       "scoringFormat": "standard",
-      "points": 230,
+      "points": 250,
       "maxPoints": 330,
-      "rank": 117888,
-      "wins": 23,
+      "rank": 103358,
+      "wins": 25,
       "losses": 14,
       "eliminated": false,
       "tiebreak": null,
@@ -3869,6 +3893,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -3877,10 +3907,10 @@
       "name": "Todd's 1st Entry",
       "member": "Todderz",
       "scoringFormat": "standard",
-      "points": 220,
+      "points": 240,
       "maxPoints": 320,
-      "rank": 179528,
-      "wins": 22,
+      "rank": 164572,
+      "wins": 24,
       "losses": 15,
       "eliminated": false,
       "tiebreak": [],
@@ -4112,6 +4142,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4120,10 +4156,10 @@
       "name": "Lucky LJ",
       "member": "luckylj",
       "scoringFormat": "standard",
-      "points": 210,
+      "points": 230,
       "maxPoints": 310,
-      "rank": 253176,
-      "wins": 21,
+      "rank": 237757,
+      "wins": 23,
       "losses": 16,
       "eliminated": false,
       "tiebreak": [],
@@ -4355,6 +4391,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4363,10 +4405,10 @@
       "name": "Bennett",
       "member": "Dostal21",
       "scoringFormat": "standard",
-      "points": 130,
+      "points": 150,
       "maxPoints": 230,
-      "rank": 414483,
-      "wins": 13,
+      "rank": 412404,
+      "wins": 15,
       "losses": 23,
       "eliminated": false,
       "tiebreak": [],
@@ -4592,6 +4634,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4600,10 +4648,10 @@
       "name": "Libby",
       "member": "Dostal21",
       "scoringFormat": "standard",
-      "points": 120,
+      "points": 140,
       "maxPoints": 220,
-      "rank": 416367,
-      "wins": 12,
+      "rank": 414780,
+      "wins": 14,
       "losses": 25,
       "eliminated": false,
       "tiebreak": [],
@@ -4835,6 +4883,12 @@
           "outcomeId": null,
           "confidence": null,
           "result": null
+        },
+        {
+          "gameId": "89c194a0-f1d1-11f1-b291-cf9a77883fca",
+          "outcomeId": null,
+          "confidence": null,
+          "result": null
         }
       ]
     },
@@ -4844,8 +4898,8 @@
       "member": "luckylj",
       "scoringFormat": "standard",
       "points": 0,
-      "maxPoints": 90,
-      "rank": 441208,
+      "maxPoints": 80,
+      "rank": 443435,
       "wins": 0,
       "losses": 0,
       "eliminated": false,
